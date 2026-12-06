@@ -3,7 +3,7 @@ name: writing-standard-operating-procedures
 description: Writes a staff-readable standard operating procedure for a recurring small business task, from purpose and timing to numbered steps and checks. Use when an owner or manager wants to write down how a routine job is done, such as opening or closing up, cashing up the till, taking deliveries, cleaning down, handling bookings or onboarding a new customer, so that every member of staff does it the same way, new starters can learn it, and people know what to do when it goes wrong.
 license: CC-BY-4.0
 metadata:
-  author: Ajinkya Pawar
+  author: Ajinkya Ashokrao Pawar
   version: "1.0"
 ---
 

@@ -3,7 +3,7 @@ name: synthesising-customer-feedback
 description: Clusters raw customer feedback into themes with counts, verbatim quotes, affected segments and severity, separating requests from underlying problems. Use when a product manager, researcher, founder or support lead has a pile of support tickets, interview notes, survey comments, app reviews or sales call notes and wants a feedback synthesis, theme analysis, affinity map or voice of the customer summary, or needs to know what customers actually need rather than what they asked for.
 license: CC-BY-4.0
 metadata:
-  author: Ajinkya Pawar
+  author: Ajinkya Ashokrao Pawar
   version: "1.0"
 ---
 

@@ -3,7 +3,7 @@ name: writing-job-safety-briefings
 description: Prepares a pre-job safety briefing or job hazard analysis with tasks, hazards, controls by the hierarchy of controls, PPE, permits and emergency plans. Use when a supervisor, electrician or trades lead needs a JHA, JSA, task risk assessment, method statement summary, start-of-shift briefing or toolbox talk for a specific job and crew, such as work on or near electrical equipment, at height, in confined spaces, hot work or alongside other trades.
 license: CC-BY-4.0
 metadata:
-  author: Ajinkya Pawar
+  author: Ajinkya Ashokrao Pawar
   version: "1.0"
 ---
 

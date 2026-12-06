@@ -3,7 +3,7 @@ name: preparing-prior-authorisation-letters
 description: Assembles a prior authorisation or referral cover letter from clinician-supplied information, with a payer checklist and missing-information list. Use when a medical secretary, referral coordinator or billing clerk needs to put together a prior authorisation, pre-approval or funding request, a referral cover letter, a payer requirements checklist, or a list of what is still missing before a submission, ready for the clinician to review and sign.
 license: CC-BY-4.0
 metadata:
-  author: Ajinkya Pawar
+  author: Ajinkya Ashokrao Pawar
   version: "1.0"
 ---
 

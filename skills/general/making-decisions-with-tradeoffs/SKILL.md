@@ -3,7 +3,7 @@ name: making-decisions-with-tradeoffs
 description: Breaks a decision into options, criteria with weights the user sets, risks, reversibility and the facts that would change the answer, without deciding for them. Use when someone is weighing a job offer, a purchase, a tool or supplier, a move, a plan or any choice between options and asks for pros and cons, a decision matrix, weighted scoring or help thinking it through. On personal, financial or medical matters it supports their judgement and does not replace it.
 license: CC-BY-4.0
 metadata:
-  author: Ajinkya Pawar
+  author: Ajinkya Ashokrao Pawar
   version: "1.0"
 ---
 

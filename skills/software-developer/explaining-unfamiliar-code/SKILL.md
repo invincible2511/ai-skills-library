@@ -3,7 +3,7 @@ name: explaining-unfamiliar-code
 description: Explains an unfamiliar file or function to a newcomer, covering purpose, inputs and outputs, control flow, side effects, assumptions and risky areas. Use when a developer pastes code they did not write and asks what it does, how it works or what to watch out for, is onboarding to a new codebase, has inherited legacy or undocumented code, needs to change a module safely, or wants questions to ask the original author or owner.
 license: CC-BY-4.0
 metadata:
-  author: Ajinkya Pawar
+  author: Ajinkya Ashokrao Pawar
   version: "1.0"
 ---
 

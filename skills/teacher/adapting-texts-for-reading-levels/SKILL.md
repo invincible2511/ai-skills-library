@@ -3,7 +3,7 @@ name: adapting-texts-for-reading-levels
 description: Rewrites a text at a target reading level while keeping key vocabulary and meaning, with a glossary, comprehension questions and notes on what was lost. Use when a teacher needs to simplify, differentiate or level a reading passage, article, source or textbook extract for younger readers, struggling readers, EAL learners or a mixed class, or wants several versions of one text at different reading levels.
 license: CC-BY-4.0
 metadata:
-  author: Ajinkya Pawar
+  author: Ajinkya Ashokrao Pawar
   version: "1.0"
 ---
 

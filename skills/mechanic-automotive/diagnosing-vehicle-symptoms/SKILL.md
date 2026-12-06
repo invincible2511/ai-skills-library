@@ -3,7 +3,7 @@ name: diagnosing-vehicle-symptoms
 description: Turns a reported vehicle problem into an ordered diagnostic plan, with likely causes ranked by evidence and the check that confirms or rules out each one. Use when a technician or service writer has a symptom such as a noise, vibration, warning light, smell, leak, hard start or poor running and wants a methodical test plan before replacing parts.
 license: CC-BY-4.0
 metadata:
-  author: Ajinkya Pawar
+  author: Ajinkya Ashokrao Pawar
   version: "1.0"
 ---
 

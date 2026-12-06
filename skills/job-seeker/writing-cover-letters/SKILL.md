@@ -3,7 +3,7 @@ name: writing-cover-letters
 description: Drafts a short, specific cover letter from a job description, the candidate's real experience and their genuine reasons for wanting this employer. Use when a job seeker asks for a cover letter, application letter, motivation letter or short note to a hiring manager, wants to rework a generic letter for a particular role, or asks why their letter sounds bland. Every claim traces back to what the user provided, with no stock phrases and no invented achievements.
 license: CC-BY-4.0
 metadata:
-  author: Ajinkya Pawar
+  author: Ajinkya Ashokrao Pawar
   version: "1.0"
 ---
 

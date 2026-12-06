@@ -3,7 +3,7 @@ name: handling-sales-objections
 description: Prepares honest responses to common sales objections using an acknowledge, clarify, respond and check pattern, backed only by evidence the user has. Use when a salesperson, founder or account manager hears or expects objections such as the price is too high, bad timing, already using a competitor, no need, or needing someone else's approval, and wants talk tracks, a practice role play, or a review of how a conversation went. Never invents proof points, customers, figures or discounts.
 license: CC-BY-4.0
 metadata:
-  author: Ajinkya Pawar
+  author: Ajinkya Ashokrao Pawar
   version: "1.0"
 ---
 

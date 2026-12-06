@@ -3,7 +3,7 @@ name: writing-quiz-questions
 description: Writes quiz questions at mixed difficulty (recall, application, analysis) with an answer key, explanations and distractors based on real misconceptions. Use when a teacher, trainer or tutor asks for a quiz, retrieval practice, a multiple choice test, hinge questions, an exit ticket, a homework check or end-of-topic questions, or wants existing questions reviewed for ambiguity, clues to the answer or weak distractors.
 license: CC-BY-4.0
 metadata:
-  author: Ajinkya Pawar
+  author: Ajinkya Ashokrao Pawar
   version: "1.0"
 ---
 

@@ -3,7 +3,7 @@ name: preparing-for-interviews
 description: Prepares a candidate for a specific interview with likely questions, STAR stories built from real experience, and practice rounds with feedback. Use when a job seeker has an interview, phone screen, panel, competency or behavioural interview coming up and asks what they will be asked, how to answer, how to structure examples, wants a mock interview or practice questions one at a time, or needs good questions to ask the interviewer. Stories come only from the candidate's real experience.
 license: CC-BY-4.0
 metadata:
-  author: Ajinkya Pawar
+  author: Ajinkya Ashokrao Pawar
   version: "1.0"
 ---
 

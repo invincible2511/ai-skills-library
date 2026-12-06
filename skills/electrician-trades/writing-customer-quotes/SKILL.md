@@ -3,7 +3,7 @@ name: writing-customer-quotes
 description: Writes a clear job quote from a tradesperson's own scope and prices, with inclusions, exclusions, assumptions, permits, timeline, payment terms and validity. Use when an electrician, plumber, joiner, heating engineer or other trades professional needs to turn site notes, a price breakdown or a rough estimate into a written quote, estimate or proposal for a customer, or to tidy an existing quote so the scope and terms cannot be misread.
 license: CC-BY-4.0
 metadata:
-  author: Ajinkya Pawar
+  author: Ajinkya Ashokrao Pawar
   version: "1.0"
 ---
 

@@ -3,7 +3,7 @@ name: writing-ad-copy-variants
 description: Writes ad copy variants for one platform from verified product facts, with headlines and body text inside the character limits the user supplies. Use when a marketer, founder or small business owner asks for ad headlines, ad text, search or social ad variations, copy for an A/B test, or fresh angles for a campaign. Produces distinct angles to test, shows character counts, and runs a claims checklist covering substantiation, fair comparisons and regulated categories that need review.
 license: CC-BY-4.0
 metadata:
-  author: Ajinkya Pawar
+  author: Ajinkya Ashokrao Pawar
   version: "1.0"
 ---
 

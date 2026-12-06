@@ -3,7 +3,7 @@ name: preparing-material-takeoffs
 description: Builds a grouped materials list from a scope of work, with quantities, a waste allowance the user sets, items to confirm on site and commonly forgotten items. Use when an electrician or other trades professional needs a material takeoff, bill of materials, material schedule, ordering list or van stock list for a job such as a kitchen rewire, panel or consumer unit change, lighting installation, EV charger circuit or small commercial fit-out.
 license: CC-BY-4.0
 metadata:
-  author: Ajinkya Pawar
+  author: Ajinkya Ashokrao Pawar
   version: "1.0"
 ---
 

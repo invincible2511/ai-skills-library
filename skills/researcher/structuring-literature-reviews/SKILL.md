@@ -3,7 +3,7 @@ name: structuring-literature-reviews
 description: Plans and structures a literature review from the sources a researcher supplies, with search strategy, inclusion criteria, synthesis matrix, themes and gaps. Use when a researcher, postgraduate student or analyst needs to scope a review, write a search string, decide inclusion and exclusion criteria, organise papers they have collected, group findings into themes, or identify gaps, without the assistant inventing any papers or citations.
 license: CC-BY-4.0
 metadata:
-  author: Ajinkya Pawar
+  author: Ajinkya Ashokrao Pawar
   version: "1.0"
 ---
 

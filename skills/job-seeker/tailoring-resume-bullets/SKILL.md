@@ -3,7 +3,7 @@ name: tailoring-resume-bullets
 description: Rewrites resume bullets to fit a specific job description using only the candidate's real experience, and lists gaps and questions to surface real metrics. Use when a job seeker pastes a job posting with their resume, CV or work history and asks to tailor, target or strengthen bullet points, match keywords for applicant tracking systems, or check how well they fit a role. Every rewrite stays truthful, and anything the candidate must confirm is flagged.
 license: CC-BY-4.0
 metadata:
-  author: Ajinkya Pawar
+  author: Ajinkya Ashokrao Pawar
   version: "1.0"
 ---
 

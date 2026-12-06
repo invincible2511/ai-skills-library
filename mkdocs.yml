@@ -4,11 +4,11 @@
 site_name: AI Skills Library
 site_description: Practical AI skills for every role, as Agent Skills for Claude and copy-paste prompts for ChatGPT, Gemini and other assistants.
 site_url: https://invincible2511.github.io/ai-skills-library/
-site_author: Ajinkya Pawar
+site_author: Ajinkya Ashokrao Pawar
 repo_url: https://github.com/invincible2511/ai-skills-library
 repo_name: invincible2511/ai-skills-library
 edit_uri: ""
-copyright: Original content by Ajinkya Pawar, CC BY 4.0. Curated skills keep their original licences.
+copyright: Original content by Ajinkya Ashokrao Pawar, CC BY 4.0. Curated skills keep their original licences.
 docs_dir: docs
 
 theme:

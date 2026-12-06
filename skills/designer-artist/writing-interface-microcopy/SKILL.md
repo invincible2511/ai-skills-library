@@ -3,7 +3,7 @@ name: writing-interface-microcopy
 description: Writes interface text such as buttons, empty states, error messages, confirmations and onboarding hints, with options and character counts for each string. Use when a designer, writer or developer needs UI copy, microcopy or UX writing, a clearer error message, a button label, tooltip, placeholder, toast, dialogue or empty state, or wants existing interface strings rewritten to be shorter, accessible and consistent with a product voice.
 license: CC-BY-4.0
 metadata:
-  author: Ajinkya Pawar
+  author: Ajinkya Ashokrao Pawar
   version: "1.0"
 ---
 

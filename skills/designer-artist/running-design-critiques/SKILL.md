@@ -3,7 +3,7 @@ name: running-design-critiques
 description: Gives or prepares a structured critique of a design against its stated goal, covering hierarchy, layout, typography, colour, accessibility and consistency. Use when a designer, student or team shares or describes a screenshot, mockup, poster, logo, slide, illustration or interface and asks for feedback, a design review or crit, what is wrong with a layout, or wants help preparing specific, kind and actionable notes to give someone else.
 license: CC-BY-4.0
 metadata:
-  author: Ajinkya Pawar
+  author: Ajinkya Ashokrao Pawar
   version: "1.0"
 ---
 

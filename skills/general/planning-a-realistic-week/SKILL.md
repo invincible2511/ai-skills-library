@@ -3,7 +3,7 @@ name: planning-a-realistic-week
 description: Turns a messy task list, fixed commitments and energy limits into a prioritised weekly plan with time blocks, buffers and a Friday review. Use when someone feels overloaded, has more tasks than time, wants to plan or time-block their week, asks what to prioritise or what to drop, needs to fit work around meetings, caring, study or appointments, is returning from leave with a backlog, or wants a simple weekly review habit.
 license: CC-BY-4.0
 metadata:
-  author: Ajinkya Pawar
+  author: Ajinkya Ashokrao Pawar
   version: "1.0"
 ---
 

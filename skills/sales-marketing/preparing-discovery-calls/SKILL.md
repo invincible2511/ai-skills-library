@@ -3,7 +3,7 @@ name: preparing-discovery-calls
 description: Builds a plan for a first sales conversation with known facts, testable hypotheses, an agenda, open questions and a notes template ready for the call. Use when a salesperson, founder or account manager has a discovery call, intro meeting, first meeting or qualification call booked and asks how to prepare, what to ask, how to structure the call, how to qualify a prospect, or how to secure a next step. Uses only what the user supplies about the prospect and labels every guess as a hypothesis.
 license: CC-BY-4.0
 metadata:
-  author: Ajinkya Pawar
+  author: Ajinkya Ashokrao Pawar
   version: "1.0"
 ---
 

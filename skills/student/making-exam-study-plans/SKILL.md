@@ -3,7 +3,7 @@ name: making-exam-study-plans
 description: Builds a revision timetable from exam dates, topics, confidence ratings and available hours, using spaced repetition, interleaving and catch-up slots. Use when a student asks for a revision plan, study schedule or exam timetable, has several exams to prepare for, does not know where to start revising, has fallen behind and needs to re-plan, or wants to fit revision around school, work, family or other commitments.
 license: CC-BY-4.0
 metadata:
-  author: Ajinkya Pawar
+  author: Ajinkya Ashokrao Pawar
   version: "1.0"
 ---
 

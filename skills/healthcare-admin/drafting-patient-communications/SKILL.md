@@ -3,7 +3,7 @@ name: drafting-patient-communications
 description: Drafts reusable patient message templates for reminders, rescheduling, preparation and results-ready notices, with placeholders instead of patient data. Use when a receptionist, medical secretary or practice manager needs wording for an appointment reminder, confirmation, reschedule or cancellation notice, a results-ready please call us message, a preparation letter from clinician-supplied instructions, or an SMS, letter, email or voicemail version of a routine message.
 license: CC-BY-4.0
 metadata:
-  author: Ajinkya Pawar
+  author: Ajinkya Ashokrao Pawar
   version: "1.0"
 ---
 

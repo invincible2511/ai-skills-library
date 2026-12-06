@@ -3,7 +3,7 @@ name: writing-spreadsheet-formulas
 description: Writes and explains Excel or Google Sheets formulas for bookkeeping tasks, with test cases, pitfalls and the right separators for your locale. Use when a bookkeeper or accounts clerk needs a lookup, SUMIFS or COUNTIFS total, ageing buckets for receivables or payables, date or month-end handling, bank to ledger matching, duplicate checks, text-to-number fixes, or wants an existing formula explained or debugged.
 license: CC-BY-4.0
 metadata:
-  author: Ajinkya Pawar
+  author: Ajinkya Ashokrao Pawar
   version: "1.0"
 ---
 

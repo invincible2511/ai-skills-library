@@ -3,7 +3,7 @@ name: writing-parent-communications
 description: Drafts clear, respectful messages and emails to parents and carers about progress, behaviour, positive news or events, with facts and next steps. Use when a teacher needs to write to a family about a concern with progress or homework, a behaviour incident, good news worth sharing, a trip, event or deadline, or needs to soften a draft that sounds blunt, defensive or full of school jargon.
 license: CC-BY-4.0
 metadata:
-  author: Ajinkya Pawar
+  author: Ajinkya Ashokrao Pawar
   version: "1.0"
 ---
 

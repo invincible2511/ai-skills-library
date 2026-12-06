@@ -3,7 +3,7 @@ name: writing-customer-policies
 description: Turns a business owner's own decisions into a plain-language refund, returns, cancellation or booking policy that customers understand and staff can apply. Use when a shop, salon, studio, trades business, online seller or service provider needs a written returns policy, refund rules, cancellation or no-show terms, deposit conditions or booking terms, wants every decision point covered, and needs the places where consumer law may set minimum rights flagged for legal review.
 license: CC-BY-4.0
 metadata:
-  author: Ajinkya Pawar
+  author: Ajinkya Ashokrao Pawar
   version: "1.0"
 ---
 

@@ -3,7 +3,7 @@ name: writing-help-centre-articles
 description: Writes a scannable, accurate help centre article from a resolved support issue or a product feature, with a task-based title, steps and troubleshooting. Use when a support agent, support lead or technical writer wants to turn a solved ticket, a frequently asked question, release notes or a feature description into a knowledge base or FAQ article with clear steps, screenshot placeholders, a troubleshooting section and related articles, written in the words customers actually search with.
 license: CC-BY-4.0
 metadata:
-  author: Ajinkya Pawar
+  author: Ajinkya Ashokrao Pawar
   version: "1.0"
 ---
 

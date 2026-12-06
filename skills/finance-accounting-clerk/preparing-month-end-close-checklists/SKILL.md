@@ -3,7 +3,7 @@ name: preparing-month-end-close-checklists
 description: Builds a month-end close checklist tailored to a business, with tasks, owners, deadlines, dependencies, evidence to keep and review sign-off. Use when a bookkeeper, accounts clerk or finance lead needs a monthly close process, a close calendar by working day, a list of reconciliations and accruals to do each month, a way to speed up or tidy a messy close, or a sign-off checklist for a reviewer.
 license: CC-BY-4.0
 metadata:
-  author: Ajinkya Pawar
+  author: Ajinkya Ashokrao Pawar
   version: "1.0"
 ---
 

@@ -3,7 +3,7 @@ name: editing-for-clarity
 description: Line edits a draft for clarity and concision while keeping the author's voice, showing each change with a reason and flagging unsupported claims. Use when a writer, professional, student or content creator pastes a draft, blog post, report section, email, newsletter or article and asks to tighten it, cut words, make it clearer, fix wordiness or flow, or wants a line edit with tracked changes rather than a rewrite in a different voice. It does not add facts.
 license: CC-BY-4.0
 metadata:
-  author: Ajinkya Pawar
+  author: Ajinkya Ashokrao Pawar
   version: "1.0"
 ---
 

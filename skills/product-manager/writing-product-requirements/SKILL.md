@@ -3,7 +3,7 @@ name: writing-product-requirements
 description: Drafts a one-page product requirements document from a problem statement, with evidence, users, goals, scope, prioritised requirements and risks. Use when a product manager, founder or engineering lead needs a PRD, product spec, feature brief or one-pager, wants to turn a vague idea or stakeholder request into clear requirements, or needs success metrics, non-goals, open questions and risks written down before design and engineering start.
 license: CC-BY-4.0
 metadata:
-  author: Ajinkya Pawar
+  author: Ajinkya Ashokrao Pawar
   version: "1.0"
 ---
 

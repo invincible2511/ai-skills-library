@@ -3,7 +3,7 @@ name: writing-performance-reviews
 description: Drafts an evidence-based performance review from a manager's notes, with specific examples, impact, strengths, growth areas, goals and a bias check. Use when a manager or team lead is writing an annual, half-year or quarterly performance review, appraisal, end of probation review or written feedback for a direct report, and wants it specific, fair and balanced, free of recency bias, halo effect, vague personality language or gendered wording.
 license: CC-BY-4.0
 metadata:
-  author: Ajinkya Pawar
+  author: Ajinkya Ashokrao Pawar
   version: "1.0"
 ---
 

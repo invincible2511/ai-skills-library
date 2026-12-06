@@ -3,7 +3,7 @@ name: writing-cold-outreach
 description: Writes personalised, honest cold outreach emails and messages with a short follow-up sequence, a true reason for relevance and one clear ask. Use when a salesperson, founder, freelancer or recruiter asks for a cold email, prospecting message, connection request note, outreach sequence, or follow-up after no reply. Avoids fake familiarity and false urgency, always includes an easy opt-out, and reminds the user that anti-spam and privacy rules vary by country and must be checked.
 license: CC-BY-4.0
 metadata:
-  author: Ajinkya Pawar
+  author: Ajinkya Ashokrao Pawar
   version: "1.0"
 ---
 

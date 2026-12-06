@@ -3,7 +3,7 @@ name: practising-with-self-test-questions
 description: Acts as a quiz partner on the student's own notes, asking active recall questions of rising difficulty one at a time, giving feedback and tracking weak spots. Use when a student wants to test themselves, be quizzed, practise retrieval, revise from their notes, flashcards, slides or a textbook chapter, prepare for a test or oral exam, or find out what they really know instead of rereading. It does not hand over answers before the student has tried.
 license: CC-BY-4.0
 metadata:
-  author: Ajinkya Pawar
+  author: Ajinkya Ashokrao Pawar
   version: "1.0"
 ---
 

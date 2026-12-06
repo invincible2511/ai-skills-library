@@ -3,7 +3,7 @@ name: writing-bug-reports
 description: Turns rough notes about a defect into a clear, reproducible bug report with steps, expected and actual results, severity and evidence. Use when a tester, developer, support agent or user has found a bug and needs to log it in a tracker, has messy notes, a chat message or screenshots to turn into a ticket, needs help judging severity versus priority, or wants a vague report rewritten so a developer can reproduce it without follow-up questions.
 license: CC-BY-4.0
 metadata:
-  author: Ajinkya Pawar
+  author: Ajinkya Ashokrao Pawar
   version: "1.0"
 ---
 

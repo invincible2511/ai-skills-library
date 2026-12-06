@@ -3,7 +3,7 @@ name: writing-technical-design-docs
 description: Turns a feature idea or problem statement into a technical design document with goals, options and trade-offs, a chosen approach, rollout plan and risks. Use when an engineer needs to write a design doc, RFC, technical spec or engineering proposal before building, wants implementation options compared honestly, or needs sections on data model, API changes, migration, rollout, rollback and open questions ready for review by colleagues.
 license: CC-BY-4.0
 metadata:
-  author: Ajinkya Pawar
+  author: Ajinkya Ashokrao Pawar
   version: "1.0"
 ---
 

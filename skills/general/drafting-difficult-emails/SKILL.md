@@ -3,7 +3,7 @@ name: drafting-difficult-emails
 description: Drafts a hard email, such as saying no, chasing a late reply, apologising, raising a problem or delivering bad news, in two tone variants with subject lines. Use when someone needs to decline a request, push back on a deadline, follow up an unanswered message or unpaid invoice, apologise for a mistake, complain, flag a risk to a manager or client, or share disappointing news, and wants it clear and kind with no blame, ambiguity or missing ask.
 license: CC-BY-4.0
 metadata:
-  author: Ajinkya Pawar
+  author: Ajinkya Ashokrao Pawar
   version: "1.0"
 ---
 

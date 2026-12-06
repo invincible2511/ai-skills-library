@@ -3,7 +3,7 @@ name: explaining-repairs-to-customers
 description: Turns a technician's findings into a plain explanation for the vehicle owner, sorted by urgency, with honest options and the shop's own prices. Use when a service advisor or technician needs to explain an inspection result, diagnosis, repair estimate, multi-point check or declined work to a customer by phone, text, email or at the counter, without jargon, scare tactics or upselling pressure.
 license: CC-BY-4.0
 metadata:
-  author: Ajinkya Pawar
+  author: Ajinkya Ashokrao Pawar
   version: "1.0"
 ---
 

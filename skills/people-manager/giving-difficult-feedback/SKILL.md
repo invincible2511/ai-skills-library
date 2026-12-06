@@ -3,7 +3,7 @@ name: giving-difficult-feedback
 description: Prepares a difficult feedback conversation using situation, behaviour and impact, with a clear request, listening plan, likely reactions and follow-up. Use when a manager, team lead or colleague needs to raise a performance problem, missed commitments, a behaviour issue or disappointing work, wants talking points or an opening line for a hard conversation, or is worried about how the person will react. Sends misconduct, harassment, legal and health matters to HR instead.
 license: CC-BY-4.0
 metadata:
-  author: Ajinkya Pawar
+  author: Ajinkya Ashokrao Pawar
   version: "1.0"
 ---
 

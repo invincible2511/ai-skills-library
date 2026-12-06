@@ -3,7 +3,7 @@ name: negotiating-job-offers
 description: Prepares a candidate for a job offer conversation with ranked priorities, a private walk-away point, their own market evidence and scripts for pushback. Use when someone has received or expects a job offer and asks how to negotiate salary, counter an offer, ask for more pay, a signing bonus, equity, remote work, a later start date or a better title, reply to a recruiter asking for salary expectations, or respond to a tight deadline. Never invents salary figures or competing offers.
 license: CC-BY-4.0
 metadata:
-  author: Ajinkya Pawar
+  author: Ajinkya Ashokrao Pawar
   version: "1.0"
 ---
 

@@ -3,7 +3,7 @@ name: planning-differentiated-lessons
 description: Builds a timed lesson plan from a subject, age group, objective, duration and class profile, with differentiation for support, core and stretch. Use when a teacher asks for a lesson plan, a single lesson outline, success criteria, starter or plenary ideas, checks for understanding, or ways to adapt a lesson for mixed attainment, learners with additional needs, EAL learners or a class that finished early last time.
 license: CC-BY-4.0
 metadata:
-  author: Ajinkya Pawar
+  author: Ajinkya Ashokrao Pawar
   version: "1.0"
 ---
 

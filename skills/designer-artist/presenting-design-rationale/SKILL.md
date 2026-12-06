@@ -3,7 +3,7 @@ name: presenting-design-rationale
 description: Prepares how to present a design to stakeholders, covering the problem, constraints, options explored, trade-offs, likely objections and feedback wanted. Use when a designer has a design review, client presentation, sign-off meeting or stakeholder walkthrough coming up and needs to explain design decisions, structure a talk track or deck, defend a direction, or prepare answers to pushback such as "can we make the logo bigger" or "I just don't like the colour".
 license: CC-BY-4.0
 metadata:
-  author: Ajinkya Pawar
+  author: Ajinkya Ashokrao Pawar
   version: "1.0"
 ---
 

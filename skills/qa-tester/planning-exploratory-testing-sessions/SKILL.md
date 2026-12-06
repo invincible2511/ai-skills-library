@@ -3,7 +3,7 @@ name: planning-exploratory-testing-sessions
 description: Plans timeboxed exploratory testing sessions with charters, heuristics, test ideas, a notes template and debrief questions. Use when a tester wants to explore a new feature, release, risky change or poorly specified area without scripted cases, needs session charters in the form explore X with Y to discover Z, wants test ideas and heuristics for a product area, or needs to structure a bug bash, session notes or a debrief for a team.
 license: CC-BY-4.0
 metadata:
-  author: Ajinkya Pawar
+  author: Ajinkya Ashokrao Pawar
   version: "1.0"
 ---
 

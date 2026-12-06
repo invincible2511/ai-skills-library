@@ -3,7 +3,7 @@ name: prioritising-the-backlog
 description: Scores backlog items with RICE or value versus effort, records confidence and assumptions, and produces a ranked list with a cut line and items to decline. Use when a product manager, team lead or founder has a list of feature requests, bugs, ideas or epics and needs to prioritise a backlog, pick what goes into the next quarter or sprint, run a RICE scoring session, build a value effort matrix, or explain to stakeholders why something is not being done.
 license: CC-BY-4.0
 metadata:
-  author: Ajinkya Pawar
+  author: Ajinkya Ashokrao Pawar
   version: "1.0"
 ---
 

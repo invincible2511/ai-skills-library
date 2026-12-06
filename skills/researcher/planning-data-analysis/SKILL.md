@@ -3,7 +3,7 @@ name: planning-data-analysis
 description: Writes a data analysis plan before results are seen, covering hypotheses, variables, cleaning rules, methods, assumptions, missing data and multiple testing. Use when a researcher or analyst needs a statistical analysis plan, pre-registration draft, analysis section for a protocol or grant, help choosing a test for their design and data type, or wants to decide in advance what results would change their conclusions.
 license: CC-BY-4.0
 metadata:
-  author: Ajinkya Pawar
+  author: Ajinkya Ashokrao Pawar
   version: "1.0"
 ---
 

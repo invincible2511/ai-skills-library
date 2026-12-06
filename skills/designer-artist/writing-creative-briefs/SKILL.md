@@ -3,7 +3,7 @@ name: writing-creative-briefs
 description: Turns a vague client request into a creative brief covering objective, audience, message, deliverables, mandatories, constraints and timeline. Use when a designer, illustrator, artist or studio receives a loose request such as "we need a new logo" or "make something for the launch" and needs to scope the job, agree deliverables and formats, set an approval process, list questions for the client, or write a brief before starting concept work.
 license: CC-BY-4.0
 metadata:
-  author: Ajinkya Pawar
+  author: Ajinkya Ashokrao Pawar
   version: "1.0"
 ---
 

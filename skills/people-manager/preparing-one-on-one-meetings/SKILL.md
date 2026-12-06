@@ -3,7 +3,7 @@ name: preparing-one-on-one-meetings
 description: Prepares a one-to-one meeting agenda from notes since the last meeting, with the report's topics first, then wins, blockers, growth, feedback and follow-ups. Use when a manager, team lead or engineering manager wants to plan a 1:1, check-in or one on one with a direct report, needs good questions for a new hire, a team member with low morale or a high performer, or wants a reusable notes template that tracks actions between meetings.
 license: CC-BY-4.0
 metadata:
-  author: Ajinkya Pawar
+  author: Ajinkya Ashokrao Pawar
   version: "1.0"
 ---
 

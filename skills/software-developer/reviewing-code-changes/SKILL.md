@@ -3,7 +3,7 @@ name: reviewing-code-changes
 description: Reviews a code diff or pull request for correctness, edge cases, security, error handling, tests and readability, with findings ranked by severity. Use when someone pastes a diff, patch, pull request or set of changed files and asks for a code review, a second pair of eyes or a pre-merge check, or wants to know whether a change is safe to merge, what bugs it might hide, or which tests are missing.
 license: CC-BY-4.0
 metadata:
-  author: Ajinkya Pawar
+  author: Ajinkya Ashokrao Pawar
   version: "1.0"
 ---
 

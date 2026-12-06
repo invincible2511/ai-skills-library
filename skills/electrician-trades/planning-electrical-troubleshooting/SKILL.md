@@ -3,7 +3,7 @@ name: planning-electrical-troubleshooting
 description: Builds a safety-first troubleshooting plan for an electrical fault such as a tripping breaker, dead circuit or flickering lights, for a qualified electrician. Use when a licensed electrician or supervised apprentice has a fault on a domestic or light commercial installation, such as nuisance tripping, an RCD, GFCI or AFCI that will not reset, a dead socket or outlet, lights flickering or dimming, and wants an ordered plan covering safe isolation, tests and likely causes.
 license: CC-BY-4.0
 metadata:
-  author: Ajinkya Pawar
+  author: Ajinkya Ashokrao Pawar
   version: "1.0"
 ---
 

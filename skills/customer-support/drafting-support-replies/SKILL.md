@@ -3,7 +3,7 @@ name: drafting-support-replies
 description: Drafts an accurate, well-pitched reply to a customer support ticket using only the policy and product knowledge the agent provides. Use when a support agent, customer service representative or founder working the inbox needs a reply to an email, chat or ticket, wants to acknowledge the issue, answer every question, set clear next steps and match the customer's tone, and must avoid promising refunds, policies, timelines or features that have not been confirmed.
 license: CC-BY-4.0
 metadata:
-  author: Ajinkya Pawar
+  author: Ajinkya Ashokrao Pawar
   version: "1.0"
 ---
 

@@ -3,7 +3,7 @@ name: checking-ai-output
 description: Reviews an AI-generated answer or any text for claims that need checking, then gives a verification checklist and a revised version marking unverified claims. Use when someone has an answer from ChatGPT, Gemini, Claude, Copilot or another assistant, or an article or report, and wants to fact-check it, spot hallucinations, check numbers, quotes, citations, legal or health statements, outdated information or overconfident wording before relying on it or sharing it.
 license: CC-BY-4.0
 metadata:
-  author: Ajinkya Pawar
+  author: Ajinkya Ashokrao Pawar
   version: "1.0"
 ---
 

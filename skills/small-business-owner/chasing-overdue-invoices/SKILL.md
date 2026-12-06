@@ -3,7 +3,7 @@ name: chasing-overdue-invoices
 description: Writes a polite but firm sequence of payment reminders for an unpaid invoice, from a note before the due date through to a final notice. Use when a small business owner, freelancer or bookkeeper has a client who has not paid, needs reminder emails or messages for an invoice that is due, 7, 14 or 30 days overdue, wants a final notice or a phone call script, or is unsure when to mention late fees, pausing work or further steps under their own terms.
 license: CC-BY-4.0
 metadata:
-  author: Ajinkya Pawar
+  author: Ajinkya Ashokrao Pawar
   version: "1.0"
 ---
 

@@ -3,7 +3,7 @@ name: summarising-long-documents
 description: Condenses a long document, thread or report into key points, decisions, action items with owners, open questions and a note of what was left out. Use when someone pastes a long report, policy, proposal, meeting transcript, email chain or chat thread and asks for a summary, key takeaways, action items, minutes or a briefing, and needs it faithful to the source, with uncertain points flagged and critical claims quoted.
 license: CC-BY-4.0
 metadata:
-  author: Ajinkya Pawar
+  author: Ajinkya Ashokrao Pawar
   version: "1.0"
 ---
 

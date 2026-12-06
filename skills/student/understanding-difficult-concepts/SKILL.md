@@ -3,7 +3,7 @@ name: understanding-difficult-concepts
 description: Explains a difficult concept step by step at the student's level using analogies, then checks understanding with questions and names common misconceptions. Use when a student says they do not get a topic, is confused by a lecture, textbook or teacher's explanation, asks for something to be explained simply or in a different way, can recite a definition but not explain it, or wants to check they really understand a concept before an exam.
 license: CC-BY-4.0
 metadata:
-  author: Ajinkya Pawar
+  author: Ajinkya Ashokrao Pawar
   version: "1.0"
 ---
 

@@ -3,7 +3,7 @@ name: interpreting-diagnostic-trouble-codes
 description: Turns OBD-II trouble codes, freeze frame data and symptoms into an ordered test plan that treats each code as a condition to verify, not a part to replace. Use when a technician has a scan tool readout with codes such as P0171, P0300 or U0100, pending, stored or permanent codes, freeze frame or fuel trim data, and wants to know what the code means, what could set it and which tests to run first.
 license: CC-BY-4.0
 metadata:
-  author: Ajinkya Pawar
+  author: Ajinkya Ashokrao Pawar
   version: "1.0"
 ---
 

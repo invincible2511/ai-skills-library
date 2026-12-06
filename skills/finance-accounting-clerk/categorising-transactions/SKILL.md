@@ -3,7 +3,7 @@ name: categorising-transactions
 description: Categorises bank and card transactions against your own chart of accounts, giving a suggested account, confidence, reason and flags for review. Use when a bookkeeper or small business owner has a bank or credit card export to code, wants transactions mapped to ledger accounts, needs an import-ready CSV for accounting software, or wants personal, duplicate, transfer, unclear or possible capital items flagged before posting.
 license: CC-BY-4.0
 metadata:
-  author: Ajinkya Pawar
+  author: Ajinkya Ashokrao Pawar
   version: "1.0"
 ---
 

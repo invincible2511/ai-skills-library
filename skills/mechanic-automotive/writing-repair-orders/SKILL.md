@@ -3,7 +3,7 @@ name: writing-repair-orders
 description: Turns technician notes into a clear repair order in complaint, cause, correction format, recording tests, results, parts and recommendations accurately. Use when a technician or service advisor needs to write up a job card, repair order story, work order notes, warranty claim narrative, goodwill request or declined-work record from shorthand notes, scan results and parts used, for the customer, the warranty provider or the shop's records.
 license: CC-BY-4.0
 metadata:
-  author: Ajinkya Pawar
+  author: Ajinkya Ashokrao Pawar
   version: "1.0"
 ---
 

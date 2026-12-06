@@ -3,7 +3,7 @@ name: responding-to-peer-review
 description: Organises reviewer comments into a point-by-point response letter, with each comment quoted, a reply, the change made and where, and a tracker for new work. Use when a researcher has received peer review on a journal article, conference paper, thesis or grant and needs to plan a revision, draft a response to reviewers, disagree politely with evidence, or track which comments need new analysis, data or text changes.
 license: CC-BY-4.0
 metadata:
-  author: Ajinkya Pawar
+  author: Ajinkya Ashokrao Pawar
   version: "1.0"
 ---
 

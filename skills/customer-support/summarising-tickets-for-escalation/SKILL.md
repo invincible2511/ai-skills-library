@@ -3,7 +3,7 @@ name: summarising-tickets-for-escalation
 description: Condenses a long support ticket thread into a handoff summary for engineering or tier 2, covering impact, reproduction steps, evidence and the ask. Use when a support agent needs to escalate a bug, outage, data problem or complex account issue, raise an internal bug report from a messy customer conversation, hand a case to another shift or team, or brief a developer without making them read the whole thread, while removing personal data the receiving team does not need.
 license: CC-BY-4.0
 metadata:
-  author: Ajinkya Pawar
+  author: Ajinkya Ashokrao Pawar
   version: "1.0"
 ---
 

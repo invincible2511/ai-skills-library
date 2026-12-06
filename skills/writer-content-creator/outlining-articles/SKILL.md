@@ -3,7 +3,7 @@ name: outlining-articles
 description: Plans an article from a topic and audience with angle options, a working headline, a reader promise, a section outline and the evidence each section needs. Use when a writer, blogger, journalist, marketer or subject expert has a topic and wants to outline a blog post, feature, explainer, opinion piece or newsletter essay before drafting, needs angle ideas or a headline, wants to structure their thinking, or needs a list of facts and sources to gather. The writer still writes the piece.
 license: CC-BY-4.0
 metadata:
-  author: Ajinkya Pawar
+  author: Ajinkya Ashokrao Pawar
   version: "1.0"
 ---
 

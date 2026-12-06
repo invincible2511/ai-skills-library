@@ -3,7 +3,7 @@ name: de-escalating-upset-customers
 description: Plans the approach and wording for calming an upset customer by chat, email or phone, with options inside policy and clear points to escalate. Use when a support agent is facing an angry, frustrated or distressed customer, a complaint that is heating up, a repeat contact after broken promises, a demand to speak to a manager, or a contact that has become abusive or threatening, and wants words to use, words to avoid and a plan that stays within company policy and safety rules.
 license: CC-BY-4.0
 metadata:
-  author: Ajinkya Pawar
+  author: Ajinkya Ashokrao Pawar
   version: "1.0"
 ---
 

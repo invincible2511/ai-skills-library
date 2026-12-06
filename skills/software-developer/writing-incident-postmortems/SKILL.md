@@ -3,7 +3,7 @@ name: writing-incident-postmortems
 description: Turns an incident timeline and notes into a blameless postmortem with impact, root cause, contributing factors and action items with owners and dates. Use when a team needs an incident review, post-incident report or retrospective after an outage, degradation, data problem or failed deploy, has chat logs, alerts and notes to turn into a document, or wants help running 5 whys, removing blame from a draft, or writing action items that will actually get done.
 license: CC-BY-4.0
 metadata:
-  author: Ajinkya Pawar
+  author: Ajinkya Ashokrao Pawar
   version: "1.0"
 ---
 

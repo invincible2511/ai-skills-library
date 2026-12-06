@@ -3,7 +3,7 @@ name: reconciling-bank-accounts
 description: Guides a bank reconciliation by matching the ledger to the bank statement, listing timing differences and unmatched items, and proposing adjustments. Use when a bookkeeper or accounts clerk needs to reconcile a bank or credit card account, find why the ledger and statement balances do not agree, trace an unexplained difference, spot duplicates, transposition errors or missed bank fees, or prepare a reconciliation statement for review.
 license: CC-BY-4.0
 metadata:
-  author: Ajinkya Pawar
+  author: Ajinkya Ashokrao Pawar
   version: "1.0"
 ---
 

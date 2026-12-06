@@ -3,7 +3,7 @@ name: replying-to-negative-reviews
 description: Drafts a calm public reply to a negative online review, plus a private internal note on what went wrong and how to stop it happening again. Use when a business owner or manager has a bad review on a map listing, booking site, marketplace or social page and wants a reply that thanks the reviewer, acknowledges specifics, takes responsibility where due and offers a remedy privately, or needs to deal with a review that looks fake, abusive or written by someone who was never a customer.
 license: CC-BY-4.0
 metadata:
-  author: Ajinkya Pawar
+  author: Ajinkya Ashokrao Pawar
   version: "1.0"
 ---
 

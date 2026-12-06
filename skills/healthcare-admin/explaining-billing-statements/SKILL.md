@@ -3,7 +3,7 @@ name: explaining-billing-statements
 description: Explains an itemised patient bill or statement in plain language, covering charges, adjustments, payments, balance and what to ask the insurer. Use when billing or front-desk staff need to answer a patient asking why they owe this amount, what an adjustment or write-off line means, why the insurer paid less, how the balance was worked out, or need a plain-language statement explanation letter or phone script based on the practice's own billing information.
 license: CC-BY-4.0
 metadata:
-  author: Ajinkya Pawar
+  author: Ajinkya Ashokrao Pawar
   version: "1.0"
 ---
 

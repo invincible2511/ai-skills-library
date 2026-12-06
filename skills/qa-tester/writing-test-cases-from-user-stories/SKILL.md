@@ -3,7 +3,7 @@ name: writing-test-cases-from-user-stories
 description: Turns a user story and its acceptance criteria into a prioritised table of test cases with preconditions, steps and expected results. Use when a tester, developer or product owner needs test cases, test scenarios or a test checklist for a story, ticket or feature, wants positive, negative, boundary, edge, permission, data state, accessibility and localisation coverage, or needs vague or missing acceptance criteria turned into questions before testing starts.
 license: CC-BY-4.0
 metadata:
-  author: Ajinkya Pawar
+  author: Ajinkya Ashokrao Pawar
   version: "1.0"
 ---
 

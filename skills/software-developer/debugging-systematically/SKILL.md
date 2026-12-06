@@ -3,7 +3,7 @@ name: debugging-systematically
 description: Guides a reproduce, hypothesise, test and narrow loop from an error message, stack trace or unexpected behaviour to a confirmed root cause. Use when a developer reports a bug, exception, crash, failing or flaky test, a regression after a deploy or upgrade, a works-on-my-machine problem, or code that behaves differently than expected, and wants help finding the cause rather than trying fixes at random.
 license: CC-BY-4.0
 metadata:
-  author: Ajinkya Pawar
+  author: Ajinkya Ashokrao Pawar
   version: "1.0"
 ---
 

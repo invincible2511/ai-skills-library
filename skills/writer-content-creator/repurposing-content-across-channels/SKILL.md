@@ -3,7 +3,7 @@ name: repurposing-content-across-channels
 description: Adapts one source piece into versions for a newsletter, LinkedIn post, short video script and thread, keeping every claim faithful to the source. Use when a writer, marketer, founder or creator has an article, talk, podcast transcript, report or case study and wants to repurpose it, turn a blog post into social posts, write a newsletter version, cut a short video script from it, or plan cross-posting without inventing new claims.
 license: CC-BY-4.0
 metadata:
-  author: Ajinkya Pawar
+  author: Ajinkya Ashokrao Pawar
   version: "1.0"
 ---
 

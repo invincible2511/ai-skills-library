@@ -3,7 +3,7 @@ name: writing-front-desk-procedures
 description: Writes front-desk standard operating procedures for a clinic or practice, covering check-in, registration, cancellations, no-shows and phone call routing. Use when a practice manager or reception lead needs a written SOP, a reception phone script, a call handling flow that passes clinical questions to clinical staff, a cancellation or did-not-attend procedure, new patient registration steps, or emergency call wording for reception staff.
 license: CC-BY-4.0
 metadata:
-  author: Ajinkya Pawar
+  author: Ajinkya Ashokrao Pawar
   version: "1.0"
 ---
 

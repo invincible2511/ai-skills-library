@@ -184,6 +184,6 @@ These skills are aids, not professional advice. Nothing here is legal, medical, 
 
 ## Licence
 
-- Original skill content in `skills/` and the website text: [CC BY 4.0](LICENSE-CONTENT), by Ajinkya Pawar. Reuse and adapt it freely with credit.
+- Original skill content in `skills/` and the website text: [CC BY 4.0](LICENSE-CONTENT), by Ajinkya Ashokrao Pawar. Reuse and adapt it freely with credit.
 - Scripts, workflows and configuration: [MIT](LICENSE).
 - Curated content in `curated/` keeps its original licences, as recorded in each folder and in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

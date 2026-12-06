@@ -3,7 +3,7 @@ name: creating-assessment-rubrics
 description: Builds an analytic rubric from a task and its learning objectives, with criteria, performance levels and observable descriptors, plus a student version. Use when a teacher wants a marking rubric, mark scheme, assessment criteria, success ladder or grading grid for an essay, project, presentation, practical or portfolio, or wants to make marking more consistent across a department through moderation.
 license: CC-BY-4.0
 metadata:
-  author: Ajinkya Pawar
+  author: Ajinkya Ashokrao Pawar
   version: "1.0"
 ---
 

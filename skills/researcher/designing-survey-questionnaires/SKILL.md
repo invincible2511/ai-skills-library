@@ -3,7 +3,7 @@ name: designing-survey-questionnaires
 description: Drafts a survey questionnaire from research questions, with constructs, neutral question wording, response scales, ordering, a pilot plan and consent notes. Use when a researcher, evaluator or analyst needs to design a survey, questionnaire, feedback form or Likert scale, check questions for leading or double-barrelled wording, plan a pilot or cognitive interviews, or prepare consent and data protection text for participants.
 license: CC-BY-4.0
 metadata:
-  author: Ajinkya Pawar
+  author: Ajinkya Ashokrao Pawar
   version: "1.0"
 ---
 
