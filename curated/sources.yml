@@ -1,0 +1,280 @@
+# Third-party skills vendored in curated/, fetched from upstream at the pinned commit. See THIRD_PARTY_NOTICES.md.
+- name: api-and-interface-design
+  path: curated/api-and-interface-design
+  repo: https://github.com/addyosmani/agent-skills
+  upstream_path: skills/api-and-interface-design
+  commit: 57d90c8b288b6d87787e6451f24af6e095ef4488
+  licence: MIT
+  author: Addy Osmani
+  category: architecture-and-design
+  summary: Guides the design of stable APIs and module boundaries, including REST and GraphQL contracts and type definitions.
+- name: architecture-designer
+  path: curated/architecture-designer
+  repo: https://github.com/Jeffallan/claude-skills
+  upstream_path: plugin/skills/architecture-designer
+  commit: 781572d084b03fdd9f048af030d1dd7c841a6e4b
+  licence: MIT
+  author: Jeffallan
+  category: architecture-and-design
+  summary: 'Guides high-level system architecture work: design reviews, architecture decision records, trade-off analysis and scalability planning.'
+- name: ci-cd-and-automation
+  path: curated/ci-cd-and-automation
+  repo: https://github.com/addyosmani/agent-skills
+  upstream_path: skills/ci-cd-and-automation
+  commit: 57d90c8b288b6d87787e6451f24af6e095ef4488
+  licence: MIT
+  author: Addy Osmani
+  category: devops-and-infrastructure
+  summary: Sets up and changes build and deployment pipelines with quality gates, test runners and deployment strategies.
+- name: cloud-architect
+  path: curated/cloud-architect
+  repo: https://github.com/Jeffallan/claude-skills
+  upstream_path: plugin/skills/cloud-architect
+  commit: 781572d084b03fdd9f048af030d1dd7c841a6e4b
+  licence: MIT
+  author: Jeffallan
+  category: devops-and-infrastructure
+  summary: Designs cloud architectures on AWS, Azure or GCP, with migration plans, cost optimisation and disaster recovery strategies.
+- name: database-optimizer
+  path: curated/database-optimizer
+  repo: https://github.com/Jeffallan/claude-skills
+  upstream_path: plugin/skills/database-optimizer
+  commit: 781572d084b03fdd9f048af030d1dd7c841a6e4b
+  licence: MIT
+  author: Jeffallan
+  category: data-and-databases
+  summary: Investigates slow PostgreSQL and MySQL queries with execution plans, index design, query rewrites and configuration tuning.
+- name: debugging-and-error-recovery
+  path: curated/debugging-and-error-recovery
+  repo: https://github.com/addyosmani/agent-skills
+  upstream_path: skills/debugging-and-error-recovery
+  commit: 57d90c8b288b6d87787e6451f24af6e095ef4488
+  licence: MIT
+  author: Addy Osmani
+  category: software-development
+  summary: A systematic root-cause debugging process for failing tests, broken builds and behaviour that does not match expectations.
+- name: deprecation-and-migration
+  path: curated/deprecation-and-migration
+  repo: https://github.com/addyosmani/agent-skills
+  upstream_path: skills/deprecation-and-migration
+  commit: 57d90c8b288b6d87787e6451f24af6e095ef4488
+  licence: MIT
+  author: Addy Osmani
+  category: software-development
+  summary: Plans deprecations and migrations of systems, APIs and schemas, including expand and contract changes without downtime.
+- name: devops-engineer
+  path: curated/devops-engineer
+  repo: https://github.com/Jeffallan/claude-skills
+  upstream_path: plugin/skills/devops-engineer
+  commit: 781572d084b03fdd9f048af030d1dd7c841a6e4b
+  licence: MIT
+  author: Jeffallan
+  category: devops-and-infrastructure
+  summary: Writes Dockerfiles, CI/CD pipelines, Kubernetes manifests and infrastructure as code, plus deployment and incident runbooks.
+- name: documentation-and-adrs
+  path: curated/documentation-and-adrs
+  repo: https://github.com/addyosmani/agent-skills
+  upstream_path: skills/documentation-and-adrs
+  commit: 57d90c8b288b6d87787e6451f24af6e095ef4488
+  licence: MIT
+  author: Addy Osmani
+  category: documents-and-writing
+  summary: Records architecture decisions and documents public APIs and features so that future engineers understand the reasoning.
+- name: fastapi-expert
+  path: curated/fastapi-expert
+  repo: https://github.com/Jeffallan/claude-skills
+  upstream_path: plugin/skills/fastapi-expert
+  commit: 781572d084b03fdd9f048af030d1dd7c841a6e4b
+  licence: MIT
+  author: Jeffallan
+  category: software-development
+  summary: Builds async Python APIs with FastAPI and Pydantic v2, covering endpoints, models, authentication and async database access.
+- name: frontend-design
+  path: curated/frontend-design
+  repo: https://github.com/anthropics/skills
+  upstream_path: skills/frontend-design
+  commit: c82f95bc9d46711013adb11f692bcd915f559ce0
+  licence: Apache-2.0
+  author: Anthropic, PBC
+  category: frontend-and-ui
+  summary: Guides distinctive, intentional visual design for new or reshaped user interfaces, avoiding templated defaults.
+- name: graphql-architect
+  path: curated/graphql-architect
+  repo: https://github.com/Jeffallan/claude-skills
+  upstream_path: plugin/skills/graphql-architect
+  commit: 781572d084b03fdd9f048af030d1dd7c841a6e4b
+  licence: MIT
+  author: Jeffallan
+  category: software-development
+  summary: Designs GraphQL schemas, resolvers with batching, federation and subscriptions, and reviews query performance.
+- name: java-architect
+  path: curated/java-architect
+  repo: https://github.com/Jeffallan/claude-skills
+  upstream_path: plugin/skills/java-architect
+  commit: 781572d084b03fdd9f048af030d1dd7c841a6e4b
+  licence: MIT
+  author: Jeffallan
+  category: software-development
+  summary: Guides enterprise Java with Spring Boot 3, microservices, reactive programming, JPA tuning and OAuth2 security.
+- name: kubernetes-specialist
+  path: curated/kubernetes-specialist
+  repo: https://github.com/Jeffallan/claude-skills
+  upstream_path: plugin/skills/kubernetes-specialist
+  commit: 781572d084b03fdd9f048af030d1dd7c841a6e4b
+  licence: MIT
+  author: Jeffallan
+  category: devops-and-infrastructure
+  summary: 'Writes and debugs Kubernetes workloads: manifests, RBAC, network policies, storage, Helm charts and resource sizing.'
+- name: mcp-builder
+  path: curated/mcp-builder
+  repo: https://github.com/anthropics/skills
+  upstream_path: skills/mcp-builder
+  commit: c82f95bc9d46711013adb11f692bcd915f559ce0
+  licence: Apache-2.0
+  author: Anthropic, PBC
+  category: ai-and-agents
+  summary: Guides building Model Context Protocol servers in Python or TypeScript with well-designed tools for language models.
+- name: microservices-architect
+  path: curated/microservices-architect
+  repo: https://github.com/Jeffallan/claude-skills
+  upstream_path: plugin/skills/microservices-architect
+  commit: 781572d084b03fdd9f048af030d1dd7c841a6e4b
+  licence: MIT
+  author: Jeffallan
+  category: architecture-and-design
+  summary: Decomposes systems into services with clear boundaries, communication patterns, sagas, event sourcing and resilience strategies.
+- name: observability-and-instrumentation
+  path: curated/observability-and-instrumentation
+  repo: https://github.com/addyosmani/agent-skills
+  upstream_path: skills/observability-and-instrumentation
+  commit: 57d90c8b288b6d87787e6451f24af6e095ef4488
+  licence: MIT
+  author: Addy Osmani
+  category: devops-and-infrastructure
+  summary: Adds logging, metrics, tracing and alerting so that production behaviour can be seen and diagnosed.
+- name: performance-optimization
+  path: curated/performance-optimization
+  repo: https://github.com/addyosmani/agent-skills
+  upstream_path: skills/performance-optimization
+  commit: 57d90c8b288b6d87787e6451f24af6e095ef4488
+  licence: MIT
+  author: Addy Osmani
+  category: software-development
+  summary: Finds and fixes performance problems across frontend, backend and database code, guided by measurement.
+- name: planning-and-task-breakdown
+  path: curated/planning-and-task-breakdown
+  repo: https://github.com/addyosmani/agent-skills
+  upstream_path: skills/planning-and-task-breakdown
+  commit: 57d90c8b288b6d87787e6451f24af6e095ef4488
+  licence: MIT
+  author: Addy Osmani
+  category: software-development
+  summary: Breaks a specification into ordered, implementable tasks with scope estimates and opportunities for parallel work.
+- name: postgres-pro
+  path: curated/postgres-pro
+  repo: https://github.com/Jeffallan/claude-skills
+  upstream_path: plugin/skills/postgres-pro
+  commit: 781572d084b03fdd9f048af030d1dd7c841a6e4b
+  licence: MIT
+  author: Jeffallan
+  category: data-and-databases
+  summary: PostgreSQL expertise for EXPLAIN analysis, JSONB, extensions, vacuum tuning, replication and monitoring.
+- name: python-pro
+  path: curated/python-pro
+  repo: https://github.com/Jeffallan/claude-skills
+  upstream_path: plugin/skills/python-pro
+  commit: 781572d084b03fdd9f048af030d1dd7c841a6e4b
+  licence: MIT
+  author: Jeffallan
+  category: software-development
+  summary: Writes typed, tested Python 3.11+ code with async patterns, dataclasses, pytest suites and strict type checking.
+- name: security-and-hardening
+  path: curated/security-and-hardening
+  repo: https://github.com/addyosmani/agent-skills
+  upstream_path: skills/security-and-hardening
+  commit: 57d90c8b288b6d87787e6451f24af6e095ef4488
+  licence: MIT
+  author: Addy Osmani
+  category: security
+  summary: Hardens code that handles untrusted input, authentication, sessions and data storage against common vulnerabilities.
+- name: skill-creator
+  path: curated/skill-creator
+  repo: https://github.com/anthropics/skills
+  upstream_path: skills/skill-creator
+  commit: c82f95bc9d46711013adb11f692bcd915f559ce0
+  licence: Apache-2.0
+  author: Anthropic, PBC
+  category: ai-and-agents
+  summary: Helps create, test and improve Agent Skills, including writing descriptions that trigger reliably and running evaluations.
+- name: spec-driven-development
+  path: curated/spec-driven-development
+  repo: https://github.com/addyosmani/agent-skills
+  upstream_path: skills/spec-driven-development
+  commit: 57d90c8b288b6d87787e6451f24af6e095ef4488
+  licence: MIT
+  author: Addy Osmani
+  category: software-development
+  summary: Writes a specification with objectives and scope before coding a new project, feature or significant change.
+- name: spring-boot-engineer
+  path: curated/spring-boot-engineer
+  repo: https://github.com/Jeffallan/claude-skills
+  upstream_path: plugin/skills/spring-boot-engineer
+  commit: 781572d084b03fdd9f048af030d1dd7c841a6e4b
+  licence: MIT
+  author: Jeffallan
+  category: software-development
+  summary: Builds Spring Boot 3 services with REST and reactive endpoints, Spring Data, Spring Security and cloud configuration.
+- name: sql-pro
+  path: curated/sql-pro
+  repo: https://github.com/Jeffallan/claude-skills
+  upstream_path: plugin/skills/sql-pro
+  commit: 781572d084b03fdd9f048af030d1dd7c841a6e4b
+  licence: MIT
+  author: Jeffallan
+  category: data-and-databases
+  summary: Writes and optimises SQL across dialects, including complex joins, window functions, CTEs and schema design.
+- name: sre-engineer
+  path: curated/sre-engineer
+  repo: https://github.com/Jeffallan/claude-skills
+  upstream_path: plugin/skills/sre-engineer
+  commit: 781572d084b03fdd9f048af030d1dd7c841a6e4b
+  licence: MIT
+  author: Jeffallan
+  category: devops-and-infrastructure
+  summary: 'Applies site reliability practice: SLIs and SLOs, error budgets, incident response, capacity planning and toil reduction.'
+- name: terraform-engineer
+  path: curated/terraform-engineer
+  repo: https://github.com/Jeffallan/claude-skills
+  upstream_path: plugin/skills/terraform-engineer
+  commit: 781572d084b03fdd9f048af030d1dd7c841a6e4b
+  licence: MIT
+  author: Jeffallan
+  category: devops-and-infrastructure
+  summary: Writes Terraform modules and configurations with state management, testing and multi-environment workflows.
+- name: test-driven-development
+  path: curated/test-driven-development
+  repo: https://github.com/addyosmani/agent-skills
+  upstream_path: skills/test-driven-development
+  commit: 57d90c8b288b6d87787e6451f24af6e095ef4488
+  licence: MIT
+  author: Addy Osmani
+  category: testing-and-quality
+  summary: 'Applies a test-first workflow: write a failing test, make it pass, then refactor, for features and bug fixes.'
+- name: theme-factory
+  path: curated/theme-factory
+  repo: https://github.com/anthropics/skills
+  upstream_path: skills/theme-factory
+  commit: c82f95bc9d46711013adb11f692bcd915f559ce0
+  licence: Apache-2.0
+  author: Anthropic, PBC
+  category: frontend-and-ui
+  summary: Applies a consistent colour and font theme to slides, documents and web pages from a set of ready-made themes.
+- name: webapp-testing
+  path: curated/webapp-testing
+  repo: https://github.com/anthropics/skills
+  upstream_path: skills/webapp-testing
+  commit: c82f95bc9d46711013adb11f692bcd915f559ce0
+  licence: Apache-2.0
+  author: Anthropic, PBC
+  category: testing-and-quality
+  summary: 'Tests local web applications with Playwright scripts: checking behaviour, capturing screenshots and reading browser logs.'

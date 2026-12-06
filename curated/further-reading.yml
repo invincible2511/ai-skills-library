@@ -1,0 +1,181 @@
+# Skills that are linked, not redistributed, because of their licence or packaging.
+- name: a11y-audit
+  repo: https://github.com/borghei/Claude-Skills
+  licence: MIT with Commons Clause
+  author: borghei
+  reason: Commons Clause restricts selling, so it is not an open licence for redistribution here.
+  summary: Scans web pages for accessibility problems and colour contrast against WCAG.
+- name: archify
+  repo: https://github.com/tt-a1i/archify
+  licence: Apache-2.0 (repository); skill front matter says MIT
+  author: tt-a1i
+  reason: Licence statements disagree and the skill bundles font files.
+  summary: Creates architecture, workflow and sequence diagrams as standalone interactive HTML.
+- name: architecture-diagram
+  repo: https://github.com/konraddzbik/architecture-diagram-skill
+  licence: MIT
+  author: Konrad Dzbik
+  reason: Licence verified as open; not vendored in this first release to keep the curated set small.
+  summary: Builds interactive, click-through architecture diagrams as a single HTML file.
+- name: brand-guidelines
+  repo: https://github.com/anthropics/skills/tree/main/skills/brand-guidelines
+  licence: Apache-2.0
+  author: Anthropic
+  reason: Applies one company's own brand, so it is useful only as an example.
+  summary: Applies Anthropic brand colours and typography to artifacts.
+- name: canvas-design
+  repo: https://github.com/anthropics/skills/tree/main/skills/canvas-design
+  licence: Apache-2.0
+  author: Anthropic
+  reason: Bundles font files under their own licences; linked to keep licensing simple.
+  summary: Creates visual art and posters as PNG or PDF from a design philosophy.
+- name: claude-plugins-official
+  repo: https://github.com/anthropics/claude-plugins-official
+  licence: Apache-2.0 (repository); individual plugins vary
+  author: Anthropic and plugin authors
+  reason: Plugin skills depend on their plugin's commands and hooks; install them through the plugin marketplace.
+  summary: The official Claude Code plugin marketplace, with skills for plugin development, MCP servers, security review and more.
+- name: codeql
+  repo: https://github.com/trailofbits/skills/tree/main/plugins/static-analysis/skills/codeql
+  licence: CC-BY-SA-4.0
+  author: Trail of Bits
+  reason: Share-alike licence; linked rather than mixed into this repository.
+  summary: Runs CodeQL data flow and taint analysis to find security vulnerabilities across many languages.
+- name: database-schema-designer
+  repo: https://github.com/onewave-ai/claude-skills
+  licence: MIT
+  author: OneWave AI
+  reason: Licence verified as open; not vendored in this first release to keep the curated set small.
+  summary: Designs relational and document database schemas, indexes and migrations from requirements.
+- name: docx
+  repo: https://github.com/anthropics/skills/tree/main/skills/docx
+  licence: Proprietary (source-available)
+  author: Anthropic
+  reason: Licence does not permit redistribution.
+  summary: Creates and edits Word documents.
+- name: env-secrets-manager
+  repo: https://github.com/borghei/Claude-Skills
+  licence: MIT with Commons Clause
+  author: borghei
+  reason: Commons Clause restricts selling, so it is not an open licence for redistribution here.
+  summary: 'Manages environment files and secrets: scaffolding, validation, leak detection and rotation.'
+- name: migration-architect
+  repo: https://github.com/borghei/Claude-Skills
+  licence: MIT with Commons Clause
+  author: borghei
+  reason: Commons Clause restricts selling, so it is not an open licence for redistribution here.
+  summary: Plans zero-downtime migrations with compatibility checks and rollback strategies.
+- name: mutation-testing
+  repo: https://github.com/trailofbits/skills/tree/main/plugins/mutation-testing/skills/mutation-testing
+  licence: CC-BY-SA-4.0
+  author: Trail of Bits
+  reason: Share-alike licence; linked rather than mixed into this repository.
+  summary: Sets up mutation testing campaigns and analyses surviving mutants.
+- name: observability-designer
+  repo: https://github.com/borghei/Claude-Skills
+  licence: MIT with Commons Clause
+  author: borghei
+  reason: Commons Clause restricts selling, so it is not an open licence for redistribution here.
+  summary: Designs SLIs, SLOs, alerting and dashboards for production services.
+- name: opensearch-skills
+  repo: https://github.com/opensearch-project/opensearch-agent-skills
+  licence: Apache-2.0
+  author: OpenSearch Contributors
+  reason: Licence verified as open; not vendored in this first release to keep the curated set small.
+  summary: Builds OpenSearch search applications and log analytics, including vector and hybrid search.
+- name: pdf
+  repo: https://github.com/anthropics/skills/tree/main/skills/pdf
+  licence: Proprietary (source-available)
+  author: Anthropic
+  reason: Licence does not permit redistribution.
+  summary: Reads, fills, merges and creates PDF files.
+- name: ponytail
+  repo: https://github.com/DietrichGebert/ponytail
+  licence: MIT
+  author: DietrichGebert
+  reason: Licence verified as open; not vendored in this first release to keep the curated set small.
+  summary: Pushes coding work towards the simplest solution that works, avoiding unnecessary code and dependencies.
+- name: pptx
+  repo: https://github.com/anthropics/skills/tree/main/skills/pptx
+  licence: Proprietary (source-available)
+  author: Anthropic
+  reason: Licence does not permit redistribution.
+  summary: Creates and edits PowerPoint presentations.
+- name: property-based-testing
+  repo: https://github.com/trailofbits/skills/tree/main/plugins/property-based-testing/skills/property-based-testing
+  licence: CC-BY-SA-4.0
+  author: Trail of Bits
+  reason: Share-alike licence; linked rather than mixed into this repository.
+  summary: Writes and reviews property-based tests with Hypothesis, fast-check, proptest and similar tools.
+- name: sarif-parsing
+  repo: https://github.com/trailofbits/skills/tree/main/plugins/static-analysis/skills/sarif-parsing
+  licence: CC-BY-SA-4.0
+  author: Trail of Bits
+  reason: Share-alike licence; linked rather than mixed into this repository.
+  summary: Parses, filters and deduplicates SARIF results from static analysis tools.
+- name: secrets-vault-manager
+  repo: https://github.com/borghei/Claude-Skills
+  licence: MIT with Commons Clause
+  author: borghei
+  reason: Commons Clause restricts selling, so it is not an open licence for redistribution here.
+  summary: Generates Vault configurations and plans secret rotation.
+- name: security-pentest-planner
+  repo: https://github.com/onewave-ai/claude-skills
+  licence: MIT
+  author: OneWave AI
+  reason: Licence verified as open; not vendored in this first release to keep the curated set small.
+  summary: Plans authorised penetration tests for web applications from their code and configuration.
+- name: semgrep
+  repo: https://github.com/trailofbits/skills/tree/main/plugins/static-analysis/skills/semgrep
+  licence: CC-BY-SA-4.0
+  author: Trail of Bits
+  reason: Share-alike licence; linked rather than mixed into this repository.
+  summary: Runs Semgrep security scans with ruleset selection, approval and SARIF output.
+- name: semgrep-rule-creator
+  repo: https://github.com/trailofbits/skills/tree/main/plugins/semgrep-rule-creator/skills/semgrep-rule-creator
+  licence: CC-BY-SA-4.0
+  author: Trail of Bits
+  reason: Share-alike licence; linked rather than mixed into this repository.
+  summary: Writes custom Semgrep rules for vulnerabilities and bug patterns.
+- name: senior-data-engineer
+  repo: https://github.com/borghei/Claude-Skills
+  licence: MIT with Commons Clause
+  author: borghei
+  reason: Commons Clause restricts selling, so it is not an open licence for redistribution here.
+  summary: Designs batch and streaming data pipelines with Airflow, dbt, Spark and Kafka.
+- name: supply-chain-risk-auditor
+  repo: https://github.com/trailofbits/skills/tree/main/plugins/supply-chain-risk-auditor/skills/supply-chain-risk-auditor
+  licence: CC-BY-SA-4.0
+  author: Trail of Bits
+  reason: Share-alike licence; linked rather than mixed into this repository.
+  summary: Audits project dependencies for supply chain risk.
+- name: system-design
+  repo: https://github.com/pinchen147/system-design-skill
+  licence: MIT
+  author: pinchen147
+  reason: Upstream front matter is not valid YAML, so strict skill validators reject it unchanged.
+  summary: Evidence-based system design with capacity estimates, candidate architectures, trade-offs and decision records.
+- name: ui-ux-pro-max
+  repo: https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
+  licence: MIT
+  author: nextlevelbuilder
+  reason: Large data bundle (about 4 MB); better installed from the source.
+  summary: UI and UX design guidance with searchable styles, palettes, font pairings and stack advice.
+- name: variant-analysis
+  repo: https://github.com/trailofbits/skills/tree/main/plugins/variant-analysis/skills/variant-analysis
+  licence: CC-BY-SA-4.0
+  author: Trail of Bits
+  reason: Share-alike licence; linked rather than mixed into this repository.
+  summary: Finds other instances of a known bug pattern across a codebase.
+- name: web-interface-guidelines
+  repo: https://github.com/vercel-labs/web-interface-guidelines
+  licence: MIT
+  author: Vercel
+  reason: Upstream publishes the guidelines, not this skill wrapper, and the wrapper's origin could not be verified.
+  summary: Interface guidelines for accessible, fast and polished web user interfaces.
+- name: xlsx
+  repo: https://github.com/anthropics/skills/tree/main/skills/xlsx
+  licence: Proprietary (source-available)
+  author: Anthropic
+  reason: Licence does not permit redistribution.
+  summary: Creates and analyses Excel spreadsheets.
