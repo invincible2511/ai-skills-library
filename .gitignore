@@ -1,0 +1,20 @@
+# Generated website source and output
+/docs/
+/site/
+/mkdocs.site.yml
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local environment
+.env
+.env.*

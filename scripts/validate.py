@@ -1,0 +1,360 @@
+"""Validate every skill in the repository.
+
+Checks original skills in skills/ against the Agent Skills format and this
+repository's house rules, checks curated skills in curated/ for licence and
+attribution, checks relative links in all Markdown files, and checks that the
+generated indexes are up to date.
+
+    python scripts/validate.py
+
+Exits 1 if any error is found. Warnings are printed but do not fail the run.
+"""
+
+from __future__ import annotations
+
+import re
+import subprocess
+import sys
+from pathlib import Path
+
+from library import (
+    CURATED_DIR,
+    ROOT,
+    SKILLS_DIR,
+    load_curated_sources,
+    load_further_reading,
+    load_roles,
+    read_text,
+    skill_dirs,
+    split_front_matter,
+    first_sentence,
+)
+
+# Limits from the Agent Skills specification (agentskills.io/specification)
+# and Anthropic's skill authoring guidance.
+NAME_RE = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
+NAME_MAX = 64
+DESCRIPTION_MAX = 1024
+COMPATIBILITY_MAX = 500
+RESERVED_WORDS = ("anthropic", "claude")
+ALLOWED_KEYS = {"name", "description", "license", "compatibility", "metadata", "allowed-tools"}
+BODY_MAX_LINES = 500
+
+# House rules for original skills.
+SUMMARY_MAX = 160
+REQUIRED_SECTIONS = [
+    "When to use",
+    "When not to use",
+    "Inputs to ask for",
+    "Steps",
+    "Output format",
+    "Example",
+    "Limits and safety",
+]
+BANNED_CHARS = {"—": "em dash", "–": "en dash"}
+EMOJI_RE = re.compile("[\U0001F000-\U0001FAFF☀-➿️]")
+
+PERMISSIVE = {"MIT", "Apache-2.0", "BSD-2-Clause", "BSD-3-Clause", "ISC", "CC-BY-4.0", "CC0-1.0"}
+SHARE_ALIKE = {"CC-BY-SA-4.0"}
+ATTRIBUTION_RE = re.compile(r"\A\s*> Curated from \[[^\]]+\]\(https://github\.com/[^)]+\) at commit `[0-9a-f]{7,40}`")
+LICENCE_FILES = ("LICENSE", "LICENSE.txt", "LICENSE.md")
+
+LINK_RE = re.compile(r"(?<!\!)\[[^\]]*\]\(([^)\s]+)(?:\s+\"[^\"]*\")?\)|!\[[^\]]*\]\(([^)\s]+)\)")
+FENCE_RE = re.compile(r"^(`{3,}|~{3,}).*?^\1\s*$", re.DOTALL | re.MULTILINE)
+INLINE_CODE_RE = re.compile(r"`[^`\n]+`")
+SKIP_DIRS = {".git", "docs", "site", "site-pages", "node_modules", ".venv", "venv", "__pycache__"}
+
+
+class Report:
+    def __init__(self) -> None:
+        self.errors: list[str] = []
+        self.warnings: list[str] = []
+
+    def error(self, where: Path | str, msg: str) -> None:
+        self.errors.append(f"{rel(where)}: {msg}")
+
+    def warn(self, where: Path | str, msg: str) -> None:
+        self.warnings.append(f"{rel(where)}: {msg}")
+
+
+def rel(p: Path | str) -> str:
+    if isinstance(p, Path):
+        try:
+            return p.relative_to(ROOT).as_posix()
+        except ValueError:
+            return str(p)
+    return p
+
+
+def check_spec(report: Report, skill_md: Path, folder: str, strict: bool) -> tuple[dict, str] | None:
+    """Agent Skills format checks. Problems are errors when strict, warnings otherwise."""
+    flag = report.error if strict else report.warn
+    try:
+        meta, body = split_front_matter(read_text(skill_md))
+    except ValueError as exc:
+        report.error(skill_md, str(exc))
+        return None
+
+    name = meta.get("name")
+    if not isinstance(name, str) or not name:
+        report.error(skill_md, "front matter `name` is missing")
+    else:
+        if len(name) > NAME_MAX:
+            flag(skill_md, f"`name` is longer than {NAME_MAX} characters")
+        if not NAME_RE.match(name):
+            flag(skill_md, "`name` must be lowercase letters, numbers and single hyphens")
+        if name != folder:
+            flag(skill_md, f"`name` ({name}) does not match the folder name ({folder})")
+        if any(word in name for word in RESERVED_WORDS):
+            flag(skill_md, "`name` must not contain a reserved word (anthropic, claude)")
+
+    desc = meta.get("description")
+    if not isinstance(desc, str) or not desc.strip():
+        report.error(skill_md, "front matter `description` is missing")
+    else:
+        if len(desc) > DESCRIPTION_MAX:
+            flag(skill_md, f"`description` is {len(desc)} characters; the limit is {DESCRIPTION_MAX}")
+        if re.search(r"<[^>]*>", desc):
+            flag(skill_md, "`description` must not contain XML tags")
+
+    unknown = set(meta) - ALLOWED_KEYS
+    if unknown:
+        flag(skill_md, f"unknown front matter keys: {', '.join(sorted(unknown))}")
+    if "compatibility" in meta and len(str(meta["compatibility"])) > COMPATIBILITY_MAX:
+        flag(skill_md, f"`compatibility` is longer than {COMPATIBILITY_MAX} characters")
+    if "metadata" in meta and not (
+        isinstance(meta["metadata"], dict) and all(isinstance(v, str) for v in meta["metadata"].values())
+    ):
+        flag(skill_md, "`metadata` must map string keys to string values")
+    if len(body.splitlines()) > BODY_MAX_LINES:
+        flag(skill_md, f"body is over {BODY_MAX_LINES} lines; move detail into supporting files")
+    return meta, body
+
+
+def strip_code(text: str) -> str:
+    return INLINE_CODE_RE.sub("", FENCE_RE.sub("", text))
+
+
+def check_style(report: Report, path: Path) -> None:
+    text = read_text(path)
+    for char, label in BANNED_CHARS.items():
+        if char in text:
+            report.error(path, f"contains an {label}; use a comma, colon or full stop")
+    if EMOJI_RE.search(text):
+        report.error(path, "contains emoji")
+
+
+def check_original_skill(report: Report, skill_dir: Path, names: dict[str, Path]) -> None:
+    skill_md = skill_dir / "SKILL.md"
+    prompt_md = skill_dir / "PROMPT.md"
+    if not skill_md.is_file():
+        report.error(skill_dir, "missing SKILL.md")
+        return
+    if not prompt_md.is_file():
+        report.error(skill_dir, "missing PROMPT.md")
+
+    parsed = check_spec(report, skill_md, skill_dir.name, strict=True)
+    if parsed is None:
+        return
+    meta, body = parsed
+    register_name(report, names, meta.get("name"), skill_dir)
+
+    desc = str(meta.get("description", ""))
+    if len(first_sentence(desc)) > SUMMARY_MAX:
+        report.error(skill_md, f"first sentence of `description` is over {SUMMARY_MAX} characters (used as the summary)")
+    if meta.get("license") != "CC-BY-4.0":
+        report.error(skill_md, "`license` should be CC-BY-4.0 for original skills")
+
+    headings = re.findall(r"^## (.+?)\s*$", strip_fences(body), re.MULTILINE)
+    positions = []
+    for section in REQUIRED_SECTIONS:
+        if section not in headings:
+            report.error(skill_md, f"missing section `## {section}`")
+        else:
+            positions.append(headings.index(section))
+    if positions != sorted(positions):
+        report.error(skill_md, "sections are not in the standard order")
+    if not re.search(r"^# \S", strip_fences(body), re.MULTILINE):
+        report.error(skill_md, "body needs an H1 title")
+
+    if prompt_md.is_file():
+        prompt = read_text(prompt_md)
+        if not prompt.startswith("# "):
+            report.error(prompt_md, "must start with an H1 title")
+        if len(re.findall(r"^```text\s*$", prompt, re.MULTILINE)) != 1:
+            report.error(prompt_md, "must contain exactly one ```text block with the prompt")
+
+    for md in sorted(skill_dir.glob("*.md")):
+        if md.is_file():
+            check_style(report, md)
+    for extra in skill_dir.iterdir():
+        if extra.is_file() and extra.suffix == ".md" and extra.name not in {"SKILL.md", "PROMPT.md"}:
+            if not read_text(extra).startswith("# "):
+                report.error(extra, "supporting files must start with an H1 title")
+
+
+def strip_fences(text: str) -> str:
+    return FENCE_RE.sub("", text)
+
+
+def register_name(report: Report, names: dict[str, Path], name, where: Path) -> None:
+    if not isinstance(name, str):
+        return
+    if name in names:
+        report.error(where, f"skill name `{name}` is already used by {rel(names[name])}")
+    else:
+        names[name] = where
+
+
+def check_original(report: Report, names: dict[str, Path]) -> int:
+    roles = load_roles()
+    role_ids = [r["id"] for r in roles]
+    for r in roles:
+        for key in ("id", "title", "audience", "intro"):
+            if not r.get(key):
+                report.error(SKILLS_DIR / "roles.yml", f"role {r.get('id', '?')} is missing `{key}`")
+    dirs = {p.name for p in SKILLS_DIR.iterdir() if p.is_dir()}
+    for missing in sorted(set(role_ids) - dirs):
+        report.error(SKILLS_DIR / "roles.yml", f"role `{missing}` has no folder")
+    for extra in sorted(dirs - set(role_ids)):
+        report.error(SKILLS_DIR / extra, "folder is not listed in skills/roles.yml")
+
+    count = 0
+    for role_id in role_ids:
+        role_dir = SKILLS_DIR / role_id
+        if not role_dir.is_dir():
+            continue
+        found = skill_dirs(role_dir)
+        if not found:
+            report.error(role_dir, "role has no skills")
+        for d in found:
+            check_original_skill(report, d, names)
+            count += 1
+    return count
+
+
+def check_curated(report: Report, names: dict[str, Path]) -> int:
+    if not CURATED_DIR.is_dir():
+        return 0
+    sources = load_curated_sources()
+    by_path = {}
+    for i, s in enumerate(sources):
+        for key in ("name", "path", "repo", "upstream_path", "commit", "licence", "author", "category", "summary"):
+            if key not in s or s[key] in (None, ""):
+                if key != "upstream_path":
+                    report.error(CURATED_DIR / "sources.yml", f"entry {i} ({s.get('name', '?')}) is missing `{key}`")
+        by_path[str(s.get("path", "")).rstrip("/")] = s
+
+    folders = []
+    for d in sorted(CURATED_DIR.iterdir()):
+        if not d.is_dir():
+            continue
+        if d.name == "share-alike":
+            folders += sorted(p for p in d.iterdir() if p.is_dir())
+        else:
+            folders.append(d)
+
+    for d in folders:
+        relpath = rel(d)
+        entry = by_path.get(relpath)
+        if entry is None:
+            report.error(d, "curated folder has no entry in curated/sources.yml")
+            continue
+        share_alike = d.parent.name == "share-alike"
+        licence = entry.get("licence")
+        if share_alike and licence not in SHARE_ALIKE:
+            report.error(d, f"only share-alike licences belong in curated/share-alike (found {licence})")
+        if not share_alike and licence not in PERMISSIVE:
+            report.error(d, f"licence {licence} is not on the permissive list; use share-alike or link-only")
+        if not any((d / f).is_file() for f in LICENCE_FILES):
+            report.error(d, "missing LICENSE file with the upstream licence text")
+        if licence == "Apache-2.0" and entry.get("notice_required") and not (d / "NOTICE").is_file():
+            report.error(d, "upstream has a NOTICE file; copy it into the folder")
+        skill_md = d / "SKILL.md"
+        if not skill_md.is_file():
+            report.error(d, "missing SKILL.md")
+            continue
+        parsed = check_spec(report, skill_md, d.name, strict=False)
+        if parsed is None:
+            continue
+        meta, body = parsed
+        if entry.get("name") != d.name:
+            report.error(CURATED_DIR / "sources.yml", f"name `{entry.get('name')}` does not match folder {relpath}")
+        if not ATTRIBUTION_RE.match(body):
+            report.error(skill_md, "SKILL.md body must start with the `> Curated from [...]` attribution note")
+        elif share_alike and "remain under CC BY-SA" not in body.split("\n\n", 1)[0]:
+            report.error(skill_md, "share-alike attribution must say the files remain under CC BY-SA")
+        register_name(report, names, meta.get("name"), d)
+
+    folder_paths = {rel(d) for d in folders}
+    for path in by_path:
+        if path not in folder_paths:
+            report.error(CURATED_DIR / "sources.yml", f"entry points to a missing folder: {path}")
+
+    for i, f in enumerate(load_further_reading()):
+        for key in ("name", "repo", "licence", "reason", "summary"):
+            if not f.get(key):
+                report.error(CURATED_DIR / "further-reading.yml", f"entry {i} ({f.get('name', '?')}) is missing `{key}`")
+    return len(folders)
+
+
+def markdown_files() -> list[Path]:
+    out = []
+    for p in ROOT.rglob("*.md"):
+        parts = set(p.relative_to(ROOT).parts)
+        if parts & SKIP_DIRS:
+            continue
+        out.append(p)
+    return sorted(out)
+
+
+def check_links(report: Report) -> int:
+    checked = 0
+    for md in markdown_files():
+        curated = CURATED_DIR in md.parents
+        text = strip_code(read_text(md))
+        for match in LINK_RE.finditer(text):
+            target = match.group(1) or match.group(2)
+            if re.match(r"^[a-z][a-z0-9+.-]*:", target, re.IGNORECASE) or target.startswith("#"):
+                continue
+            path_part = target.split("#", 1)[0].split("?", 1)[0]
+            if not path_part:
+                continue
+            resolved = (ROOT / path_part.lstrip("/")) if path_part.startswith("/") else (md.parent / path_part)
+            checked += 1
+            if not resolved.exists():
+                (report.warn if curated else report.error)(md, f"broken link: {target}")
+    return checked
+
+
+def check_indexes(report: Report) -> None:
+    result = subprocess.run(
+        [sys.executable, str(Path(__file__).with_name("build_index.py")), "--check"],
+        capture_output=True,
+        text=True,
+    )
+    if result.returncode != 0:
+        report.error("indexes", result.stdout.strip() or result.stderr.strip())
+
+
+def main() -> int:
+    report = Report()
+    names: dict[str, Path] = {}
+    original = check_original(report, names)
+    curated = check_curated(report, names)
+    links = check_links(report)
+    check_indexes(report)
+
+    for w in report.warnings:
+        print(f"warning: {w}")
+    for e in report.errors:
+        print(f"error: {e}")
+    print(
+        f"\nChecked {original} original skills, {curated} curated skills and {links} relative links: "
+        f"{len(report.errors)} errors, {len(report.warnings)} warnings."
+    )
+    return 1 if report.errors else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

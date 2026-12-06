@@ -1,0 +1,92 @@
+# Order and wording of the roles. Every folder in skills/ must be listed here.
+# `audience` completes the phrase "AI skills for ..." and is used in page titles.
+
+- id: general
+  title: General
+  audience: everyone
+  intro: Everyday tasks that come up in almost any job, such as summarising, writing hard emails, deciding and planning.
+
+- id: software-developer
+  title: Software developer
+  audience: software developers
+  intro: Reviewing code, debugging, writing design documents and postmortems, and getting up to speed on unfamiliar code.
+
+- id: qa-tester
+  title: QA tester
+  audience: QA testers
+  intro: Test design from user stories, clear bug reports and exploratory testing sessions.
+
+- id: product-manager
+  title: Product manager
+  audience: product managers
+  intro: Requirements, customer feedback synthesis, prioritisation and user research planning.
+
+- id: people-manager
+  title: Engineering and people manager
+  audience: engineering and people managers
+  intro: One-to-ones, evidence-based performance reviews and difficult feedback conversations.
+
+- id: designer-artist
+  title: Designer and artist
+  audience: designers and artists
+  intro: Creative briefs, design critique, interface copy and presenting design decisions.
+
+- id: writer-content-creator
+  title: Writer and content creator
+  audience: writers and content creators
+  intro: Outlining articles, editing for clarity and repurposing content across channels.
+
+- id: teacher
+  title: Teacher
+  audience: teachers
+  intro: Lesson planning with differentiation, rubrics, quiz questions, parent communication and adapting texts.
+
+- id: student
+  title: Student
+  audience: students
+  intro: Study plans, self-testing and understanding hard ideas, without outsourcing the learning.
+
+- id: job-seeker
+  title: Job seeker
+  audience: job seekers
+  intro: Honest resume tailoring, cover letters, interview preparation and offer negotiation.
+
+- id: small-business-owner
+  title: Small business owner
+  audience: small business owners
+  intro: Review replies, payment reminders, customer policies and standard operating procedures.
+
+- id: sales-marketing
+  title: Sales and marketing
+  audience: sales and marketing teams
+  intro: Discovery calls, honest outreach, objection handling and ad copy that stays within the facts.
+
+- id: customer-support
+  title: Customer support
+  audience: customer support teams
+  intro: Accurate replies, de-escalation, help centre articles and clean escalation handoffs.
+
+- id: mechanic-automotive
+  title: Mechanic and automotive technician
+  audience: mechanics and automotive technicians
+  intro: Symptom-led diagnostic plans, trouble code test plans, repair orders and customer explanations.
+
+- id: electrician-trades
+  title: Electrician and trades
+  audience: electricians and trades professionals
+  intro: Troubleshooting plans, customer quotes, material lists and safety briefings, with safety first.
+
+- id: healthcare-admin
+  title: Healthcare administrator
+  audience: healthcare administrators
+  intro: Administrative tasks only, such as patient message templates, front desk procedures and billing explanations.
+
+- id: finance-accounting-clerk
+  title: Finance and accounting clerk
+  audience: finance and accounting clerks
+  intro: Bookkeeping tasks such as categorising transactions, reconciliations, month-end checklists and spreadsheet formulas.
+
+- id: researcher
+  title: Researcher
+  audience: researchers
+  intro: Literature reviews, survey design, analysis plans and responses to peer review.

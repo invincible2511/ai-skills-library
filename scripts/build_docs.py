@@ -1,0 +1,298 @@
+"""Assemble the MkDocs site source in docs/ from skills/ and curated/.
+
+    python scripts/build_docs.py
+    mkdocs build --strict -f mkdocs.site.yml
+
+docs/ and mkdocs.site.yml are generated; do not edit them by hand.
+Hand-written site pages live in site-pages/.
+"""
+
+from __future__ import annotations
+
+import re
+import shutil
+from pathlib import Path
+
+import yaml
+
+from library import (
+    ROOT,
+    load_curated_sources,
+    load_further_reading,
+    load_original_skills,
+    load_roles,
+    md_escape_cell,
+    read_text,
+    repo_blob,
+    repo_tree,
+    split_front_matter,
+)
+
+DOCS = ROOT / "docs"
+PAGES = ROOT / "site-pages"
+LINK_RE = re.compile(r"(!?)\[([^\]]*)\]\(([^)\s]+)((?:\s+\"[^\"]*\")?)\)")
+FENCE_RE = re.compile(r"^(`{3,}|~{3,}).*?^\1\s*$", re.DOTALL | re.MULTILINE)
+CATEGORY_TITLES = {
+    "software-development": "Software development",
+    "testing-and-quality": "Testing and quality",
+    "security": "Security",
+    "data-and-databases": "Data and databases",
+    "devops-and-infrastructure": "DevOps and infrastructure",
+    "architecture-and-design": "Architecture and design",
+    "frontend-and-ui": "Frontend and UI",
+    "documents-and-writing": "Documents and writing",
+    "ai-and-agents": "AI and agents",
+    "general": "General",
+}
+
+
+def meta_description(text: str, limit: int = 160) -> str:
+    text = " ".join(text.split())
+    if len(text) <= limit:
+        return text
+    cut = text[: limit - 1].rsplit(" ", 1)[0].rstrip(",;:")
+    return cut + "."
+
+
+def page(front: dict, body: str) -> str:
+    return "---\n" + yaml.safe_dump(front, sort_keys=False, allow_unicode=True, width=1000) + "---\n\n" + body.strip() + "\n"
+
+
+def write(path: Path, text: str) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(text, encoding="utf-8", newline="\n")
+
+
+def outside_fences(text: str, fn) -> str:
+    """Apply fn to the parts of text that are not fenced code blocks."""
+    out, last = [], 0
+    for m in FENCE_RE.finditer(text):
+        out.append(fn(text[last:m.start()]))
+        out.append(m.group(0))
+        last = m.end()
+    out.append(fn(text[last:]))
+    return "".join(out)
+
+
+def strip_h1(body: str) -> tuple[str, str]:
+    match = re.search(r"^# (.+)\n", body, re.MULTILINE)
+    if not match:
+        return "", body
+    return match.group(1).strip(), body[: match.start()] + body[match.end():]
+
+
+def rewrite_repo_links(text: str, source_dir: Path) -> str:
+    """Point relative links at the file on GitHub, for pages whose neighbours are not part of the site."""
+
+    def fix(m: re.Match) -> str:
+        bang, label, target, title = m.groups()
+        if re.match(r"^[a-z][a-z0-9+.-]*:", target, re.IGNORECASE) or target.startswith("#"):
+            return m.group(0)
+        path_part, _, anchor = target.partition("#")
+        resolved = (source_dir / path_part).resolve()
+        try:
+            rel = resolved.relative_to(ROOT).as_posix()
+        except ValueError:
+            return label
+        if bang:
+            url = f"https://raw.githubusercontent.com/invincible2511/ai-skills-library/main/{rel}"
+        else:
+            url = repo_tree(rel) if resolved.is_dir() else repo_blob(rel)
+        return f"{bang}[{label}]({url}{'#' + anchor if anchor else ''}{title})"
+
+    def fix_part(part: str) -> str:
+        # Leave inline code alone; it often shows link syntax as an example.
+        pieces = re.split(r"(`[^`\n]+`)", part)
+        return "".join(p if p.startswith("`") else LINK_RE.sub(fix, p) for p in pieces)
+
+    return outside_fences(text, fix_part)
+
+
+def prompt_section(prompt_path: Path) -> str:
+    _, body = strip_h1(read_text(prompt_path))
+    return "## Copy-paste prompt\n\n" + body.strip()
+
+
+def build_original(roles: list[dict], grouped: dict) -> list:
+    nav = []
+    for role in roles:
+        skills = grouped.get(role["id"], [])
+        role_dir = DOCS / role["id"]
+        lines = [f"# AI skills for {role['audience']}", "", role["intro"], ""]
+        lines += ["| Skill | What it does |", "|-------|--------------|"]
+        for s in skills:
+            lines.append(f"| [{md_escape_cell(s.title)}]({s.folder}/index.md) | {md_escape_cell(s.summary)} |")
+        lines += ["", "Every skill works as an Agent Skill for Claude and as a copy-paste prompt for any assistant. "
+                  "See [how to use these skills](../how-to-use.md)."]
+        write(role_dir / "index.md", page(
+            {
+                "title": f"AI skills and prompts for {role['audience']}",
+                "description": meta_description(
+                    f"Ready-to-use AI skills and copy-paste prompts for {role['audience']}. {role['intro']}"
+                ),
+            },
+            "\n".join(lines),
+        ))
+
+        role_nav: list = [f"{role['id']}/index.md"]
+        for s in skills:
+            target = role_dir / s.folder
+            title, rest = strip_h1(s.body)
+            info = (
+                f'!!! info "How to use this skill"\n'
+                f"    **As an Agent Skill:** copy the [`{s.folder}`]({repo_tree(s.rel())}) folder into your skills "
+                f"directory (for Claude Code, `~/.claude/skills/`). The assistant loads it when a request matches.\n\n"
+                f"    **In any chat assistant:** use the [copy-paste prompt](#copy-paste-prompt) at the end of this page.\n\n"
+                f"    Role: [{role['title']}](../index.md). Licence: CC BY 4.0."
+            )
+            body = f"# {title}\n\n{info}\n\n{rest.strip()}\n\n{prompt_section(s.path / 'PROMPT.md')}"
+            write(target / "index.md", page(
+                {
+                    "title": f"{title}: AI skill and prompt for {role['audience']}",
+                    "description": meta_description(s.summary),
+                },
+                body,
+            ))
+            for extra in s.extra_files:
+                extra_title, extra_rest = strip_h1(read_text(extra))
+                write(target / extra.name, page(
+                    {
+                        "title": f"{extra_title} ({title})",
+                        "description": meta_description(f"{extra_title}: supporting material for the {title.lower()} skill."),
+                    },
+                    f"# {extra_title}\n\n{extra_rest.strip()}\n\nPart of the [{title.lower()}](index.md) skill.",
+                ))
+            role_nav.append({title: f"{role['id']}/{s.folder}/index.md"})
+        nav.append({role["title"]: role_nav})
+    return nav
+
+
+def build_curated() -> list:
+    sources = load_curated_sources()
+    further = load_further_reading()
+    lines = [
+        "# Curated skills",
+        "",
+        "Skills written by other people and redistributed here under their original licences, with credit. "
+        "Each skill page shows its source repository, author and licence, and the folder in this repository "
+        "contains the upstream licence text. See also the "
+        f"[third-party notices]({repo_blob('THIRD_PARTY_NOTICES.md')}).",
+        "",
+    ]
+    nav: list = ["curated/index.md"]
+    by_cat: dict[str, list[dict]] = {}
+    for s in sorted(sources, key=lambda x: x["name"]):
+        by_cat.setdefault(s.get("category", "general"), []).append(s)
+
+    for cat in sorted(by_cat, key=lambda c: list(CATEGORY_TITLES).index(c) if c in CATEGORY_TITLES else 99):
+        cat_title = CATEGORY_TITLES.get(cat, cat.replace("-", " ").capitalize())
+        lines += [f"## {cat_title}", "", "| Skill | What it does | Licence |", "|-------|--------------|---------|"]
+        cat_nav = []
+        for s in by_cat[cat]:
+            lines.append(f"| [{s['name']}]({s['name']}/index.md) | {md_escape_cell(s['summary'])} | {s['licence']} |")
+            folder = ROOT / s["path"]
+            meta, body = split_front_matter(read_text(folder / "SKILL.md"))
+            # The attribution note is shown as an admonition instead of the raw quote.
+            body = re.sub(r"\A\s*>.*?(\n\s*\n|\Z)", "", body, count=1, flags=re.DOTALL)
+            body = rewrite_repo_links(body, folder)
+            # The page title is the skill name, so demote the upstream headings one level.
+            if re.search(r"^# ", FENCE_RE.sub("", body), re.MULTILINE):
+                body = outside_fences(body, lambda t: re.sub(r"^(#{1,5}) ", r"#\1 ", t, flags=re.MULTILINE))
+            repo_name = s["repo"].rstrip("/").split("github.com/")[-1]
+            source = f"{s['repo'].rstrip('/')}/tree/{s['commit']}/{s.get('upstream_path', '')}".rstrip("/")
+            share_alike = folder.parent.name == "share-alike"
+            note = (
+                f'!!! note "Source and licence"\n'
+                f"    Written by {s['author']}. Source: [{repo_name}]({source}) at commit `{str(s['commit'])[:7]}`. "
+                f"Licence: {s['licence']}"
+                + (", and these files remain under CC BY-SA 4.0" if share_alike else "")
+                + f". Redistributed unmodified under that licence; see the [folder in this repository]({repo_tree(s['path'])}) "
+                f"for the full files and licence text.\n\n"
+                f"    Install it by copying that folder into your skills directory, as with any Agent Skill."
+            )
+            desc = str(meta.get("description", s["summary"]))
+            out = f"# {s['name']}\n\n{note}\n\n**Description:** {desc}\n\n{body.strip()}"
+            write(DOCS / "curated" / s["name"] / "index.md", page(
+                {
+                    "title": f"{s['name']} (curated Agent Skill)",
+                    "description": meta_description(f"{s['summary']} Curated from {repo_name}, {s['licence']}."),
+                },
+                out,
+            ))
+            cat_nav.append({s["name"]: f"curated/{s['name']}/index.md"})
+        lines.append("")
+        nav.append({cat_title: cat_nav})
+
+    if further:
+        lines += [
+            "## Further reading",
+            "",
+            "Good skills whose licences do not allow redistribution here. Follow the link to read them at the source.",
+            "",
+            "| Skill | What it does | Licence |",
+            "|-------|--------------|---------|",
+        ]
+        for f in sorted(further, key=lambda x: x["name"]):
+            lines.append(f"| [{f['name']}]({f['repo']}) | {md_escape_cell(f['summary'])} | {md_escape_cell(f['licence'])} |")
+    if not sources and not further:
+        lines.append("No curated skills yet.")
+    write(DOCS / "curated" / "index.md", page(
+        {
+            "title": "Curated third-party Agent Skills with credit",
+            "description": "Open-licence Agent Skills from other authors, redistributed with attribution and their original licences.",
+        },
+        "\n".join(lines),
+    ))
+    return nav
+
+
+def copy_site_pages(roles: list[dict], grouped: dict) -> None:
+    role_list = "\n".join(
+        f"- [{r['title']}]({r['id']}/index.md): {len(grouped.get(r['id'], []))} skills. {r['intro']}" for r in roles
+    )
+    for src in sorted(PAGES.glob("*.md")):
+        text = read_text(src).replace("{{ role_list }}", role_list)
+        text = text.replace("{{ skill_count }}", str(sum(len(v) for v in grouped.values())))
+        text = text.replace("{{ role_count }}", str(len(roles)))
+        write(DOCS / src.name, text)
+    contributing_front = {
+        "title": "Contributing a skill",
+        "description": "How to propose a new AI skill: the folder layout, the SKILL.md template, the quality bar and the checks to run.",
+    }
+    body = rewrite_repo_links(read_text(ROOT / "CONTRIBUTING.md"), ROOT)
+    write(DOCS / "contributing.md", page(contributing_front, body))
+
+
+def main() -> None:
+    if DOCS.exists():
+        shutil.rmtree(DOCS)
+    roles = load_roles()
+    grouped = load_original_skills()
+    copy_site_pages(roles, grouped)
+    role_nav = build_original(roles, grouped)
+    curated_nav = build_curated()
+
+    nav = [
+        {"Home": "index.md"},
+        {"How to use": "how-to-use.md"},
+        {"Skills by role": role_nav},
+        {"Curated skills": curated_nav},
+        {"Contributing": "contributing.md"},
+        {"Licence": "licence.md"},
+    ]
+    # Supporting files are reached from their skill page, so they are deliberately left out of the nav.
+    supporting = sorted(
+        "/" + p.relative_to(DOCS).as_posix()
+        for p in DOCS.rglob("*.md")
+        if p.name != "index.md" and len(p.relative_to(DOCS).parts) == 3
+    )
+    config = "# Generated by scripts/build_docs.py. Edit mkdocs.yml instead.\nINHERIT: mkdocs.yml\n" + yaml.safe_dump(
+        {"not_in_nav": "\n".join(supporting) + "\n", "nav": nav}, sort_keys=False, allow_unicode=True, width=1000
+    )
+    write(ROOT / "mkdocs.site.yml", config)
+    count = sum(len(v) for v in grouped.values())
+    print(f"Built docs/ with {len(roles)} roles, {count} skills and {len(load_curated_sources())} curated skills.")
+
+
+if __name__ == "__main__":
+    main()

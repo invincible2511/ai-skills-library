@@ -1,0 +1,106 @@
+# Contributing
+
+Thank you for helping. The best contributions come from people who do the work: a nurse manager who knows what a front desk actually needs, a technician who knows which check to run first. This guide explains what a skill must contain and how to check it before opening a pull request.
+
+## What makes a good skill
+
+- **One concrete, repeatable task.** "Write test cases from a user story" is a skill. "Help with testing" is not.
+- **Real expertise in the steps.** The steps should carry the judgement an experienced person brings: what to ask first, what people usually miss, when to stop. Do not explain things any capable assistant already knows.
+- **No invented facts.** Never state statistics, laws, prices, specifications, standard numbers or citations unless they are well established and stable. When a rule varies by country or organisation, say so and tell the user to check.
+- **Honest limits.** Every skill says when not to use it, what it cannot do, and where a qualified professional must take over.
+- **Privacy by default.** Every skill reminds the user not to paste personal or confidential data, and is designed to work with placeholders or anonymised input.
+- **Distinct from existing skills.** Check the index first. Improve an existing skill rather than adding a near duplicate.
+
+## Folder layout
+
+```text
+skills/<role>/<skill-name>/
+  SKILL.md      required
+  PROMPT.md     required
+  *.md          optional supporting files (templates, checklists), each starting with an H1
+```
+
+- `<skill-name>` is kebab-case, preferably a gerund phrase (`writing-bug-reports`), at most 64 characters, unique across the whole library, and without the words "claude" or "anthropic".
+- New roles need an entry in `skills/roles.yml`.
+- Do not edit `skills/<role>/README.md` or the index tables in `README.md` by hand. Run `python scripts/build_index.py`.
+
+## SKILL.md template
+
+```markdown
+---
+name: writing-bug-reports
+description: Turns rough notes about a defect into a clear, reproducible bug report with steps, expected and actual results, and severity. Use when a tester, developer or support agent has found a problem and needs to report it, or when asked to write, improve or triage a bug report or issue.
+license: CC-BY-4.0
+metadata:
+  author: Your Name
+  version: "1.0"
+---
+
+# Writing bug reports
+
+One to three sentences on what this skill produces and why.
+
+## When to use
+## When not to use
+## Inputs to ask for
+## Steps
+## Output format
+## Example
+## Limits and safety
+```
+
+Rules for the front matter, which follow the [Agent Skills specification](https://agentskills.io/specification):
+
+- `name` must match the folder name exactly.
+- `description` is written in the third person, says what the skill does and when to use it, and includes words a person would use when asking for the task. It must be under 1,024 characters (aim for 250 to 600) and must not contain angle brackets. Its first sentence is reused as the summary in indexes and search results, so keep that sentence under 160 characters and avoid abbreviations such as "e.g." in it.
+- `license` is `CC-BY-4.0` for contributions to `skills/`.
+
+Rules for the body:
+
+- Use exactly the seven `##` sections above, in that order. Keep the body under 500 lines; most skills need 80 to 170.
+- Write the steps as instructions to the assistant, numbered, with a self-check where it helps.
+- The example uses invented, generic details. Never use real people, real companies presented as clients, or real customer data.
+- Link supporting files with relative links, one level deep: `[checklist.md](checklist.md)`.
+
+## PROMPT.md template
+
+````markdown
+# Writing bug reports: copy-paste prompt
+
+Works with ChatGPT, Gemini, Claude or any chat assistant. Replace each `[BRACKETED]` part, then paste the whole block.
+
+```text
+You are ...
+
+Inputs:
+[PRODUCT AND VERSION]
+[WHAT HAPPENED]
+
+Please:
+1. ...
+```
+````
+
+The prompt must stand on its own: it cannot refer to `SKILL.md` or supporting files. Use exactly one fenced `text` block.
+
+## Style
+
+- Plain, specific, mature. No emoji, no hype words, no exclamation marks.
+- Sentence case headings. British spelling, consistently.
+- No em dashes or en dashes; use commas, colons, brackets or full stops.
+
+## Curated skills
+
+To propose a third-party skill for `curated/`, confirm that its upstream licence is MIT, Apache-2.0, BSD, ISC, CC BY 4.0 or CC0, verified in the upstream repository. Copy the folder unmodified, add the attribution note at the top of the `SKILL.md` body, add the upstream `LICENSE` (and `NOTICE` for Apache-2.0 when present), and add an entry to `curated/sources.yml`. Skills under other licences can be added to `curated/further-reading.yml` as links only.
+
+## Checks
+
+```bash
+pip install -r requirements-docs.txt
+python scripts/build_index.py
+python scripts/validate.py
+python scripts/build_docs.py
+mkdocs build --strict -f mkdocs.site.yml
+```
+
+The same checks run in CI on every pull request. Content contributions are accepted under CC BY 4.0, and code contributions under MIT.
