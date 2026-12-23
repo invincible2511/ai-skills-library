@@ -6,9 +6,9 @@ Notable changes to this library. The format follows [Keep a Changelog](https://k
 
 ### Added
 
-- Trigger cases for all 102 skills in `evals/triggers/`: six requests that should load each skill and four near misses that should not, so tools that pick skills automatically can be measured.
+- Trigger cases for all 102 skills in `evals/triggers/`: twelve requests that should load each skill (half of them short, everyday wording) and six near misses that should not, many aimed at the skills each one is most often confused with, so tools that pick skills automatically can be measured and can learn everyday wording.
 - The validator requires trigger cases for every skill and checks their shape.
-- A held-out set in `evals/heldout/`: 264 requests written independently of the trigger cases, two per skill plus 60 that need no skill, for measuring skill pickers on wording they have never seen. The validator checks every entry names a real skill or `none`.
+- A held-out set in `evals/heldout/`: 264 requests written independently of the trigger cases, two per skill plus 60 that need no skill, for measuring skill pickers on wording they have never seen. The validator checks every entry names a real skill or `none`, and that none of them is also a `should_trigger` example.
 - The validator flags prompt injection (text telling an AI to ignore its instructions, hide things from the user or reveal its system prompt) anywhere, and commands that run downloaded code or delete from the root of a disk: errors in original skills, warnings in curated ones.
 - A Code of Conduct (Contributor Covenant 2.1), a privacy section on the licence page, and a fuller professional disclaimer.
 - CI reports the library's token cost on each run's summary page.

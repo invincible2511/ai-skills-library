@@ -95,7 +95,7 @@ Every skill needs `evals/triggers/<skill-name>.yml`. It holds requests a person 
 
 ```yaml
 skill: <skill-name>
-should_trigger:          # at least 6, in everyday words, at least half not reusing the skill's own wording
+should_trigger:          # at least 6 (aim for 12), in everyday words, at least half not reusing the skill's own wording
   - "I need to chase a client who still has not paid"
 should_not_trigger:      # at least 4: requests for a related skill, or for no skill at all
   - "Summarise this email thread into action items"
@@ -103,7 +103,7 @@ should_not_trigger:      # at least 4: requests for a related skill, or for no s
 
 ### Held-out requests
 
-`evals/heldout/` holds requests written independently of the trigger cases, each naming the skill it needs or `none`. They measure how well a tool picks skills for wording it has never seen, so they must never be used to tune one: no copying them into trigger cases or routing examples. New held-out requests should come from someone who has not read the trigger cases.
+`evals/heldout/` holds requests written independently of the trigger cases, each naming the skill it needs or `none`. They measure how well a tool picks skills for wording it has never seen, so they must never be used to tune one: no copying them into trigger cases or routing examples. The validator rejects a held-out request that is also a `should_trigger` example. New held-out requests should come from someone who has not read the trigger cases.
 
 ```yaml
 - prompt: "Our supplier shipped the wrong order again and I need to write to them firmly"

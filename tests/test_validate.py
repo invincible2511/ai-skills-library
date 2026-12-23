@@ -398,6 +398,16 @@ def test_malformed_heldout_entries_are_errors(tmp_path, monkeypatch, text, messa
     assert len(errors) == 1 and message in errors[0]
 
 
+def test_heldout_request_copied_into_trigger_cases_is_an_error(tmp_path, monkeypatch):
+    triggers = tmp_path / "evals" / "triggers"
+    triggers.mkdir(parents=True)
+    (triggers / "alpha.yml").write_text('skill: alpha\nshould_trigger:\n  - "Help me, with Alpha!"\n', encoding="utf-8")
+    monkeypatch.setattr(validate, "TRIGGERS_DIR", triggers)
+    text = '- prompt: "help me with alpha"\n  expect: alpha\n- prompt: "something new"\n  expect: alpha\n'
+    count, errors = heldout_report(tmp_path, monkeypatch, text)
+    assert count == 1 and len(errors) == 1 and "no longer held out" in errors[0]
+
+
 def risky_report(tmp_path, monkeypatch, original="", curated=""):
     skills, cur = tmp_path / "skills" / "role" / "a", tmp_path / "curated" / "b"
     skills.mkdir(parents=True)

@@ -475,9 +475,30 @@ def check_risky_text(report: Report) -> int:
     return checked
 
 
+def _plain(text: str) -> str:
+    return " ".join(re.sub(r"[^a-z0-9]+", " ", text.lower()).split())
+
+
+def _trigger_requests() -> set[str]:
+    """The should_trigger requests, which the router learns from (near misses are only tested against)."""
+    requests = set()
+    for path in TRIGGERS_DIR.glob("*.yml") if TRIGGERS_DIR.is_dir() else []:
+        try:
+            data = yaml.safe_load(read_text(path))
+        except yaml.YAMLError:
+            continue  # reported by check_trigger_cases
+        if isinstance(data, dict):
+            requests.update(_plain(e) for e in data.get("should_trigger") or [] if isinstance(e, str))
+    return requests
+
+
 def check_heldout(report: Report, names: dict[str, Path]) -> int:
-    """Held-out requests, never used to tune a router: each names the skill it needs, or `none`."""
+    """Held-out requests, never used to tune a router: each names the skill it needs, or `none`.
+
+    A held-out request that is also a should_trigger example would be learned from, so it is an error.
+    """
     count = 0
+    seen = _trigger_requests()
     for path in sorted(HELDOUT_DIR.glob("*.yml")) if HELDOUT_DIR.is_dir() else []:
         try:
             data = yaml.safe_load(read_text(path))
@@ -492,6 +513,8 @@ def check_heldout(report: Report, names: dict[str, Path]) -> int:
                 report.error(path, f"entry {i} needs a non-empty `prompt`")
             elif entry.get("expect") != "none" and entry.get("expect") not in names:
                 report.error(path, f"entry {i} expects `{entry.get('expect')}`, which is not a skill or `none`")
+            elif _plain(entry["prompt"]) in seen:
+                report.error(path, f"entry {i} is also a trigger case, so it is no longer held out")
             else:
                 count += 1
     return count
