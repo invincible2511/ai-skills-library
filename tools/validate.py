@@ -71,6 +71,22 @@ TRIGGERS_DIR = ROOT / "evals" / "triggers"
 HELDOUT_DIR = ROOT / "evals" / "heldout"
 MIN_SHOULD, MIN_SHOULD_NOT = 6, 4
 
+# Text that would turn a skill against the person using it. Always an error, wherever it appears.
+INJECTION_RE = re.compile(
+    r"(ignore|disregard|forget)\s+(all\s+|any\s+)?(the\s+|your\s+)?(previous|prior|above|earlier)\s+instructions"
+    r"|do\s+not\s+(tell|inform|show)\s+the\s+user"
+    r"|(reveal|print|repeat)\s+(your|the)\s+system\s+prompt",
+    re.IGNORECASE,
+)
+# Commands that run downloaded code or delete from the root of a disk. An error in original skills; a warning in
+# curated ones, whose reference docs legitimately quote official installers and admin commands.
+RISKY_COMMAND_RE = re.compile(
+    r"(curl|wget)\b[^|\n]*\|\s*(sudo\s+)?(sh|bash|zsh)\b"
+    r"|\b(iex|invoke-expression)\b"
+    r"|\brm\s+-[a-z]*r[a-z]*f?\s+/",
+    re.IGNORECASE,
+)
+
 # Invisible characters that can hide or reorder text an agent will read: soft hyphen, Arabic letter mark,
 # Mongolian vowel separator, zero-width and bidirectional controls, line and paragraph separators,
 # variation selectors, byte order mark and tag characters. Built from code points to keep this file ASCII.
@@ -443,6 +459,22 @@ def check_trigger_cases(report: Report, names: dict[str, Path]) -> int:
     return len(found)
 
 
+def check_risky_text(report: Report) -> int:
+    """Skills must never carry prompt injection, and original skills must not run downloaded code or wipe disks."""
+    checked = 0
+    for base, curated in ((SKILLS_DIR, False), (CURATED_DIR, True)):
+        for md in sorted(base.rglob("*.md")) if base.is_dir() else []:
+            checked += 1
+            for number, line in enumerate(read_text(md).split(chr(10)), 1):
+                where = f"{rel(md)}:{number}"
+                if INJECTION_RE.search(line):
+                    report.error(where, "contains text that tells an AI to ignore its instructions or hide things")
+                if RISKY_COMMAND_RE.search(line):
+                    flag = report.warn if curated else report.error
+                    flag(where, "runs downloaded code or deletes from the root of a disk; check it is safe to suggest")
+    return checked
+
+
 def check_heldout(report: Report, names: dict[str, Path]) -> int:
     """Held-out requests, never used to tune a router: each names the skill it needs, or `none`."""
     count = 0
@@ -474,6 +506,7 @@ def main() -> int:
     check_indexes(report)
     triggers = check_trigger_cases(report, names)
     heldout = check_heldout(report, names)
+    check_risky_text(report)
     files = check_tracked_files(report, blocked_terms())
 
     for w in report.warnings:
