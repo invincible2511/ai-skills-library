@@ -1,0 +1,13 @@
+skill: fastapi-expert
+should_trigger:
+  - "Add a GET route with Pydantic"
+  - "Protect my endpoints with JWTs"
+  - "Build an async endpoint that creates a user, validates the body with a Pydantic model and saves it through async SQLAlchemy."
+  - "My WebSocket route disconnects when the client sends a large payload. Help me fix the handler."
+  - "Generate clean OpenAPI docs for our API and add a login flow that issues access tokens."
+  - "I am starting a small Python service with FastAPI. Please scaffold the project with an async database session, Pydantic v2 schemas for input and output, JWT login and refresh endpoints, one WebSocket route for live updates, and the OpenAPI metadata."
+should_not_trigger:
+  - "Design the REST endpoint paths and error codes for a new billing API."
+  - "Set up a CI pipeline that runs pytest on this repo."
+  - "Write a Python function to merge two sorted lists."
+  - "What is HTTP?"

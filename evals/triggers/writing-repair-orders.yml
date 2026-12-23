@@ -1,0 +1,13 @@
+skill: writing-repair-orders
+should_trigger:
+  - "Turn my notes into a clean job card"
+  - "Write a complaint, cause and correction write-up"
+  - "Format these rough bench notes into a proper write-up for the customer file: no start, tested battery, replaced starter."
+  - "List the parts and labour we used on this brake job in a tidy paragraph for the file, with the road test result."
+  - "We did a diagnosis and the owner declined the work. Draft a short account of what we found, what was offered and what we told them about the risk."
+  - "Technician handed me notebook shorthand: front pads at 2 mm, rotors scored, caliper slide pin stuck, greased pin, replaced pads and rotors, road tested okay. Turn this into a complete work order narrative with the customer's original concern, what we found on inspection, what was actually done, and a recommendation for the rear brakes."
+should_not_trigger:
+  - "What do P0171 and P0420 mean and which test should I run first?"
+  - "Explain this estimate to the customer in simple language without jargon."
+  - "Write a short thank-you note for my mechanic friend's birthday."
+  - "How do I write a good repair quote with exclusions and payment terms for a customer?"

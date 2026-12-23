@@ -1,0 +1,13 @@
+skill: api-and-interface-design
+should_trigger:
+  - "Design the contract for our service"
+  - "Should this endpoint return 404 or 400?"
+  - "We need a public REST endpoint for creating invoices. Propose the URL, request and response shapes, error codes and versioning."
+  - "Define the boundary between our web client and backend so the types stay stable when either side changes."
+  - "Sketch the request and response types for a small module other teams will import."
+  - "Our billing service and app need a clean interface. Walk me through naming the resources, the payload fields, how errors get represented, how to version changes, and what belongs in the contract versus internal code."
+should_not_trigger:
+  - "Write the FastAPI route handlers and Pydantic models for this endpoint."
+  - "Design the overall system architecture for a new checkout platform."
+  - "Add an ADR recording why we chose this API style."
+  - "What is a JSON object?"

@@ -1,0 +1,13 @@
+skill: drafting-support-replies
+should_trigger:
+  - "Answer this message about a missing password reset."
+  - "Help me respond to this chat message."
+  - "A user wrote in about a broken export button. Here are the notes I have. Write something clear that tells them what happens next."
+  - "Please write a message back to this seller who cannot upload photos, matching their annoyed mood without agreeing to anything I cannot promise."
+  - "Here is our help page on billing and the customer's note. Put together a message that covers all three of their points."
+  - "I am covering the inbox for a small software team and this message asks why a scheduled report did not arrive, whether the data can be recovered and when the fix will be live. I only know what is on the status page. Write a reply that is honest about each point, does not guess at dates, and says exactly what I will do next."
+should_not_trigger:
+  - "Help me calm a customer who is threatening to leave and asking for a manager."
+  - "Turn this resolved ticket into a help centre article."
+  - "Summarise this 40 message thread into a bug report for tier 2."
+  - "What is the best way to boil an egg?"

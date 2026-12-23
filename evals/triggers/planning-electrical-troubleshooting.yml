@@ -1,0 +1,13 @@
+skill: planning-electrical-troubleshooting
+should_trigger:
+  - "Half the house has no power, where to start?"
+  - "Wall switch sparks when I flip it"
+  - "Half the living room lights flicker and dim. Give me a safe order of checks for a licensed electrician."
+  - "The bathroom safety switch will not stay on after I press reset. What should I look at first and what should I switch off?"
+  - "The washing machine cuts out the main switch whenever it spins. Walk me through finding the cause with a meter, safely and in order."
+  - "Residential call: the home owner says living room sockets went dead after a storm and one breaker will not hold when she plugs in a space heater. I am a qualified apprentice with a multimeter and clamp meter but limited experience. Lay out a safe isolation and testing sequence, including what to check upstream and when to suspect a shared neutral."
+should_not_trigger:
+  - "Make me a materials list for rewiring a kitchen with a waste allowance."
+  - "Write a quote for this electrical job for the homeowner."
+  - "Why does an LED bulb use less power than an incandescent?"
+  - "Draft a toolbox talk for the crew about ladder hazards on tomorrow's job."

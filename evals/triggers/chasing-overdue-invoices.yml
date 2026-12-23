@@ -1,0 +1,13 @@
+skill: chasing-overdue-invoices
+should_trigger:
+  - "Someone still has not paid. What now?"
+  - "Write a nudge about the money owed."
+  - "My customer's bill was two weeks back and I have heard nothing. Send a firm but friendly note."
+  - "I need three notes in a row for someone who keeps delaying, ending with what happens if they ignore me."
+  - "It has been a month since the job was finished and the balance is still open. Draft a last warning before I stop taking new jobs from them."
+  - "I run a small design studio and one of my clients is 10 days past the agreed payment date for a website project. I want to send something today that stays friendly but makes clear what will happen if nothing arrives by Friday. Also give me a short phone script for the follow up and a point where I mention a late charge under my terms."
+should_not_trigger:
+  - "Draft a refund and returns policy for my online shop."
+  - "Write an email to an angry customer about a late delivery."
+  - "Help me write a quote for a bathroom rewiring job."
+  - "What is the weather like on Mars?"

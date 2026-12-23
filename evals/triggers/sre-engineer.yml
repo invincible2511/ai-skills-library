@@ -1,0 +1,13 @@
+skill: sre-engineer
+should_trigger:
+  - "We need a clear target for uptime"
+  - "Our alerts wake people up for nothing"
+  - "Define how reliable the checkout must be this quarter and how much downtime we can spend."
+  - "Write a runbook for when the primary database fails over at night."
+  - "Estimate how many servers we need for the holiday traffic spike."
+  - "Our team is drowning in manual checks and noisy pages. Set a reliability target for the order service, define what to do when we miss it, and propose which repetitive on-call steps we can automate first."
+should_not_trigger:
+  - "Add metrics and tracing to our checkout handler."
+  - "Write the incident postmortem for yesterday's outage."
+  - "Provision our production cluster and load balancer in Terraform."
+  - "What is uptime?"

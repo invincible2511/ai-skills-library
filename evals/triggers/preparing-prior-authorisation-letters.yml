@@ -1,0 +1,13 @@
+skill: preparing-prior-authorisation-letters
+should_trigger:
+  - "Assemble forms for an insurer sign-off, please"
+  - "Draft a cover note for a specialist referral"
+  - "The doctor's notes say someone needs a different drug on the plan. Gather the paperwork and list what the health fund requires."
+  - "We are about to submit an application to the health fund. Go through the form and notes and point out anything the doctor still needs to provide."
+  - "Write a short note to the insurer asking them to approve an MRI, based on these clinical details."
+  - "We are submitting a pre-authorisation for an ongoing therapy course. Here are the clinician's summary, the plan's criteria and the draft form. Put together a cover letter for the payer, a checklist of their requirements, and a separate list of anything still missing so the doctor can review and sign before we send it."
+should_not_trigger:
+  - "Write a patient text template for a results-ready callback."
+  - "Explain the hospital statement adjustments to the patient."
+  - "What is the capital of Japan?"
+  - "Cut this draft to be half the length without losing meaning."

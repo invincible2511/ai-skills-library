@@ -1,0 +1,13 @@
+skill: summarising-long-documents
+should_trigger:
+  - "Summarise this long report for me"
+  - "Give me the gist of this transcript"
+  - "Pull out the decisions and owners from this meeting chat."
+  - "What are the main takeaways from this 30-page policy document?"
+  - "Read this email chain and tell me what was agreed and what is still open."
+  - "Here are the notes from a two-hour parent meeting, about 4,000 words. Please condense it into a short briefing with the key points, any decisions made, who agreed to do what, and questions that nobody answered. Quote anything that seems uncertain so I can check it."
+should_not_trigger:
+  - "Rewrite this long paragraph so it is easier to read."
+  - "Turn these rough notes into a clear bug report."
+  - "Group these customer comments into themes with counts."
+  - "Tell me a fun fact about elephants."

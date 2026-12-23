@@ -1,0 +1,13 @@
+skill: explaining-unfamiliar-code
+should_trigger:
+  - "What does this function do?"
+  - "Walk me through this old script"
+  - "I inherited this codebase and need to understand how the billing module works."
+  - "Explain this class to me like I just joined the team. What are the side effects?"
+  - "I have to change this file next week. What should I watch out for?"
+  - "A developer who left last month wrote this 200-line data import file and nobody documented it. Please walk me through its purpose, where the inputs come from, what it changes on disk, and which parts look fragile or surprising. Also suggest questions I should ask the person who owns it now."
+should_not_trigger:
+  - "Why is this unit test failing intermittently?"
+  - "Write a design doc for replacing this module."
+  - "What is the capital of France?"
+  - "Review my pull request and rank issues by severity."

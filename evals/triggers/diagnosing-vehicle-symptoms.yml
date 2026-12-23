@@ -1,0 +1,13 @@
+skill: diagnosing-vehicle-symptoms
+should_trigger:
+  - "My car makes a clicking sound when I turn."
+  - "Truck shakes at highway speed, where do I begin?"
+  - "The engine cranks but will not start and there is a strong fuel smell."
+  - "Customer says her van pulls to the right and squeals when braking. What should we check first and in what order?"
+  - "A dashboard light came on yesterday and the car feels sluggish going uphill. Give me an ordered list of things to inspect with the fastest checks first."
+  - "Service writer handed me a ticket: 2016 sedan, intermittent rough idle, no stored codes, driver says it gets worse after a cold start. I have a lift for thirty minutes. Build me a step-by-step inspection sequence ranked by likelihood and tell me what result confirms each suspect before we quote any parts."
+should_not_trigger:
+  - "I pulled these codes with my scanner: P0420 and P0171. What do they mean and which test should I run first?"
+  - "The owner declined the brake job. Help me explain the safety risk in plain language and lay out her options."
+  - "How do I convert miles per gallon to litres per 100 km?"
+  - "Turn these mechanic notes into a proper complaint, cause and correction write-up for the warranty claim."

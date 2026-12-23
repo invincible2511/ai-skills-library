@@ -1,0 +1,13 @@
+skill: terraform-engineer
+should_trigger:
+  - "Build our cloud network from a config file"
+  - "Our state lock will not clear"
+  - "Write a reusable module for a storage bucket and a database with sensible defaults and versioning."
+  - "We have dev, test and prod accounts. Set up one plan that deploys the same stack to each with different sizes."
+  - "Import an existing load balancer into our code so it stops showing as new on every plan."
+  - "Our team manages cloud resources by clicking in the console and it is getting messy. Pick a tool and lay out the files for a network, a cluster and a database, with separate settings for staging and production, plus a dry run check before applying."
+should_not_trigger:
+  - "Write the Kubernetes manifests for our deployment."
+  - "Set up a GitHub Actions pipeline to deploy on merge."
+  - "Design our multi-region AWS architecture and disaster recovery plan."
+  - "What is infrastructure as code?"

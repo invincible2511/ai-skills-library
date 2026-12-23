@@ -1,0 +1,13 @@
+skill: debugging-systematically
+should_trigger:
+  - "My tests keep failing randomly"
+  - "Why does this crash only in production?"
+  - "I got this stack trace after upgrading and have no idea what caused it."
+  - "The app worked yesterday, now the login page returns a 500 error."
+  - "Help me find why this function returns the wrong total for one input."
+  - "Our nightly job started failing after the latest release. It works on my laptop but throws a timeout on the build server, and rerunning it sometimes passes. I have logs and a diff. Walk me through a careful way to narrow down the cause instead of guessing at fixes."
+should_not_trigger:
+  - "Explain what this unfamiliar module does and list its risky parts."
+  - "Review this patch before I merge it."
+  - "How do I convert a list to a string in Python?"
+  - "Plan exploratory testing for the new checkout flow."

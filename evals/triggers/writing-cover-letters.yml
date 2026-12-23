@@ -1,0 +1,13 @@
+skill: writing-cover-letters
+should_trigger:
+  - "Write the intro note for this job."
+  - "I need a page to send with my CV."
+  - "I am applying to a youth charity and want to explain why their work matters to me. Help me put that in a short page."
+  - "Here is the advert and my background. Write the opening and closing paragraphs so they connect."
+  - "My draft is full of phrases like team player. Rewrite it so it sounds like me and points to real things I did."
+  - "I am going for an assistant curator role at a small museum. I have attached the advert and my CV, and my real reason is that I ran school exhibitions and want to work with local collections. Write a one page letter that sounds specific to this place, uses only what I have given you, and does not invent any experience."
+should_not_trigger:
+  - "Tailor these resume bullet points to the job description."
+  - "What will they ask me in my interview on Friday?"
+  - "Write a cold email to a hiring manager about an open role."
+  - "How many ounces are in a cup?"

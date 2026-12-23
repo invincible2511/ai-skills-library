@@ -1,0 +1,13 @@
+skill: checking-ai-output
+should_trigger:
+  - "Is this answer from the chatbot actually right?"
+  - "Check this article for made-up facts"
+  - "My assistant gave me these statistics. Which claims can I trust?"
+  - "A colleague sent me this report and the numbers look off. Can you tell me what needs verifying before I pass it on?"
+  - "Here is a reply my AI tool produced about a medical treatment. Flag anything it might have invented."
+  - "I used an online chatbot to write a short history of our local bridge for a newsletter. Before I send it to print, please point out any statements that might be wrong, check whether the dates and quotations hold up, and rewrite the risky parts so they do not sound overconfident."
+should_not_trigger:
+  - "Rewrite this article to be shorter and clearer for a general audience."
+  - "Summarise this long report into key points and action items."
+  - "Review this code diff for bugs before I merge it."
+  - "What is the capital of Australia?"

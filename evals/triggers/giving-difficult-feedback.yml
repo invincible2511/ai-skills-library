@@ -1,0 +1,13 @@
+skill: giving-difficult-feedback
+should_trigger:
+  - "My report keeps missing deadlines. What do I say?"
+  - "Prepare me for a hard talk with my report"
+  - "One of my team is rude to others in meetings. I need to address it without making things awkward."
+  - "My junior keeps delivering work late and I am worried about how they will take it. Give me an opening line and what to say if they get defensive."
+  - "A colleague on another team promised me a handover twice and never sent it. I want to raise it calmly and agree what happens next."
+  - "My best performer has started arriving late and brushing off code reviews, which is affecting the team. I need to raise this in our next chat, keep them motivated and leave with a clear commitment on what changes. What should I say, and how do I follow up if nothing improves?"
+should_not_trigger:
+  - "Write a firm but polite email to a vendor who missed their deadline."
+  - "Write my annual review of a report, with strengths and growth areas."
+  - "Help me draft the agenda for my next one-to-one with a team member."
+  - "What is a good gift for a retiring coworker?"

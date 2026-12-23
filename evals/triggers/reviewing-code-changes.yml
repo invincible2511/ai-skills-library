@@ -1,0 +1,13 @@
+skill: reviewing-code-changes
+should_trigger:
+  - "Check my pull request before I merge"
+  - "Review this diff for bugs"
+  - "Here is a patch that adds a discount code feature. What could go wrong?"
+  - "Give me a second pair of eyes on these changed files, especially error handling."
+  - "Is this change safe to merge? Tell me which tests are missing."
+  - "I am about to merge a change that touches the payment retry logic. The diff is attached and there is a migration script too. Please look for correctness problems, edge cases, security concerns and anything hard to read, and list the findings by how serious they are."
+should_not_trigger:
+  - "Explain what this file does; I have never seen it before."
+  - "Turn these rough notes into a reproducible defect ticket."
+  - "Plan a timeboxed exploratory test session for the new feature."
+  - "Recommend a good pasta recipe."

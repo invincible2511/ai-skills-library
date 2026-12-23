@@ -1,0 +1,13 @@
+skill: repurposing-content-across-channels
+should_trigger:
+  - "Cut my talk into a thread and a video"
+  - "Get more out of one podcast episode"
+  - "I recorded a 40-minute interview with a local author. What short pieces could I make from it for different places without changing what she said?"
+  - "Take this case study and write a version for our monthly email, a few social posts and a 60-second script for a phone-shot clip. Do not add anything that is not in the original."
+  - "We have a detailed report on winter energy bills. How can I split it into a blog summary, a carousel of key numbers and a short update for customers?"
+  - "My blog post about choosing a family dentist got a lot of replies, and I want to reuse it across our email list, a short video and a couple of social posts. Everything must stay true to what I originally wrote, so please flag any line where you would need a new fact or quote, and keep the tone light rather than salesy."
+should_not_trigger:
+  - "Outline this podcast episode as a written article with sections and evidence."
+  - "Write fresh ad copy for a dental clinic's spring offer."
+  - "Line edit my blog post to make it clearer and tighter."
+  - "What is the best way to store fresh basil?"

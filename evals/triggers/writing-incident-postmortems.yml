@@ -1,0 +1,13 @@
+skill: writing-incident-postmortems
+should_trigger:
+  - "Write up our outage for the team"
+  - "Help me run a blameless review"
+  - "We had a two-hour payment failure yesterday. Here are the timeline and chat logs."
+  - "Turn these notes into a post-incident report with owners for each follow-up."
+  - "Draft a document explaining why the deploy broke the checkout page and what we will change."
+  - "Last Friday our order service was down for 90 minutes after a config change. I have timestamps from the alerts, a rough sequence of what the on-call engineer did, and a list of ideas from the chat. Please produce a clear write-up covering impact, causes, what helped and what made it worse, plus concrete actions with owners and dates. Keep it free of blame."
+should_not_trigger:
+  - "Write a one-page design doc for our new caching layer."
+  - "Draft a message to customers apologising for the outage."
+  - "Summarise this meeting transcript into action items."
+  - "What is the weather like in London today?"

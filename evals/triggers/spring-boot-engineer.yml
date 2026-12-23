@@ -1,0 +1,13 @@
+skill: spring-boot-engineer
+should_trigger:
+  - "Add a login endpoint to our booking app"
+  - "Why does this repository show stale rows?"
+  - "Create a controller that lists orders with paging, validation and error responses in our backend."
+  - "Set up token-based auth for our web app with role checks on each route."
+  - "Write the reactive endpoints for a live price feed using the framework."
+  - "We are building a new Java backend in the Spring framework. Please scaffold the project with a database-backed repository, a secure login flow, validation on request bodies, and a couple of WebClient calls to a downstream service."
+should_not_trigger:
+  - "Build a REST service in Python with FastAPI."
+  - "Design a GraphQL API with Apollo Federation."
+  - "Deploy our Java microservice to Kubernetes with health probes."
+  - "What is the JVM?"

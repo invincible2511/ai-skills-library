@@ -1,0 +1,13 @@
+skill: writing-job-safety-briefings
+should_trigger:
+  - "Dangers of roof work and how to prevent them"
+  - "Prepare a JSA for live switchgear work"
+  - "Our crew is pulling cable in a ceiling tomorrow. What could go wrong and what precautions should we take before starting?"
+  - "Tomorrow we are digging a trench near a service entrance. List what could hurt the team and how to reduce each risk."
+  - "A young worker is using a ladder near an overhead line. Make me a start-of-shift talk that covers each danger and the safety gear needed."
+  - "We are doing a consumer unit swap in a busy shop while staff are working. Two electricians, a hot-work permit for the busbar, and one young apprentice. Write a risk assessment for the task covering isolation, dead testing, barriers, personal protective gear, emergency arrangements and who signs off before work starts."
+should_not_trigger:
+  - "Give me a safe test plan for a breaker that keeps tripping."
+  - "Write a standard operating procedure for our warehouse team's closing routine."
+  - "What is the difference between voltage and current?"
+  - "Draft a policy for our shop on returns and refunds."

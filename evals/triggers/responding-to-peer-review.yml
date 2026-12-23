@@ -1,0 +1,13 @@
+skill: responding-to-peer-review
+should_trigger:
+  - "How do I answer these referee notes?"
+  - "Draft a rebuttal letter for my paper"
+  - "Here are 14 comments from the two referees on our manuscript. Help me organise each one, draft a polite reply and note where in the text I changed things."
+  - "The second reviewer says our sample is too small. Give me a calm way to push back with the evidence we have."
+  - "I need a table to track which comments require new analyses versus simple text edits before I resubmit."
+  - "My thesis chapter came back with four pages of examiner feedback. I want a structured letter that quotes each point, answers it, says exactly what I changed and on which page, and keeps a separate list of extra work still to do."
+should_not_trigger:
+  - "Draft an ADR explaining why we picked this design."
+  - "Write a polite email to a client who is unhappy about a late delivery."
+  - "Polish the abstract of my paper so it reads more clearly."
+  - "What is the difference between a journal and a magazine?"

@@ -1,0 +1,13 @@
+skill: designing-survey-questionnaires
+should_trigger:
+  - "Draft a feedback form for a community workshop"
+  - "Help me ask better questions about remote work habits"
+  - "I am evaluating a training programme. Build a short set of items with clear themes, a sensible answer scale and a test run on a few people."
+  - "Check these items for wording that nudges people toward a positive answer or asks two things at once."
+  - "We need a before-and-after form to measure confidence. Suggest the items, the answer choices and how to arrange them so they do not push people."
+  - "I am studying how students use library study rooms and want a short anonymous form for first-year undergraduates. Build the item set from my research aims, use neutral wording and a balanced agreement scale, avoid two-in-one questions, explain how to arrange them, and write the consent paragraph and a plan for testing with a few students."
+should_not_trigger:
+  - "Write a data analysis plan for my library survey data."
+  - "Make a quiz with an answer key for a class on research methods."
+  - "What is the capital of Brazil?"
+  - "Outline a literature review on student study habits."

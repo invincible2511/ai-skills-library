@@ -1,0 +1,13 @@
+skill: preparing-discovery-calls
+should_trigger:
+  - "I have a first call with a lead tomorrow."
+  - "What do I ask on tomorrow's first chat?"
+  - "I am meeting a potential client for the first time. What should I find out and in what order?"
+  - "Help me plan a 25 minute call with a new lead so I end with a clear follow-up."
+  - "Our first chat is booked. Give me prompts that uncover whether they have a real problem worth solving."
+  - "I am a freelance web designer and on Thursday I have a first meeting with a local cafe owner who found me through a referral. I know very little beyond their name and that they want a new site. Help me prepare what I know, what I am guessing, the questions to ask, and a simple way to take notes so I can follow up the same day."
+should_not_trigger:
+  - "How do I answer a prospect who says our price is too high?"
+  - "Write a cold outreach message to book a first call."
+  - "Write a user interview guide to test our new onboarding flow."
+  - "What is 7 times 8?"

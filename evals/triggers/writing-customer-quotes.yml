@@ -1,0 +1,13 @@
+skill: writing-customer-quotes
+should_trigger:
+  - "Draft a one-page offer for the homeowner"
+  - "Give me a written estimate with payment terms"
+  - "Someone wants a new consumer unit and two extra sockets. Put together a clear document covering what we will do, what we will not, and when we can start."
+  - "Format this into a professional proposal for a bathroom rewire, with the total, start date and how long the figure stands."
+  - "Put these figures into clean paperwork a homeowner can read, spelling out what we assume and what is left out."
+  - "I quoted a restaurant fit-out verbally: 4,800 for wiring, 1,200 for lights, and I said the landlord handles the fire alarm. Write a clear quote covering what is in and out of scope, my assumptions about surface versus chased cable, permit responsibility, start date, payment stages and how long the price stands."
+should_not_trigger:
+  - "Make me an ordering list of materials for this restaurant fit-out."
+  - "Write a repair order narrative for the job we just finished."
+  - "How do I calculate sales tax on a total?"
+  - "Explain the quote to my customer in plain language without jargon."

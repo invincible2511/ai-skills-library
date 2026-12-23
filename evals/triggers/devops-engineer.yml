@@ -1,0 +1,13 @@
+skill: devops-engineer
+should_trigger:
+  - "Write a Dockerfile for this Flask app"
+  - "Our pod keeps restarting in the cluster"
+  - "Containerise this Node service and add a compose file with the database so a new developer can start it in one command."
+  - "Set up a GitOps repo that syncs our manifests to the cluster on merge."
+  - "Write a runbook for when the payments service stops responding at 3am."
+  - "We are moving a small Rails app from a single server to a Kubernetes cluster. Please write the Dockerfile, the deployment and service manifests, a pipeline that builds and deploys on merge, and an on-call runbook for common failures like crash loops and failed rollouts."
+should_not_trigger:
+  - "Write the FastAPI endpoints for the payments service."
+  - "Write a checklist for a post-release retrospective after the outage."
+  - "Configure the cluster network policies and pod security settings."
+  - "What is a container image?"

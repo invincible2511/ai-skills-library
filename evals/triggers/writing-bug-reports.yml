@@ -1,0 +1,13 @@
+skill: writing-bug-reports
+should_trigger:
+  - "Rewrite this bug into a proper ticket"
+  - "Help me file a defect report"
+  - "I found a problem on the checkout page but my notes are a mess. Can you make them clear?"
+  - "This report from a customer is too vague for the developers. Please turn it into steps to reproduce."
+  - "How severe is this issue, and how should I explain the expected versus actual result?"
+  - "While testing the invoice screen I noticed that applying a discount twice makes the total negative. I have a screenshot, the browser version and a quick description. Please write a ticket with a short title, numbered steps, what I expected, what happened, a sensible severity and priority, and what evidence to attach so a developer can reproduce it without asking me questions."
+should_not_trigger:
+  - "Plan the next exploratory session for the payments area."
+  - "Review this fix before I merge it."
+  - "Write a postmortem for yesterday's outage."
+  - "What is 15 percent of 80?"

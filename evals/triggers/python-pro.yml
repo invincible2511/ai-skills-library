@@ -1,0 +1,13 @@
+skill: python-pro
+should_trigger:
+  - "Clean up this script and add type hints"
+  - "Make this Python code easier to test and maintain"
+  - "My asyncio background task sometimes hangs when a network call times out. Help me handle cancellation and errors properly."
+  - "Build a small command line tool with strict type checking, clean logs, and a real error path when the config file is missing."
+  - "Set up linting and formatting for our package so every pull request stays clean."
+  - "I am starting a background job that fetches records from a remote endpoint and writes them to disk. Please structure it with typed models, retries on network errors, clear logging, and a test suite with fake responses so it can run safely overnight."
+should_not_trigger:
+  - "Build a FastAPI endpoint with Pydantic models and JWT auth."
+  - "Write a Spring Boot controller in Java."
+  - "Write a failing test for this bug then fix it."
+  - "Which Python version should I install?"

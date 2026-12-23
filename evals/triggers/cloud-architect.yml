@@ -1,0 +1,13 @@
+skill: cloud-architect
+should_trigger:
+  - "Cut our monthly hosting bill"
+  - "Plan moving our servers to a provider"
+  - "Design a resilient setup for a web app with a database across two regions and estimate what it will cost."
+  - "We are leaving our data centre next year. Outline the migration phases, account structure and security boundaries."
+  - "How should we recover from a regional outage with a one hour target?"
+  - "Our company runs a customer portal on virtual machines in one data centre. I want a plan to move it to a managed provider in stages, with a cost estimate, a backup and recovery design for a region failure, and a sensible account and network structure."
+should_not_trigger:
+  - "Write the Terraform files to create the storage bucket and IAM roles."
+  - "Optimise this PostgreSQL query that is timing out."
+  - "Deploy our app to the Kubernetes cluster with these manifests."
+  - "What is object storage?"

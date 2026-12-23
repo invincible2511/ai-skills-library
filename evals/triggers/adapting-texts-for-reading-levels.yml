@@ -1,0 +1,13 @@
+skill: adapting-texts-for-reading-levels
+should_trigger:
+  - "Rewrite this for a nine-year-old"
+  - "Make this science text easier for new arrivals"
+  - "My class has a wide mix of reading abilities. Here is a page from our textbook; can you produce an easier version and a harder one from the same material, plus a few questions to check they understood it?"
+  - "I need the same short story at three difficulty levels for a small group, with the important words explained at the end."
+  - "This article uses a lot of technical vocabulary. Rewrite it for a class of 12-year-olds so the main idea is still there, and tell me which ideas had to be dropped."
+  - "I teach a mixed-age group and one learner is still building confidence with English. Take this two-page explanation of the water cycle, write a simpler version with short sentences and a word list, and add five questions I can ask to see whether they followed it. Also note anything important that got lost so I can cover it aloud."
+should_not_trigger:
+  - "Explain the water cycle to me step by step as if I have never heard of it."
+  - "Write ten quiz questions on the water cycle with an answer key."
+  - "Build a 50-minute lesson plan on the water cycle with a starter and plenary."
+  - "What is the tallest mountain in Wales?"

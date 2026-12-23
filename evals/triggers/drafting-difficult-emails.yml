@@ -1,0 +1,13 @@
+skill: drafting-difficult-emails
+should_trigger:
+  - "Help me say no to this request"
+  - "Write a hard email to my landlord"
+  - "I need to chase a client who still has not paid and keep the relationship friendly."
+  - "How do I tell my team that their project is being cancelled? Draft something kind but clear."
+  - "Write two versions, one firm and one softer, telling a vendor we missed their deadline."
+  - "My neighbour keeps parking in my spot and I have already asked twice. Please write a short message that is polite but unambiguous about what I want them to do, with a subject line and a version that is a bit firmer in case they ignore this one."
+should_not_trigger:
+  - "Give me talking points for a feedback conversation with an underperforming employee."
+  - "Reply to this angry customer review and win them back."
+  - "Summarise this email thread into a list of decisions and action items."
+  - "What time is it in Tokyo right now?"

@@ -1,0 +1,13 @@
+skill: writing-technical-design-docs
+should_trigger:
+  - "Write a design doc for this feature"
+  - "Help me draft an RFC"
+  - "I need a technical spec for adding single sign-on to our app."
+  - "Compare two ways to build notifications and recommend one with trade-offs."
+  - "Write the rollout and rollback sections for our database migration proposal."
+  - "We want to let customers export their account data as a zip file. Before anyone writes code, I need a proposal document that sets out the goal, constraints, at least two implementation options with honest trade-offs, the data model and endpoint changes, a phased rollout, how we would undo it, and the questions still open for reviewers."
+should_not_trigger:
+  - "Create a product requirements one-pager for this feature idea."
+  - "Write the API schema and resolvers for a new GraphQL endpoint."
+  - "Explain how this legacy module works."
+  - "How many ounces are in a cup?"

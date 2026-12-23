@@ -1,0 +1,13 @@
+skill: writing-ad-copy-variants
+should_trigger:
+  - "Give me five short lines to sell my lamps."
+  - "Need two blurbs to test on a post."
+  - "I have a small budget for promoted posts for my handmade soap. Give me three titles and short blurbs, each with a fresh slant."
+  - "Here are my verified product facts and a limit of 90 characters. Write six short options to try on the same platform."
+  - "Write two completely different pitches for our spring sale, one focused on price and one on speed, and show how long each is."
+  - "I sell a compost bin for small gardens. The only facts I can stand behind are the size, the price, the five year guarantee and that it keeps food scraps out of landfill. I need four text options for a social platform with a 125 character limit, each with a different opening angle, plus a note on anything I must not claim."
+should_not_trigger:
+  - "Write a cold email to a list of local gym owners."
+  - "Repurpose my blog post into a newsletter and social posts."
+  - "Write a creative brief for the new campaign."
+  - "How many days are in February?"

@@ -1,0 +1,13 @@
+skill: writing-creative-briefs
+should_trigger:
+  - "Client just said make something for the launch"
+  - "Help me scope a vague logo job"
+  - "A bakery owner asked me for 'a fresh look for the shop' and nothing else. What should I ask before I start work?"
+  - "I need a one-page document to agree with the customer what I will deliver, when, and in which file formats."
+  - "The request came in as a few lines on a napkin. Help me turn it into a proper written plan with the objective, audience, message and what is out of scope."
+  - "A local charity wants a poster and some social graphics for their spring fundraiser, and all they said was 'something bright and friendly'. Before I sketch anything I need to pin down who it is for, what they want people to do, what must appear on every version, sizes and a date for first concepts and final files. Can you help me write that up and list the questions I still need to ask them?"
+should_not_trigger:
+  - "Critique these three logo options against the goal we set."
+  - "Write the button and confirmation text for this signup flow."
+  - "Help me plan what to say when I present the concepts to the client."
+  - "What time does the supermarket close on Sunday?"

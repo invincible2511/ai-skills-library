@@ -1,0 +1,13 @@
+skill: planning-user-interviews
+should_trigger:
+  - "Write me a user interview guide"
+  - "Help me plan customer discovery calls"
+  - "I am talking to five small business owners next week. What open questions should I ask?"
+  - "Review my draft questions and flag any that are leading or hypothetical."
+  - "Create a screener and consent note for a research session about invoicing."
+  - "We are building a tool to help freelancers track expenses and want to understand how they handle receipts today. Please write a discussion guide for 45-minute conversations with people who have never used our product, including learning goals, a short screener, questions about real past behaviour rather than future wishes, follow-up probes, and a consent script."
+should_not_trigger:
+  - "Summarise these interview transcripts into themes."
+  - "Plan my upcoming week around the interviews."
+  - "What is the time difference between Sydney and Berlin?"
+  - "Write a cold email inviting people to join the study."

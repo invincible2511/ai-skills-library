@@ -1,0 +1,13 @@
+skill: categorising-transactions
+should_trigger:
+  - "Sort my bank download into spending groups"
+  - "Which budget heading fits each of these card charges?"
+  - "Here is last month's business card statement. Assign each row a category and flag anything suspicious for me to review."
+  - "Here is last quarter's activity from my business account and card. Sort each row into a sensible spending group, mark anything you are unsure about, and note any payments that look repeated or are just money moving between my own accounts."
+  - "Give me back a spreadsheet I can load into my bookkeeping tool with a suggested heading, a confidence score and a short reason for each row."
+  - "I run a small bakery and here is a 90-row bank export mixed with supplier bills, card sales, a van deposit, loan repayment and some cash deposits. Code each line against my chart of accounts, show a confidence level and short reason for each, and separately flag duplicates, internal transfers and anything that looks like a capital purchase for my accountant to check."
+should_not_trigger:
+  - "Reconcile this month's bank feed with the ledger and list the differences."
+  - "Build a month-end close checklist with tasks and owners."
+  - "What is the exchange rate of dollars to euros today?"
+  - "Write a SUMIFS formula to total spending by category."

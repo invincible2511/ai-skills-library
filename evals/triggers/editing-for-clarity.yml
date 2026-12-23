@@ -1,0 +1,13 @@
+skill: editing-for-clarity
+should_trigger:
+  - "Trim this paragraph without changing my tone"
+  - "Make this blog intro shorter and smoother"
+  - "This report section has too many long sentences and repeats itself. Go through it line by line and show me what you would cut and why."
+  - "I wrote an email that rambles. Can you clean it up but keep my usual phrasing so it still sounds like me?"
+  - "My newsletter draft is 300 words over the limit. Help me shorten it without losing the main point or making it sound like a machine wrote it."
+  - "Here is a two-page piece I wrote for a community magazine about our repair cafe. Readers say my sentences get tangled, and one claim about how much waste we saved has no source. Edit it so it reads more smoothly and clearly, keep my warm tone, mark each change with a short reason, and point out anything I cannot back up."
+should_not_trigger:
+  - "Summarise this 20-page policy into key points and decisions."
+  - "Write three LinkedIn posts from my latest blog article."
+  - "Outline an article about repair cafes with angles and a headline."
+  - "What is the boiling point of water at sea level?"

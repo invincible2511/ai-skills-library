@@ -1,0 +1,13 @@
+skill: interpreting-diagnostic-trouble-codes
+should_trigger:
+  - "My check-engine reader says bank one is running lean"
+  - "What does a U0100 code mean?"
+  - "I plugged in a reader on a 2012 pickup and got P0420 plus a stored P0171. Which checks should I do before swapping the catalytic converter?"
+  - "My reader gives lean readings on bank one and a random misfire. Which checks make sense and in what sequence?"
+  - "The fault was logged at 65 mph under light load. Talk me through how to use that snapshot to narrow down the cause."
+  - "Pulling codes from a customer's SUV gave me P0300, P0302 and a stored P0171, with a snapshot showing high rpm and short fuel trim at plus 18 percent. I do not want to throw parts at it. Walk me through what each reading means, what could set all three, and the order of tests before we replace anything."
+should_not_trigger:
+  - "My car makes a rattling noise over bumps. What could it be and how should I check it?"
+  - "Write the repair order we give the customer for this diagnostic visit."
+  - "What is the difference between a volt and an amp?"
+  - "How do I clear a check engine light without a scan tool?"

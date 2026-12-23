@@ -1,0 +1,13 @@
+skill: writing-product-requirements
+should_trigger:
+  - "Write a PRD for this idea"
+  - "Draft a one-page product spec"
+  - "Turn this vague feature request from sales into clear requirements for engineering."
+  - "I need a product brief for a new notifications setting, with goals and success measures."
+  - "What risks and open questions should be in our feature one-pager?"
+  - "A customer asked for the ability to share saved reports with colleagues. Before design starts, please help me write a short product requirements document covering the problem and evidence, who it is for, goals, what is in and out of scope, prioritised requirements, how we will measure success, the main risks and the questions still open. Keep it to one page."
+should_not_trigger:
+  - "Write the technical design doc with options and rollback plan."
+  - "Score these feature requests and pick what goes into next quarter."
+  - "Turn these user stories into test cases."
+  - "What is the tallest mountain in the world?"

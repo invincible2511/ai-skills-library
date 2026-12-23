@@ -1,0 +1,13 @@
+skill: postgres-pro
+should_trigger:
+  - "Our database uses too much disk and CPU"
+  - "Why is this JSONB filter so slow?"
+  - "Set up streaming copies from our primary database to a standby node and test failover."
+  - "We store event payloads in a json column and need to query nested keys efficiently."
+  - "Explain this query plan and tell me which index would help."
+  - "Our analytics table has 400 million rows and inserts are slowing down. Check the autovacuum settings, look at table bloat, and suggest tuning for both reads and writes on our managed Postgres instance."
+should_not_trigger:
+  - "Write a SQL query with window functions for monthly totals."
+  - "Tune the query settings for our MySQL database."
+  - "Configure the connection pool in our Spring Boot app."
+  - "What does ACID stand for?"

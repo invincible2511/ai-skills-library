@@ -1,0 +1,13 @@
+skill: replying-to-negative-reviews
+should_trigger:
+  - "Someone left us one star. Help."
+  - "How should I answer this bad cafe post?"
+  - "A customer said in a comment that our salon was dirty and staff were rude. I want to answer where everyone can see without arguing."
+  - "This two star comment on our schedule page looks like it came from someone who never visited. What do I write back?"
+  - "Write a calm answer to this grumble on our local page, plus a quiet note for my team on what to fix."
+  - "A family left a long angry post about a delayed order at my bakery. Some of it is fair and some is not accurate. Help me write a short public reply that does not get defensive, and give me a private summary of what went wrong and one change to prevent it happening again."
+should_not_trigger:
+  - "Write a refund policy for my salon."
+  - "Help me calm an angry customer who is messaging me right now."
+  - "Draft a helpful article for our help centre about returns."
+  - "What is a good recipe for banana bread?"

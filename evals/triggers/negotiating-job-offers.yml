@@ -1,0 +1,13 @@
+skill: negotiating-job-offers
+should_trigger:
+  - "They picked me and sent the contract. Now what?"
+  - "How do I ask for more money?"
+  - "They sent me the contract for a warehouse supervisor job at 42k. I was hoping for 47k. How should I reply?"
+  - "A hiring person asked what I want to earn before the first call. What should I say?"
+  - "The contract includes a yearly extra but no flexibility to stay home. Is it fair to ask for a change?"
+  - "I received an offer for a junior data analyst role where the base is lower than I expected, the start date is three weeks earlier than I can manage, and I would like one day a week at home. I have another conversation pending but no other written offer. Help me sort out what matters most, what I will not accept, and exactly what to say on the phone tomorrow."
+should_not_trigger:
+  - "Help me write a cover letter for this data analyst role."
+  - "What questions should I expect in my interview next week?"
+  - "My client is 30 days late paying an invoice. Write a reminder."
+  - "How do I convert 5 km to miles?"

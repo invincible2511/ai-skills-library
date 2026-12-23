@@ -1,0 +1,13 @@
+skill: drafting-patient-communications
+should_trigger:
+  - "Write a text reminder for tomorrow's dental visit"
+  - "Polite text telling someone their test came back fine"
+  - "I need a fill-in message I can reuse for no-shows, leaving spaces for the person's name and a new date."
+  - "We need a friendly letter to tell people how to get ready for a colonoscopy, based on the doctor's instructions."
+  - "Write a phone voicemail script for cancelling a visit and a matching version to send by email."
+  - "Our physio clinic wants a set of fill-in messages: one before a first visit, one when someone cancels with a link to rebook, and one saying a scan report is ready. Include short text and letter versions, keep wording calm, and leave blanks for anything specific to the person."
+should_not_trigger:
+  - "Explain this hospital bill to the patient in plain words."
+  - "Write a front desk procedure for checking in walk-ins and routing phone calls."
+  - "What is the normal resting heart rate for an adult?"
+  - "Assemble a prior auth letter from the clinician info I sent."

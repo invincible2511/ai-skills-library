@@ -1,0 +1,13 @@
+skill: writing-front-desk-procedures
+should_trigger:
+  - "Write out how we greet and sign in visitors"
+  - "Make a script for reception answering incoming calls"
+  - "We keep losing money on missed appointments. Write the steps staff should follow when someone gives short notice or just does not turn up."
+  - "Our clinic phones are chaotic. Write a simple flow showing who takes which call and when to hand it to a nurse."
+  - "Write a simple guide for the admin team on booking appointments, greeting people on arrival and taking their details for the first time."
+  - "The practice is adding a second receptionist. Write an operating procedure covering opening the desk, patient arrival and check-in, fielding appointment requests, handling late cancellations and no-shows, and when a call must go to clinical staff. Keep it task-based so a new starter can follow it and add a short phone greeting."
+should_not_trigger:
+  - "Write a reusable message template for patients whose results are ready."
+  - "Draft the practice policy on opening hours and patient charter."
+  - "What is a good way to memorize the bones of the human hand?"
+  - "Create a standard operating procedure for closing the cafe kitchen each night."

@@ -1,0 +1,13 @@
+skill: outlining-articles
+should_trigger:
+  - "Help me structure a post about slow travel"
+  - "What should my newsletter cover this week?"
+  - "I want to write an explainer on heat pumps for homeowners but I am not sure what to say first. Can you suggest a few ways in and the main points for each?"
+  - "I have been asked to write an opinion piece on remote work for a trade magazine. Give me a strong opening claim and the order to make my points."
+  - "Before I start drafting, help me map out what facts I need to find and where to look for an essay on urban gardening."
+  - "I need to write a feature about how small towns are reviving their high streets for a local magazine. I have a few interviews and some council data but no plan. Suggest three different angles, a working title, the promise to the reader, a section-by-section structure with the evidence each part needs, and a list of things I still have to check."
+should_not_trigger:
+  - "Tighten this finished feature draft so it is clearer and shorter."
+  - "Turn my published article into a newsletter, a thread and a short video script."
+  - "Write three ad headlines and body copy for our spring sale."
+  - "Who won the football match last night?"

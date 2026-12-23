@@ -1,0 +1,13 @@
+skill: deprecation-and-migration
+should_trigger:
+  - "Retire the old login endpoint safely"
+  - "Rename this column with zero downtime"
+  - "We want to switch customers from the legacy export endpoint to the new one over three months without breaking scripts."
+  - "How do I drop a column that the old code still reads, while releasing new code safely?"
+  - "Help me decide whether to keep supporting the v1 SDK or shut it down."
+  - "Our billing API has three versions and two teams still call the oldest one. I need a plan to phase it out: announce the change, track who still uses it, migrate them in waves, keep both versions working during the overlap, and safely remove the old code and database fields afterwards."
+should_not_trigger:
+  - "Design the new v2 endpoint request and response shapes."
+  - "Write a documentation page explaining the new endpoint."
+  - "Move our on-premise servers to a managed provider in phases."
+  - "What is a breaking change in semantic versioning?"

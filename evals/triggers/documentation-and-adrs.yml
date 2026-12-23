@@ -1,0 +1,13 @@
+skill: documentation-and-adrs
+should_trigger:
+  - "Write an ADR for this decision"
+  - "Are these docs still accurate?"
+  - "We chose a message queue over polling last week. Record the context, options and consequences in a short decision note."
+  - "The README still mentions the old config flag that was removed. Help me find every doc that drifted from the code."
+  - "Add a check that fails when the documented examples no longer match the real API."
+  - "Our internal wiki says one thing and the service code says another. I want to find which pages are stale, update the ones that matter, and add a small check in the repo so the written references cannot silently fall behind the real endpoints again."
+should_not_trigger:
+  - "Write a technical design doc for the new notifications feature."
+  - "Explain what this legacy module does for a new developer."
+  - "Write a postmortem for yesterday's deployment failure."
+  - "What is Markdown?"

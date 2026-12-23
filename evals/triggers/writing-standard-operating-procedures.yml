@@ -1,0 +1,13 @@
+skill: writing-standard-operating-procedures
+should_trigger:
+  - "Write a how-to for locking up our cafe."
+  - "How should we all count the register?"
+  - "New helpers keep doing the morning setup differently. Write a one page guide so everyone follows the same order."
+  - "I need a checklist for taking stock deliveries, from the van arriving to putting things away, including what to do if a box is damaged."
+  - "Put our routine for locking up and setting the alarm into numbered steps a new hire can follow."
+  - "I manage a small bakery. The Saturday morning job of setting up the counter, warming the ovens and handling the first delivery is done three different ways by three people. Write it as a clear procedure with who does what, when the timing matters, and a short section on what to do if something goes wrong."
+should_not_trigger:
+  - "Write a refund policy for cancellations and deposits."
+  - "Write a front desk procedure for handling patient check-in at our clinic."
+  - "Write an article for the help centre on resetting a password."
+  - "Why is the sky blue?"

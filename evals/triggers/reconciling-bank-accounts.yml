@@ -1,0 +1,13 @@
+skill: reconciling-bank-accounts
+should_trigger:
+  - "Why do the two totals differ by 212 dollars?"
+  - "Where did 140 dollars go from my cash records?"
+  - "Here are my statement lines and my cashbook for March. Match them up and tell me what is causing the gap."
+  - "My own list and the bank's printout differ by 212 dollars. Find out why and tell me what entries I need to add."
+  - "Check my records against the monthly bank paperwork for missed charges, double payments or a swapped digit, and draft the correcting entry."
+  - "I am doing the quarterly accounts for a small landscaping firm. The bank closes at 18,740 while our cash book says 19,015. Attached are the statement, ledger and a list of cheques not yet presented. Reconcile the account, show outstanding and timing items, look for bank charges or duplicates I missed, and give me a short reconciliation statement for the folder."
+should_not_trigger:
+  - "Assign a category to each line of this bank export."
+  - "Write a month-end close checklist for our tiny firm."
+  - "How does a debit card differ from a credit card?"
+  - "Help me write a SUMIFS to match payments to invoices."

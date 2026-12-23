@@ -1,0 +1,13 @@
+skill: presenting-design-rationale
+should_trigger:
+  - "Help me pitch my logo concept to the client"
+  - "How do I defend my layout choice tomorrow?"
+  - "The client keeps saying the colours feel wrong but cannot explain why. I need to explain what I tried and get them to give useful input."
+  - "My manager wants me to walk a group of directors through the mockups. What order should I show them in, and what pushback should I expect about the simplified menu?"
+  - "I have to justify why I dropped the illustration style in favour of icons at Friday's review. Can you help me lay out the options I considered and the trade-offs so the team buys in?"
+  - "Next week I am showing our new booking flow to a room that includes the founder and two engineers. They already asked 'can we make the buttons bigger' over email and I expect more of the same. I need a clear story covering the problem, what I chose and why, the options I rejected, and a calm answer for when someone suggests something we already ruled out."
+should_not_trigger:
+  - "Critique this homepage screenshot against its goal and tell me what is visually wrong."
+  - "Turn this vague client request into a scoped brief with deliverables and deadlines."
+  - "Write button labels and empty state messages for my checkout page."
+  - "What is the weather in Lisbon today?"

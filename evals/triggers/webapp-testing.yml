@@ -1,0 +1,13 @@
+skill: webapp-testing
+should_trigger:
+  - "Click through my app and check the signup flow"
+  - "Take a screenshot of my local page"
+  - "Something on my dev site breaks after login. Drive it in a real browser and grab the console errors."
+  - "Automate filling in the checkout form on my own machine and confirm the order appears."
+  - "I need to see what our page looks like in a phone sized window and confirm the menu opens."
+  - "We finished the new settings screen on our staging build. Open it in a browser, click through each tab, check that validation messages appear, and capture screenshots plus any error output from the page so I can review before release."
+should_not_trigger:
+  - "Write test cases from my user stories for the QA team."
+  - "Plan an exploratory testing session for the checkout flow."
+  - "Change the button colors and spacing on the settings page."
+  - "What is the difference between a cookie and local storage?"

@@ -1,0 +1,13 @@
+skill: frontend-design
+should_trigger:
+  - "Make this page look less generic"
+  - "Pick a font and colour palette"
+  - "Our landing page looks like every other template. Give it a distinct visual direction with type, spacing and colour choices."
+  - "Redesign this dashboard header so it feels deliberate and not like a default admin theme."
+  - "I want the app to have a crafted, editorial feel. Suggest a typography scale and visual style."
+  - "We are building a portfolio site for a small design studio. Help me choose an aesthetic direction that does not look like a stock template, including typography pairings, a limited colour palette, spacing and some layout ideas for the home page and project pages."
+should_not_trigger:
+  - "Write a microcopy message for the empty cart state."
+  - "Run a design critique on our new checkout screen."
+  - "Summarise the visual style guidelines from this brand PDF."
+  - "What is a CSS grid?"

@@ -1,0 +1,13 @@
+skill: database-optimizer
+should_trigger:
+  - "This report query takes 40 seconds"
+  - "Add an index to speed this lookup"
+  - "Here is the query and its explain output. It does a full table scan on two million rows and I need it under 200 ms."
+  - "Our database slows to a crawl at month end. Look at the locking and suggest how to reduce contention."
+  - "Can you suggest a partitioning scheme for a large events table we query by day?"
+  - "Our orders table has 50 million rows and the dashboard query groups by customer and month. It takes half a minute and pegs the CPU. Please read the explain plan, suggest indexes or a rewrite, and list any server settings that might help."
+should_not_trigger:
+  - "Write a SQL query that returns the top five customers by revenue."
+  - "Plan a zero-downtime migration to rename a column in production."
+  - "Set up database replication and vacuum tuning for our cluster."
+  - "How do I connect to the database from Python?"

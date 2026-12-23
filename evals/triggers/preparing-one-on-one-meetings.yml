@@ -1,0 +1,13 @@
+skill: preparing-one-on-one-meetings
+should_trigger:
+  - "Plan my weekly chat with a junior"
+  - "What should I ask my new hire tomorrow?"
+  - "I have half an hour with a team member who seems low on motivation. Help me prepare a few open questions and pick what is worth covering."
+  - "I keep forgetting what we agreed in my catch-ups with each person on my team. I need a simple template I can reuse and a place to note actions for next time."
+  - "My high performer and I have a monthly sit-down coming up. What topics should I bring, and how do I make room for their growth plans?"
+  - "I meet each of the five people on my team every fortnight but the sessions drift into status updates. I want to restructure the next one around what they care about: one person is chasing a promotion, another is juggling a sick parent, and a third has just joined. Give me a plan, questions and a way to track follow-ups between sessions."
+should_not_trigger:
+  - "Help me give feedback to a report who keeps missing deadlines."
+  - "Draft my end of year performance review for a team member."
+  - "Turn my messy task list into a realistic plan for the week."
+  - "Recommend a good podcast for learning Spanish."

@@ -1,0 +1,13 @@
+skill: prioritising-the-backlog
+should_trigger:
+  - "Help me prioritise our backlog"
+  - "What should we build next quarter?"
+  - "We have 25 feature requests and only enough room for six. How should we choose?"
+  - "Run a scoring session on these ideas using value against effort."
+  - "Help me explain to stakeholders why their request is not in the next release."
+  - "Our product team has a long list of bug fixes, small enhancements and two big bets for next quarter. I need a ranked shortlist with scores, the assumptions behind each score, where to draw the cut line, and what to decline. Please ask me to set the importance of criteria before you calculate anything, and keep the reasoning visible so I can defend it to leadership."
+should_not_trigger:
+  - "Write a PRD for our next big feature."
+  - "Group these support tickets into customer themes."
+  - "Break this project into ordered tasks for the sprint."
+  - "What should I have for dinner tonight?"

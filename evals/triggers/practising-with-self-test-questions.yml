@@ -1,0 +1,13 @@
+skill: practising-with-self-test-questions
+should_trigger:
+  - "Ask me questions from my biology notes"
+  - "Test me until I get it right"
+  - "I have studied the French revolution for hours but I am not sure it has stuck. Ask me one thing at a time and do not give the answers too early, then point out what I keep getting wrong."
+  - "Use these flashcards to check me before my driving test. Start easy and get harder, and tell me where I am weak."
+  - "I have a presentation in the morning on our solar system project. Can you pretend to be an examiner and ask me things one at a time, then tell me how I did?"
+  - "Here are my notes from a course on accounting basics. I want to find out what I really know instead of rereading it. Start with easy questions, wait for me to answer, then ask something harder that mixes two topics. When I get one wrong, explain briefly why and ask me again later. At the end, list the areas I should go back to."
+should_not_trigger:
+  - "Rewrite these quiz questions on the solar system so the wrong options are more believable."
+  - "Explain how the solar system formed step by step."
+  - "Build me a revision timetable for my accounting exam."
+  - "What is the largest planet in the solar system?"

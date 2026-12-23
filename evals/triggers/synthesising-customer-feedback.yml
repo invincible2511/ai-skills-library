@@ -1,0 +1,13 @@
+skill: synthesising-customer-feedback
+should_trigger:
+  - "Make sense of these customer comments"
+  - "What are our users complaining about?"
+  - "Here are 80 survey responses with free-text answers. What themes come up most often?"
+  - "Turn these support tickets into a clear picture of customer problems."
+  - "Create an affinity map from our sales call notes, with counts of how many customers mention each issue."
+  - "We collected feedback from three sources last month: app store reviews, a dozen phone interviews and 200 survey comments. Please group the comments into themes, count how many relate to each, include a few exact quotes, note which customer types are affected and how serious each issue seems. Separate what people asked for from the underlying need they described."
+should_not_trigger:
+  - "Write a user interview guide for our next round of research."
+  - "Rank these themes in our backlog by value and effort."
+  - "Summarise this 40-page report into a one-page brief."
+  - "Tell me a joke about cats."

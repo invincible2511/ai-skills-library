@@ -1,0 +1,13 @@
+skill: planning-and-task-breakdown
+should_trigger:
+  - "Split this project into steps I can do"
+  - "How do I start on this huge ticket?"
+  - "Here is the spec for our notification settings. Turn it into a checklist of small pieces in the right order."
+  - "We have three engineers free next sprint. Divide this migration into chunks that can run at the same time."
+  - "This feature request is vague and scary. Help me list the concrete work items and roughly size each one."
+  - "I need to rebuild our internal reporting tool but I keep opening the editor and freezing. Break the work into short milestones with a clear first step, note what can happen alongside other work, and give me rough effort estimates for each piece."
+should_not_trigger:
+  - "Write a PRD for the new notifications feature."
+  - "Prioritise these backlog items for next quarter."
+  - "Write a detailed technical design doc for the caching layer."
+  - "What is a Kanban board?"

@@ -1,0 +1,13 @@
+skill: skill-creator
+should_trigger:
+  - "Teach my assistant a reusable workflow for invoices"
+  - "Write a prompt pack for our support team"
+  - "I wrote a helper guide for the assistant but it never gets used. Help me rewrite its trigger text and test when it fires."
+  - "Build a small test suite that checks whether my custom instruction file activates on the right requests."
+  - "My team keeps repeating the same checklist to the assistant. Package it as a reusable instruction set."
+  - "We have a folder of instructions the assistant can load for code reviews. It triggers too often on unrelated questions. Measure how it behaves across a set of sample requests, compare two wording changes, and suggest a tighter summary."
+should_not_trigger:
+  - "Write a reusable SOP for onboarding new clients."
+  - "Draft the PRD for our new marketplace feature."
+  - "Write a Python function that calculates shipping fees."
+  - "How do I install a package?"

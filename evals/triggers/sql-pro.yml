@@ -1,0 +1,13 @@
+skill: sql-pro
+should_trigger:
+  - "Why is my report query taking minutes?"
+  - "Find duplicate customers in this table"
+  - "Write a statement that ranks orders per customer by month and keeps the top three."
+  - "We need to move our schema from one database engine to another without breaking things."
+  - "Add an index so this join stops scanning the whole table."
+  - "Here is a slow report that joins five tables and uses two subqueries. Rewrite it with common table expressions, explain the plan before and after, and show the timing change on our sample data."
+should_not_trigger:
+  - "Configure PostgreSQL replication and VACUUM settings."
+  - "Design an ERD and indexing plan for our new inventory schema."
+  - "Create spreadsheet formulas to total the monthly sheet."
+  - "What is a primary key?"

@@ -1,0 +1,13 @@
+skill: handling-sales-objections
+should_trigger:
+  - "They said it costs too much. Now what?"
+  - "A lead has another supplier. What now?"
+  - "A buyer told me to come back next quarter. Help me answer without sounding pushy."
+  - "The person I am meeting needs their boss to sign off. How do I handle that in the conversation?"
+  - "Can we act out a call where the buyer says there is no reason to change supplier and you critique my answers?"
+  - "I sell a bookkeeping service to local tradespeople. The three replies I keep getting are that they are too busy, that their current accountant is fine, and that it is more than they wanted to spend. Give me honest responses I can use in my own voice, using only the facts I have given you about my service, and let me practise each one with you."
+should_not_trigger:
+  - "Write a cold email to a new lead with a follow-up."
+  - "Help me plan my first discovery call with a prospect."
+  - "Write three ad headlines for our autumn sale."
+  - "What is the tallest mountain in Africa?"

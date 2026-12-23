@@ -1,0 +1,13 @@
+skill: theme-factory
+should_trigger:
+  - "Give this deck a cleaner visual style"
+  - "Make my slide colors match our brand"
+  - "Pick a colour scheme and type pairing for our quarterly report and apply it everywhere."
+  - "Our landing page looks plain. Give it a polished look with a warm palette and matching headings."
+  - "Create a custom look for our internal dashboard with a dark header and modern fonts."
+  - "I have a slide deck and a one page summary for the board. Give both a consistent professional look with the same fonts and accent colours, and make sure text stays readable on a projector."
+should_not_trigger:
+  - "Write the copy for our landing page hero section."
+  - "Review the accessibility and contrast of our frontend components."
+  - "Draft a creative brief for the campaign visuals."
+  - "What fonts are installed on my computer?"

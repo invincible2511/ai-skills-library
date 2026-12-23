@@ -1,0 +1,13 @@
+skill: ci-cd-and-automation
+should_trigger:
+  - "Automate our release checks on merge"
+  - "Set up automatic checks before a merge"
+  - "When a pull request opens I want linting, unit tests and a preview deploy to run, then block merging on failure."
+  - "Our team needs a repeatable release process with staged rollouts and a rollback step."
+  - "Configure a job that builds and tests every branch and posts the result back to the pull request."
+  - "We host our app on a managed platform and ship every day. Set up an automated workflow that runs unit and integration tests on every push, builds an image only when they pass, deploys to staging, waits for approval, then releases to production with a canary step."
+should_not_trigger:
+  - "Write the Dockerfile and Kubernetes manifests for this service."
+  - "Write unit tests that cover the edge cases of this parser."
+  - "Plan exploratory testing for the new checkout flow."
+  - "What does a merge conflict mean?"

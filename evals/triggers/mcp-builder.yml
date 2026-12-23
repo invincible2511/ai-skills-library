@@ -1,0 +1,13 @@
+skill: mcp-builder
+should_trigger:
+  - "Wire my assistant to our internal ticketing system"
+  - "Let my assistant query our shop database"
+  - "I want to wrap our CRM endpoints as callable functions an AI agent can use."
+  - "Write a TypeScript implementation of the server spec for Model Context Protocol and register three lookup tools."
+  - "The agent keeps failing to read our docs, so give it a safe function to search and fetch pages."
+  - "We are building an integration layer for our support assistant. It needs read access to customer tickets and write access for replies, with clear tool descriptions and input validation. Set up the connector project and a local test client."
+should_not_trigger:
+  - "Design a REST API contract for our billing service."
+  - "Build a GraphQL server with resolvers for our product catalog."
+  - "Write an integration test for our payment webhook handler."
+  - "What is the difference between HTTP and WebSockets?"

@@ -1,0 +1,13 @@
+skill: architecture-designer
+should_trigger:
+  - "Draw the big picture for our new app"
+  - "Write an ADR for choosing a message broker"
+  - "We are planning a system to handle 10k requests per second. Compare a monolith with a few services and recommend one with reasons."
+  - "Review this component diagram and tell me where it will fall over as we grow."
+  - "Help me decide between two database options for an event-driven platform, with trade-offs written up."
+  - "Our team is launching a document portal next year. I need a high-level design showing the main components, how they talk, where the bottlenecks are at peak load, the trade-offs we accept, and a short decision record I can share with leads."
+should_not_trigger:
+  - "Design the function signatures and types for this module."
+  - "Write a Terraform module for the VPC and subnets."
+  - "Optimise this slow SQL query."
+  - "What is a load balancer?"

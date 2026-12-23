@@ -1,0 +1,13 @@
+skill: structuring-literature-reviews
+should_trigger:
+  - "Organise the articles I found"
+  - "Find the holes in this research area"
+  - "I have 40 PDFs on remote work and wellbeing. Help me sort them into a matrix by method, sample and finding, then group the results into themes."
+  - "Write a database search query combining the key concepts and explain what I should include or exclude."
+  - "Turn my pile of papers into an outline with sections, agreement, disagreements and open questions."
+  - "For my masters dissertation I need to structure a chapter reviewing studies on sleep and shift work. Please draft the search strategy, inclusion and exclusion rules, a synthesis grid, a set of themes with where the evidence overlaps, and point out the gaps, without making up any citations."
+should_not_trigger:
+  - "Summarise each of these three articles in one paragraph."
+  - "Plan a data analysis plan with hypotheses before collecting results."
+  - "Write the reference list in APA style for these links."
+  - "What is the weather like in Lisbon?"

@@ -1,0 +1,13 @@
+skill: writing-quiz-questions
+should_trigger:
+  - "Test my students on the water cycle"
+  - "Write ten recall questions about the Tudors"
+  - "I need a short check for the end of a lesson on fractions, with four options per item, one right answer and explanations for the wrong ones based on common mistakes."
+  - "Can you make me a quick sheet of mixed questions on the human body for a Year 6 class, easy to a bit harder, with the answers on the last page?"
+  - "Look at these five things I wrote on the water cycle and tell me which ones give away the answer or have two possible right answers."
+  - "I am finishing a unit on volcanoes with 30 students and want a short warm-up that shows what they actually remember. Write eight questions mixing simple recall, applying what they learned to a new example, and one trickier question that would catch a common wrong idea. Include the correct choices, why each wrong choice is tempting and a brief note on what to do if many get one wrong."
+should_not_trigger:
+  - "Write an answer guide with descriptors for marking their term projects."
+  - "Simplify this textbook page on volcanoes for readers who struggle."
+  - "Turn my notes on volcanoes into a personal revision schedule for my exam."
+  - "What is the tallest volcano in the world?"

@@ -1,0 +1,13 @@
+skill: writing-parent-communications
+should_trigger:
+  - "Draft a note home about the museum visit"
+  - "Help me tell a child's mum he skipped class"
+  - "A child's homework has been missing for three weeks. Write a short message home that states the facts, asks for a conversation and does not sound accusatory."
+  - "My note about the swimming gala sounds too blunt. Can you make it warmer while keeping the date, time and what they need to bring clear?"
+  - "I want to write to a child's mum about how hard her daughter has worked in art this term. Keep it short and specific so it feels real, not generic praise."
+  - "I need to email the parents of a pupil who has been arriving late to my first lesson twice a week. I want to be factual, avoid blaming anyone at home, ask what support would help and set a clear next step. Also give me a graceful way to mention the missed morning work without making them feel judged, and keep it free of internal school shorthand."
+should_not_trigger:
+  - "Rewrite this error message on the school app for families."
+  - "Write a firm email to a school caterer who missed an invoice payment."
+  - "Create an assessment rubric for the art project I praised."
+  - "What is the best time of year to plant tulips?"

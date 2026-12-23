@@ -1,0 +1,13 @@
+skill: understanding-difficult-concepts
+should_trigger:
+  - "I do not get mitosis at all."
+  - "Can you make confidence intervals click?"
+  - "I can reel off the formula for resistance but cannot say what it means in practice. Break it down for me."
+  - "Our class went through supply and demand too fast and I am lost. Walk me through it with everyday examples."
+  - "Before my test on Friday, quiz me on photosynthesis for a few minutes to see where I am shaky."
+  - "I am in my first year of nursing and the lecture on acid-base balance made no sense to me. I can repeat the definition of pH but I cannot tell you why bicarbonate matters. Please start from the basics with a simple picture, then ask me a few questions to find the gaps and tell me where people usually go wrong."
+should_not_trigger:
+  - "Make me a revision timetable for my three exams next month."
+  - "Ask me questions one at a time to test myself on my biology notes."
+  - "Simplify this reading passage for my year 7 class."
+  - "What is the capital of Australia?"

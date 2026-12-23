@@ -1,0 +1,13 @@
+skill: running-design-critiques
+should_trigger:
+  - "What is wrong with this poster?"
+  - "Tear apart my homepage mockup"
+  - "I made this slide deck cover and something feels off. Can you tell me what is not working and how to fix it?"
+  - "A student sent me their illustration and asked for notes. I want to be kind but specific about composition and colour."
+  - "Does this logo hold up at small sizes? Point out problems with contrast, balance and readability in plain language."
+  - "Here is a screenshot of the dashboard I built for our book club tracker. The goal was to make the next meeting date and the book choice obvious at a glance. Please look at the type hierarchy, spacing and colour use and tell me what is unclear, what clashes, and three concrete changes that would improve it."
+should_not_trigger:
+  - "Help me explain my layout choices to the client in Friday's sign-off."
+  - "Write a creative brief from this vague request for a new logo."
+  - "Fix the error message on this signup form so it is clearer and shorter."
+  - "How do I make a good cup of coffee at home?"

@@ -1,0 +1,13 @@
+skill: creating-assessment-rubrics
+should_trigger:
+  - "Make a marking grid for a lab report"
+  - "How do I mark this presentation consistently?"
+  - "My department has to agree on what a good essay looks like. Can you build a four-level scale with observable wording for each level, plus a version students can read themselves?"
+  - "I have the task sheet and the learning goals for a design portfolio. Turn them into something I can tick off while marking that separates feedback from the final score."
+  - "Two colleagues keep giving the same piece very different marks. I need a tool we can all use that explains what an excellent, good and weak piece actually includes."
+  - "I am assessing a final-year group presentation worth 30 percent of the grade. The task asks them to research a local issue, present findings and take questions. Write a scoring guide with separate rows for research, structure, delivery and answering questions, four levels from emerging to strong, and short notes on why each level looks the way it does. Include a simplified student-facing copy so they know what to aim for."
+should_not_trigger:
+  - "Draft a timed lesson plan for a 30 percent presentation task."
+  - "Write mixed-difficulty quiz questions about the local issue research."
+  - "Rewrite this textbook page for struggling readers."
+  - "How do I convert a PDF to a Word document?"

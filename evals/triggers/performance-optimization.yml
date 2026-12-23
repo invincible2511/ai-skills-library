@@ -1,0 +1,13 @@
+skill: performance-optimization
+should_trigger:
+  - "Our dashboard takes 12 seconds to open"
+  - "Page feels sluggish on mobile, please help"
+  - "The product list endpoint is getting slower every month. Find out what is causing it and make it quicker."
+  - "Our largest page scores poorly on the browser speed metrics. Show me what to fix first."
+  - "The order history screen fires hundreds of tiny database calls per user. Help me cut that down."
+  - "After the last release the checkout page went from 1.2s to 4.5s. Profile the render path, check where the time goes on the server, and propose concrete fixes without changing the design."
+should_not_trigger:
+  - "Write a new endpoint for our reviews feature."
+  - "Optimize this SQL query with window functions for the monthly report."
+  - "Reduce our cloud bill by resizing instances."
+  - "Why is my laptop fan so loud?"

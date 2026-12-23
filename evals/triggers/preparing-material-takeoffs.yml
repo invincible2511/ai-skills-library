@@ -1,0 +1,13 @@
+skill: preparing-material-takeoffs
+should_trigger:
+  - "How much cable do I need for this rewire?"
+  - "Shopping list of parts for a garage job, please"
+  - "Here is what we need to install for a small office lighting job. Group the parts to buy by category and add ten percent spare."
+  - "I have room measurements for rewiring a house. What boxes, cables and fittings should we buy so the crew does not run short mid-job?"
+  - "Turn this room and fixture breakdown into a buy list for the wholesaler, with amounts and a column for anything to check on site."
+  - "Scope is a 3 bed house rewire: 42 double sockets, 14 lighting points, consumer unit change, plus cooker and shower circuits. Add a 10 percent waste allowance, group everything by category, show quantities for each line, and list what I need to double check on site before ordering."
+should_not_trigger:
+  - "What is a safe order of tests for a breaker that keeps tripping?"
+  - "Write a customer quote for this kitchen rewire with inclusions and exclusions."
+  - "What is the capital of Canada?"
+  - "Write a short JHA for a job at height on a ladder."

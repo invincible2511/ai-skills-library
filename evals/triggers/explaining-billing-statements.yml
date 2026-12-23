@@ -1,0 +1,13 @@
+skill: explaining-billing-statements
+should_trigger:
+  - "Why do I owe 140 dollars after my visit?"
+  - "Explain this invoice line by line for a patient"
+  - "A patient is asking why they still owe 140 dollars when the visit was supposed to be covered. Draft a calm reply from this breakdown."
+  - "Take these codes and amounts and turn them into a short note the person can follow."
+  - "Write what the receptionist should say when someone asks about a credit or reduced charge on their account."
+  - "A patient called upset about a 456 dollar balance after a procedure. The statement shows 900 charged, 380 allowed by the insurer, 444 paid, and a 76 dollar copay applied. Write a plain-language explanation letter covering each line and what the patient should ask the insurer if they disagree."
+should_not_trigger:
+  - "Draft a reminder message template for upcoming appointments."
+  - "Categorise this bank export against my chart of accounts."
+  - "What is compound interest and how is it calculated?"
+  - "Help me reconcile the clinic ledger with the bank statement."

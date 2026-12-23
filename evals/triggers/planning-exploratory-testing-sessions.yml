@@ -1,0 +1,13 @@
+skill: planning-exploratory-testing-sessions
+should_trigger:
+  - "Plan an exploratory testing session"
+  - "Help me run a bug bash"
+  - "I have 90 minutes to explore the new signup flow. What charter should I use?"
+  - "Suggest test ideas and heuristics for the search filter area."
+  - "Give me a notes template and debrief questions for a timeboxed session on the mobile menu."
+  - "Our team is releasing a rewritten booking page and the requirements are thin. I want to organise a two-hour unscripted testing session for three people, so please write a few charters in the form explore X with Y to discover Z, list useful prompts and risks to cover, and give us a simple sheet for capturing observations and discussing them afterwards."
+should_not_trigger:
+  - "Write detailed test cases from this user story and its acceptance criteria."
+  - "Turn my notes about a crash into a reproducible ticket."
+  - "Automate a browser check of the login page with Playwright."
+  - "Recommend a podcast about history."

@@ -1,0 +1,13 @@
+skill: spec-driven-development
+should_trigger:
+  - "We have a vague idea for group chat"
+  - "Write a PRD for our new returns portal"
+  - "Start a new service and write down what it must do before anyone picks a framework."
+  - "Our request is one sentence: add offline mode. Help me turn it into a clear document with goals and boundaries."
+  - "We just shipped version one of the booking tool. Scope what belongs in a follow-up and what can wait for later."
+  - "I need to build a customer feedback dashboard, but the idea is still fuzzy. Ask me the questions that matter, then write a requirements document covering who it is for, what is in and out of the first release, and a list of parts we will build."
+should_not_trigger:
+  - "Write the technical design doc for the new auth service."
+  - "Plan the tasks and milestones to deliver the migration."
+  - "Prioritise the backlog for the next release."
+  - "What is a user story?"

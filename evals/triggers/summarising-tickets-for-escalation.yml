@@ -1,0 +1,13 @@
+skill: summarising-tickets-for-escalation
+should_trigger:
+  - "Make this long exchange readable for the coders."
+  - "Cut this case down to the key facts."
+  - "I have a messy chat with a buyer about a broken checkout. Give the coders what they need to recreate the fault without private details."
+  - "Turn these notes from a long call into a brief note for the next team covering how bad it is, what we tried and what is still open."
+  - "A problem has hit several accounts and I need to hand it to the second line team. Organise the timeline, who is affected and the examples we have."
+  - "I spent an hour on chat with a customer whose saved payment method keeps disappearing. I have copied the whole transcript below, including their card details by mistake. Pull out what broke, what we already tried, the exact clicks that trigger it, how many accounts seem affected, and the one question I could not answer, and remove anything private before I send it to the product team."
+should_not_trigger:
+  - "Draft a reply to this support ticket about a delayed refund."
+  - "Condense this 30 page report into key points and action items."
+  - "Write a bug report from these rough tester notes."
+  - "How many minutes in an hour?"

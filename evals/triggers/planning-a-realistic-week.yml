@@ -1,0 +1,13 @@
+skill: planning-a-realistic-week
+should_trigger:
+  - "Plan my week, I am swamped"
+  - "Help me stop feeling overloaded"
+  - "I have three days of meetings and need to fit in a report and two interviews."
+  - "Map out my week around school pickups, a dentist appointment and a big deadline."
+  - "Everything feels urgent at the moment. What should I drop from this week?"
+  - "I am back from two weeks of leave and have a backlog of 40 messages, a presentation due Thursday and a team offsite on Friday. Please suggest a prioritised plan with blocks for deep work and some buffer, and tell me what I should honestly say no to."
+should_not_trigger:
+  - "Break this project spec into ordered tasks for the team."
+  - "Help me prioritise this feature list using RICE scoring."
+  - "What is a good recipe for a quick dinner?"
+  - "Draft a note to my boss asking to move the deadline."

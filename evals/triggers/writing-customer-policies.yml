@@ -1,0 +1,13 @@
+skill: writing-customer-policies
+should_trigger:
+  - "Set out my shop's rules for giving money back."
+  - "What should I tell clients who pull out late?"
+  - "I run a small salon and need to set out when people can get their money back and when they cannot."
+  - "We take money up front for appointments and some people drop out at the last minute. Turn my choices into clear wording for clients and helpers."
+  - "Draft a page for my web shop covering opened items, faulty goods and how long people have to send things back."
+  - "I own a small bike repair shop. Here are my rules: a 20 percent deposit on special orders, free changes up to 48 hours before, and no refund once parts are fitted. Write them as a clear page customers can read in two minutes, cover the cases staff ask about most, and mark anything that might be overridden by local law for me to check."
+should_not_trigger:
+  - "Reply publicly to this one-star review about our late opening."
+  - "Write step by step instructions for closing the shop at night."
+  - "Draft a reminder message for an invoice two weeks overdue."
+  - "How do I make a paper plane?"

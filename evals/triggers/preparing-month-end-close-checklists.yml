@@ -1,0 +1,13 @@
+skill: preparing-month-end-close-checklists
+should_trigger:
+  - "What has to happen before we lock the period?"
+  - "Build me a monthly bookkeeping closing checklist"
+  - "We are a small firm and our books are a mess each period. Write down every job to finish before the numbers are final, who does it and what proof to keep."
+  - "Each month our accounts process is messy. List every task to do before the period is locked, who does it, and what proof to keep."
+  - "Make a schedule of the accruals, prepayments, stock counts and bank checks we must do each cycle, with dates, who owns each one and a review step."
+  - "My consulting company has four people and a bookkeeper. Write a month-end procedure that runs from day one to day seven, covering payroll, card reconciliations, accruals, supplier invoices and sales invoices. For each task give an owner, due day, what it depends on and what evidence the reviewer needs before signing off."
+should_not_trigger:
+  - "Reconcile the main bank account and trace the difference."
+  - "Make me a closing checklist for the restaurant kitchen at night."
+  - "What is a fiscal year and how does it differ from a calendar year?"
+  - "Write a formula to build an ageing bucket for unpaid customer invoices."

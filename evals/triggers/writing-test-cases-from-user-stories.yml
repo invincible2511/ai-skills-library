@@ -1,0 +1,13 @@
+skill: writing-test-cases-from-user-stories
+should_trigger:
+  - "Write test cases for this story"
+  - "Turn this ticket into a test checklist"
+  - "Here is the user story and acceptance criteria for password reset. What should we test?"
+  - "I need positive, negative and edge case scenarios for the booking form."
+  - "Our acceptance criteria are vague. What questions should we ask before writing scenarios?"
+  - "The story says a customer can save a delivery address and use it at checkout. The criteria mention validation but not much else. Please turn this into a prioritised table of scenarios covering happy paths, bad input, boundaries, permissions, different data states and how the page behaves for screen readers, and list anything we need to clarify with the product owner first."
+should_not_trigger:
+  - "Plan a timeboxed exploratory testing session for the new release."
+  - "Turn my messy notes into a bug ticket with reproduction steps."
+  - "Draft the product requirements for the address feature."
+  - "Give me a list of famous painters."

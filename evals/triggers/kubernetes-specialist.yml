@@ -1,0 +1,13 @@
+skill: kubernetes-specialist
+should_trigger:
+  - "Why does my pod keep crashing?"
+  - "Write a Helm chart for this app"
+  - "Our deployment has no CPU or memory requests and the scheduler keeps evicting pods. Right-size the limits."
+  - "Add a NetworkPolicy so only the api namespace can reach the database pods."
+  - "Create a service account with least-privilege RBAC for the deployment controller."
+  - "We run three clusters and promote releases from staging to production with GitOps. Please review the manifests, add sensible resource requests and limits, tighten the service account permissions, restrict traffic between namespaces, and set up persistent storage for the stateful set."
+should_not_trigger:
+  - "Write the application code and Dockerfile for the new worker service."
+  - "Design a multi-region cloud architecture for high availability."
+  - "Plan zero-downtime migration of our database schema."
+  - "What is a container?"

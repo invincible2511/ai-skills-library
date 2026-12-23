@@ -1,0 +1,13 @@
+skill: making-exam-study-plans
+should_trigger:
+  - "Help me plan three weeks of revision"
+  - "I keep cramming the night before"
+  - "My papers start on the 12th: maths, biology and history. I am fine on biology, shaky on maths and history is a blur. I have about two hours each evening and four hours at the weekend. What should I do each day?"
+  - "I want to review each subject more than once instead of only reading it through the night before. Can you spread my topics out and add room for things that overrun?"
+  - "I fell two days behind my plan. Can you rework the rest without dropping any topic?"
+  - "I have three papers in June: statistics, German and geography. I work on Saturdays, and on weekdays I can only do an hour after dinner. Statistics scares me most, German is mostly fine apart from speaking, and I have not touched geography since term started. Build me a four-week plan that mixes subjects, revisits earlier topics, and leaves some spare time for missed sessions."
+should_not_trigger:
+  - "Quiz me on my statistics notes one question at a time."
+  - "Explain confidence intervals to me step by step."
+  - "Plan my week around work, a dentist visit and some study blocks."
+  - "How long should I boil an egg?"

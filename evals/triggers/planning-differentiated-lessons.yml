@@ -1,0 +1,13 @@
+skill: planning-differentiated-lessons
+should_trigger:
+  - "Plan a 45-minute maths session on fractions"
+  - "I need a hook and a wrap-up for fractions"
+  - "I am teaching photosynthesis to a Year 8 class of 28 for one hour. Give me a timed run sheet with a hands-on bit, a check halfway through and something for the ones who finish early."
+  - "Some pupils in my group are still stuck on multiplying fractions while others are ready for word problems. How do I run the same slot for both without doubling my planning?"
+  - "I have a new starter who speaks little English joining tomorrow's history class. What activities work for the whole group and how do I include her without giving her separate busy work?"
+  - "I need to cover paragraph structure with a mixed-ability group of 24 in 50 minutes. I want a short opening task, a teacher-led explanation, practice at three levels, and a quick finish where I can see who understood before they leave. Show the timings, materials, what I say to set each task, and what to do if the top group finishes ten minutes early."
+should_not_trigger:
+  - "Build a four-level rubric for marking their paragraph writing."
+  - "Write ten mixed-difficulty quiz questions to check they understood paragraphs."
+  - "Simplify this explanation of paragraph structure for weaker readers."
+  - "What is a good show to watch on a rainy afternoon?"

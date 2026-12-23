@@ -1,0 +1,13 @@
+skill: java-architect
+should_trigger:
+  - "My Spring Boot app will not start"
+  - "Speed up this JPA query"
+  - "Create a WebFlux endpoint that streams events and handles backpressure."
+  - "Configure Spring Security so our API accepts OAuth2 tokens from the identity provider and checks roles."
+  - "One of our microservices throws a timeout under load. Help me tune the async executor and connection pool."
+  - "We are upgrading an internal order service to Spring Boot 3 on Java 21. Please review the project setup, migrate the security config to the new lambda style, convert blocking JPA calls in the hot path to a reactive flow with WebClient, and suggest how to test it."
+should_not_trigger:
+  - "Design the overall microservice boundaries for our platform."
+  - "Write a Python FastAPI endpoint for creating orders."
+  - "Write the Terraform module to deploy the service."
+  - "What is a Java virtual machine?"

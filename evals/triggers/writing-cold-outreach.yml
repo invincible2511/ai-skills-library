@@ -1,0 +1,13 @@
+skill: writing-cold-outreach
+should_trigger:
+  - "Write a brief hello note to a new lead."
+  - "How do I bump a message with no answer?"
+  - "I want to contact local wedding planners about my photo booth service. Help me write a first letter that gives a genuine hook for getting in touch with each one."
+  - "Draft a pair of messages for hiring offices in my field, with a polite way for them to say no thanks and not hear from me again."
+  - "My invites to strangers keep getting ignored. Rewrite mine so it is specific and not creepy."
+  - "I sell a scheduling tool to dental clinics. I have a list of 40 practices and a true fact that many lose bookings to missed calls. Write a first email and one follow up that feel like I did a little homework, avoid pretending we have met, and include an easy way for them to say no thanks and not be contacted again."
+should_not_trigger:
+  - "Write a follow up email to a customer who complained about a late order."
+  - "Write ad copy for a one day sale on a social platform."
+  - "How should I prepare for my discovery call tomorrow?"
+  - "What is the square root of 81?"

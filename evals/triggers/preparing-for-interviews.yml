@@ -1,0 +1,13 @@
+skill: preparing-for-interviews
+should_trigger:
+  - "I meet the hiring team on Tuesday."
+  - "Big job chat Friday, help me prep."
+  - "I have a phone screen for a customer service role. What are they likely to ask?"
+  - "Help me shape three true tales from my shop job that show how I handled conflict."
+  - "Can we role play a competency interview and give me feedback after each answer?"
+  - "I have a second round for a lab technician job next week with three people on the panel. I keep rambling when asked about mistakes I have made at work. Please prepare me with likely questions, help me shape two true stories from my last job, and run a short practice round one question at a time."
+should_not_trigger:
+  - "Help me negotiate a higher salary for the offer I just got."
+  - "Tailor my CV bullets for this job posting."
+  - "Write a discussion guide for user interviews for our new app."
+  - "What is the boiling point of water at sea level?"

@@ -1,0 +1,13 @@
+skill: graphql-architect
+should_trigger:
+  - "Design a GraphQL schema for orders"
+  - "Stop the N+1 calls in my resolvers"
+  - "Split our single graph into subgraphs with Apollo Federation and show the entity directives."
+  - "Add a subscription that pushes new messages to subscribed clients."
+  - "Our nested query fires dozens of lookups per item. Show me how to batch them with DataLoader."
+  - "We are building a product catalogue graph used by web and mobile apps. Design the schema types, connections and pagination, split it into a couple of federated services, add a live price subscription, and propose caching and batching so deep queries stay fast."
+should_not_trigger:
+  - "Design a REST endpoint and response shapes for a product search API."
+  - "Write a SQL query that joins products and prices."
+  - "Add the server implementation for these routes in FastAPI with async handlers."
+  - "What is JSON?"

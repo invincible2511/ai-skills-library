@@ -1,0 +1,13 @@
+skill: tailoring-resume-bullets
+should_trigger:
+  - "Fix my CV for this ad."
+  - "Would they shortlist me for this?"
+  - "Here is the job advert and a list of what I have done. Make my lines sound closer to what they want."
+  - "My current bullet points are vague. Make them show real numbers and results from my actual job."
+  - "Can you reword these lines so they get past the screening software without making anything up?"
+  - "I am applying for a support team lead role and have pasted the job advert plus my CV below. My duties are real but the wording is flat and misses the terms they use in the advert. Please rework each line to match the posting, mark anything I need to prove with a number, and tell me what the role asks for that I have not shown yet."
+should_not_trigger:
+  - "Write me a cover letter for this job ad."
+  - "How should I answer behavioural interview questions?"
+  - "Rewrite this paragraph of my blog post so it reads more clearly."
+  - "What time is it in Tokyo?"

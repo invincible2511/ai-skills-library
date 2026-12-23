@@ -1,0 +1,13 @@
+skill: writing-spreadsheet-formulas
+should_trigger:
+  - "My lookup keeps returning the wrong row"
+  - "How to flag repeated invoice numbers in a column?"
+  - "I want to add sales by region and month in one cell. What should I type so it works in both my desktop app and a web sheet?"
+  - "The dates in my sheet came in as text after an import. How do I turn them into real dates and count days overdue?"
+  - "Give me an expression that labels accounts by a risk band and show how to check it works on a European setup."
+  - "I track unpaid customer bills in Google Sheets. Columns are invoice date, due date, customer, amount and paid date. Give me formulas that bucket the open balance into current, 1 to 30, 31 to 60 and over 60 days, and explain what to watch for with blank paid dates and imported text amounts. Include a version that works in Excel too."
+should_not_trigger:
+  - "Which account should each of these bank transactions go to?"
+  - "Reconcile the ledger with the bank statement."
+  - "Explain percentages to me like I am ten."
+  - "Write a month-end checklist for our accounts team."

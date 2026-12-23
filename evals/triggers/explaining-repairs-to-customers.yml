@@ -1,0 +1,13 @@
+skill: explaining-repairs-to-customers
+should_trigger:
+  - "Explain this repair quote to my nervous customer"
+  - "Put this estimate in plain English"
+  - "Someone dropped their car off and we found rear shocks leaking. Word this so the driver understands why it matters without sounding pushy."
+  - "Translate these mechanic notes about a slipping clutch into everyday words a driver can follow, most pressing first."
+  - "A driver called back to ask whether the cheaper reconditioned part is a sensible choice. Give me a calm script for the phone call that lays out both choices honestly."
+  - "Our customer declined the transmission flush at check-in and just called to ask if she made the right call. She is on a tight budget and sounds anxious. Give me a calm way to explain what the service does, what happens if she waits, and the honest difference between the two prices without pressuring her."
+should_not_trigger:
+  - "I got codes P0300 and P0171. What do they mean and what tests should I run next?"
+  - "Write up this repair order: complaint is grinding on left turn, we found worn pad, replaced rotors and pads."
+  - "Explain in simple terms why the sky is blue."
+  - "Draft a friendly reminder for our dental clinic patients about their upcoming cleaning appointment."

@@ -1,0 +1,13 @@
+skill: making-decisions-with-tradeoffs
+should_trigger:
+  - "Help me choose between two job offers"
+  - "Should I rent or buy a flat?"
+  - "I cannot decide between two project management tools for a team of 20."
+  - "Weigh up staying in my current role versus moving to a smaller firm."
+  - "Lay out the pros and cons of moving to a city with lower rent but no family nearby."
+  - "Our small business needs to pick a new accounting package. I have shortlisted three options and care most about price, ease of migration and how quickly staff can learn it. Please build a weighted comparison I can fill in, point out what could change my mind, and do not pick for me."
+should_not_trigger:
+  - "Write a plan for my week: I have too many tasks and only three days."
+  - "Draft an email declining the speaking invitation politely."
+  - "What are the chances of rain tomorrow?"
+  - "Turn this idea into a one-page product requirements document."

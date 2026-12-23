@@ -1,0 +1,13 @@
+skill: planning-data-analysis
+should_trigger:
+  - "Plan my stats before I run it"
+  - "Which test fits this study?"
+  - "I am drafting a grant protocol and need a statistical analysis section covering hypotheses, cleaning rules and how I will handle missing values."
+  - "We collected survey responses from three teams. Help me write down beforehand what comparisons we will make and what result would change our mind."
+  - "Draft a pre-registration for a two-arm study with the variables, assumptions and handling of outliers spelled out."
+  - "Our lab is about to start a trial comparing two teaching methods across six classrooms. Before any results come in, I need a written plan stating the hypotheses, the outcome variables, how we will clean the records, which tests we will use, how missing answers get treated, and what findings would make us change our conclusion."
+should_not_trigger:
+  - "Run the regressions on this dataset and give me the p-values."
+  - "Design the survey questions and response scales for this study."
+  - "Summarise the methods section of this paper for my reading group."
+  - "What does a p-value mean?"

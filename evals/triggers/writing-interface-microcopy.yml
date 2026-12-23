@@ -1,0 +1,13 @@
+skill: writing-interface-microcopy
+should_trigger:
+  - "Make this form message less robotic"
+  - "What should the button say?"
+  - "Our sign-up screen tells people 'invalid input' when their password is too short. Write a clearer message and a short hint under the field."
+  - "When the cart is empty we currently show nothing. I need a short line and a link label that gently pushes people back to browsing."
+  - "Give me three options for the notice shown after someone saves a draft, and keep each under 80 characters."
+  - "I am building a settings page for a note-taking app and the copy is all over the place. I need labels for three toggles, helper text under the storage setting, a warning before someone deletes a folder, and a success message after export finishes. Keep the tone calm and plain, give me a couple of options for each and tell me how many characters they use so they fit the layout."
+should_not_trigger:
+  - "Help me organize an article about note-taking apps with sections and a headline."
+  - "Tighten this paragraph for clarity without changing my voice."
+  - "Critique the visual hierarchy of this settings page screenshot."
+  - "How many ounces are in a cup?"

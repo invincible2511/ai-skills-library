@@ -1,0 +1,13 @@
+skill: debugging-and-error-recovery
+should_trigger:
+  - "Why did this test start failing?"
+  - "It worked yesterday, now it errors"
+  - "My build passes locally but fails on the server with an exit code I have never seen."
+  - "The export button returns an empty file only for accounts created after noon. Where do I start looking?"
+  - "I changed one config value and now the whole page renders blank. Help me track down the cause."
+  - "Since this morning the nightly import job has been throwing a null reference error after processing about half the file. Nothing in the recent commits looks obviously related. Walk me through a careful way to reproduce it, narrow it down and confirm the real cause instead of guessing."
+should_not_trigger:
+  - "Review this pull request for style and possible issues."
+  - "Write a postmortem for last night's outage."
+  - "Explain what this unfamiliar script does."
+  - "How do I reverse a list in JavaScript?"

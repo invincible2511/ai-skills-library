@@ -1,0 +1,13 @@
+skill: de-escalating-upset-customers
+should_trigger:
+  - "My buyer is furious and demanding their money back."
+  - "Help me reply to this rage message."
+  - "A client has written three times about the same broken order and is getting louder each time. How should I start my next note so it calms things down?"
+  - "Someone is demanding to talk to my supervisor right now in the chat. Keep me calm and give me a short script."
+  - "The person on the phone is swearing and I am not sure how much I have to take. I need a way to set a limit and still help."
+  - "I work on a help desk for an energy supplier and a household has been without heating for three days after the last agent promised a callback that never happened. They are shouting at me now and asking for a manager. Give me a plan for this call, exact phrases to lower the temperature, what I can and cannot offer within our standard rules, and when I should pass it up."
+should_not_trigger:
+  - "Draft a reply to this support ticket about a billing error."
+  - "Write a public reply to a one star review online."
+  - "Summarise this long ticket thread for the engineering team."
+  - "What is a good recipe for pancakes?"
