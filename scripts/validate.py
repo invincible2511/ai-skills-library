@@ -12,6 +12,7 @@ Exits 1 if any error is found. Warnings are printed but do not fail the run.
 
 from __future__ import annotations
 
+import os
 import re
 import subprocess
 import sys
@@ -21,13 +22,13 @@ from library import (
     CURATED_DIR,
     ROOT,
     SKILLS_DIR,
+    first_sentence,
     load_curated_sources,
     load_further_reading,
     load_roles,
     read_text,
     skill_dirs,
     split_front_matter,
-    first_sentence,
 )
 
 # Limits from the Agent Skills specification (agentskills.io/specification)
@@ -63,6 +64,27 @@ LINK_RE = re.compile(r"(?<!\!)\[[^\]]*\]\(([^)\s]+)(?:\s+\"[^\"]*\")?\)|!\[[^\]]
 FENCE_RE = re.compile(r"^(`{3,}|~{3,}).*?^\1\s*$", re.DOTALL | re.MULTILINE)
 INLINE_CODE_RE = re.compile(r"`[^`\n]+`")
 SKIP_DIRS = {".git", "docs", "site", "site-pages", "node_modules", ".venv", "venv", "__pycache__"}
+BLOCKED_TERMS_FILE = ".blocked-terms"
+
+# Invisible characters that can hide or reorder text an agent will read: soft hyphen, Arabic letter mark,
+# Mongolian vowel separator, zero-width and bidirectional controls, line and paragraph separators,
+# variation selectors, byte order mark and tag characters. Built from code points to keep this file ASCII.
+# Emoji presentation selectors (U+FE0E, U+FE0F) are fine right after a symbol or emoji, as in a warning sign;
+# anywhere else they can encode hidden data.
+HIDDEN_RANGES = [
+    (0x00AD, 0x00AD), (0x061C, 0x061C), (0x180E, 0x180E), (0x200B, 0x200F), (0x2028, 0x202E),
+    (0x2060, 0x2064), (0x2066, 0x2069), (0xFE00, 0xFE0D), (0xFEFF, 0xFEFF), (0xE0000, 0xE007F),
+]
+HIDDEN_RE = re.compile(
+    "[" + "".join(f"{chr(a)}-{chr(b)}" for a, b in HIDDEN_RANGES) + "]"
+    + f"|(?<![{chr(0x2000)}-{chr(0x10FFFF)}])[{chr(0xFE0E)}{chr(0xFE0F)}]"
+)
+HOME_PATH_RE = re.compile(
+    r"(?<![\w])[A-Za-z]:[\\/]+Users[\\/]+([^\\/\s'\"`]+)"
+    r"|(?<![\w./:-])/home/([A-Za-z_][\w.-]*)"
+    r"|(?<![\w./:-])/Users/([\w.-]+)"
+)
+PLACEHOLDER_USERS = {"user", "username", "you", "yourname", "your-name", "name", "me", "example", "runner", "public"}
 
 
 class Report:
@@ -337,6 +359,58 @@ def check_indexes(report: Report) -> None:
         report.error("indexes", result.stdout.strip() or result.stderr.strip())
 
 
+def blocked_terms() -> list[str]:
+    """Names that must never appear in the public repo, e.g. employers or clients.
+
+    The list is private: it comes from the BLOCKED_TERMS environment variable (a CI
+    secret) and the gitignored .blocked-terms file, one term per line or comma.
+    Without either, the check is skipped.
+    """
+    raw = os.environ.get("BLOCKED_TERMS", "")
+    local = ROOT / BLOCKED_TERMS_FILE
+    if local.is_file():
+        raw += "\n" + local.read_text(encoding="utf-8-sig")
+    lines = (line for line in raw.splitlines() if not line.strip().startswith("#"))
+    terms = (t.strip().lower() for line in lines for t in line.split(","))
+    return sorted({t for t in terms if t})
+
+
+def tracked_files() -> list[str]:
+    out = subprocess.run(["git", "ls-files", "-z"], cwd=ROOT, capture_output=True, text=True, check=True).stdout
+    return [name for name in out.split("\0") if name]
+
+
+def check_tracked_files(report: Report, terms: list[str]) -> int:
+    """Hidden characters, real home paths and blocked terms, in one pass over every tracked text file."""
+    checked = 0
+    for index, name in enumerate(tracked_files(), 1):
+        # Output names the place, never a term. A path that holds a term is shown only as its index
+        # in `git ls-files`, so public CI logs cannot reveal the private list.
+        path_blocked = any(term in name.lower() for term in terms)
+        shown = f"tracked file #{index} (see `git ls-files`)" if path_blocked else name
+        if path_blocked:
+            report.error(shown, "file path contains a blocked term")
+        try:
+            text = read_text(ROOT / name)
+        except (OSError, UnicodeDecodeError):
+            continue
+        checked += 1
+        # split("\n") rather than splitlines(), which would swallow U+2028 and shift line numbers.
+        for number, line in enumerate(text.removeprefix(chr(0xFEFF)).replace("\r\n", "\n").split("\n"), 1):
+            where = f"{shown}:{number}"
+            hidden = HIDDEN_RE.findall(line)
+            if hidden:
+                codes = ", ".join(sorted({f"U+{ord(c):04X}" for c in hidden}))
+                report.error(where, f"contains hidden characters ({codes}) that can disguise text from reviewers")
+            for match in HOME_PATH_RE.finditer(line):
+                user = next(g for g in match.groups() if g)
+                if user.lower() not in PLACEHOLDER_USERS and user[0].isalnum() and any(c.isalpha() for c in user):
+                    report.error(where, "contains a personal home folder path; use a placeholder such as <name>")
+            if terms and any(term in line.lower() for term in terms):
+                report.error(where, "contains a blocked term (see .blocked-terms or the BLOCKED_TERMS secret)")
+    return checked
+
+
 def main() -> int:
     report = Report()
     names: dict[str, Path] = {}
@@ -344,14 +418,15 @@ def main() -> int:
     curated = check_curated(report, names)
     links = check_links(report)
     check_indexes(report)
+    files = check_tracked_files(report, blocked_terms())
 
     for w in report.warnings:
         print(f"warning: {w}")
     for e in report.errors:
         print(f"error: {e}")
     print(
-        f"\nChecked {original} original skills, {curated} curated skills and {links} relative links: "
-        f"{len(report.errors)} errors, {len(report.warnings)} warnings."
+        f"\nChecked {original} original skills, {curated} curated skills, {links} relative links "
+        f"and {files} tracked files: {len(report.errors)} errors, {len(report.warnings)} warnings."
     )
     return 1 if report.errors else 0
 

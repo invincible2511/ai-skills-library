@@ -8,6 +8,9 @@ __pycache__/
 *.py[cod]
 .venv/
 venv/
+.pytest_cache/
+.coverage
+htmlcov/
 
 # Editors and OS
 .vscode/
@@ -15,6 +18,15 @@ venv/
 .DS_Store
 Thumbs.db
 
-# Local environment
+# Local environment and logs
 .env
 .env.*
+*.log
+
+# Personal AI assistant settings and scratch notes
+.claude/settings.local.json
+CLAUDE.local.md
+.scratch/
+
+# Private list of names that must never appear in the repo (see scripts/validate.py)
+.blocked-terms
