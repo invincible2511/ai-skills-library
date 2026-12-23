@@ -18,6 +18,8 @@ import subprocess
 import sys
 from pathlib import Path
 
+import yaml
+
 from library import (
     CURATED_DIR,
     ROOT,
@@ -65,6 +67,8 @@ FENCE_RE = re.compile(r"^(`{3,}|~{3,}).*?^\1\s*$", re.DOTALL | re.MULTILINE)
 INLINE_CODE_RE = re.compile(r"`[^`\n]+`")
 SKIP_DIRS = {".git", "docs", "site", "site-pages", "node_modules", ".venv", "venv", "__pycache__"}
 BLOCKED_TERMS_FILE = ".blocked-terms"
+TRIGGERS_DIR = ROOT / "evals" / "triggers"
+MIN_SHOULD, MIN_SHOULD_NOT = 6, 4
 
 # Invisible characters that can hide or reorder text an agent will read: soft hyphen, Arabic letter mark,
 # Mongolian vowel separator, zero-width and bidirectional controls, line and paragraph separators,
@@ -411,6 +415,33 @@ def check_tracked_files(report: Report, terms: list[str]) -> int:
     return checked
 
 
+def check_trigger_cases(report: Report, names: dict[str, Path]) -> int:
+    """Every skill needs trigger cases: requests that should load it and near misses that should not."""
+    folder = TRIGGERS_DIR
+    found = {p.stem: p for p in folder.glob("*.yml")} if folder.is_dir() else {}
+    for name in sorted(set(names) - set(found)):
+        report.error(folder / f"{name}.yml", f"missing trigger cases for skill `{name}`")
+    for stem, path in sorted(found.items()):
+        if stem not in names:
+            report.error(path, "trigger cases for a skill that does not exist")
+            continue
+        try:
+            data = yaml.safe_load(read_text(path)) or {}
+        except yaml.YAMLError as exc:
+            report.error(path, f"not valid YAML: {exc}")
+            continue
+        if not isinstance(data, dict) or data.get("skill") != stem:
+            report.error(path, "`skill` must match the file name")
+            continue
+        for key, minimum in (("should_trigger", MIN_SHOULD), ("should_not_trigger", MIN_SHOULD_NOT)):
+            entries = data.get(key)
+            if not isinstance(entries, list) or len(entries) < minimum:
+                report.error(path, f"`{key}` needs at least {minimum} requests")
+            elif not all(isinstance(e, str) and e.strip() for e in entries):
+                report.error(path, f"`{key}` entries must be non-empty strings")
+    return len(found)
+
+
 def main() -> int:
     report = Report()
     names: dict[str, Path] = {}
@@ -418,6 +449,7 @@ def main() -> int:
     curated = check_curated(report, names)
     links = check_links(report)
     check_indexes(report)
+    triggers = check_trigger_cases(report, names)
     files = check_tracked_files(report, blocked_terms())
 
     for w in report.warnings:
@@ -425,8 +457,8 @@ def main() -> int:
     for e in report.errors:
         print(f"error: {e}")
     print(
-        f"\nChecked {original} original skills, {curated} curated skills, {links} relative links "
-        f"and {files} tracked files: {len(report.errors)} errors, {len(report.warnings)} warnings."
+        f"\nChecked {original} original skills, {curated} curated skills, {triggers} trigger case files, "
+        f"{links} relative links and {files} tracked files: {len(report.errors)} errors, {len(report.warnings)} warnings."
     )
     return 1 if report.errors else 0
 

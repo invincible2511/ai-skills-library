@@ -324,3 +324,48 @@ def test_main_on_real_repo_returns_zero(capsys, monkeypatch):
     out = capsys.readouterr().out
     assert "0 errors" in out
     assert "0 warnings" in out
+
+
+def trigger_report(tmp_path, monkeypatch, files, names=("alpha",)):
+    folder = tmp_path / "evals" / "triggers"
+    folder.mkdir(parents=True)
+    for name, text in files.items():
+        (folder / f"{name}.yml").write_text(text, encoding="utf-8")
+    monkeypatch.setattr(validate, "TRIGGERS_DIR", folder)
+    report = validate.Report()
+    validate.check_trigger_cases(report, {n: tmp_path / n for n in names})
+    return report.errors
+
+
+def cases(skill="alpha", should=6, should_not=4):
+    lines = [f"skill: {skill}", "should_trigger:"] + [f'  - "request {i}"' for i in range(should)]
+    lines += ["should_not_trigger:"] + [f'  - "near miss {i}"' for i in range(should_not)]
+    return "\n".join(lines) + "\n"
+
+
+def test_trigger_cases_pass_when_complete(tmp_path, monkeypatch):
+    assert trigger_report(tmp_path, monkeypatch, {"alpha": cases()}) == []
+
+
+def test_every_skill_needs_trigger_cases(tmp_path, monkeypatch):
+    errors = trigger_report(tmp_path, monkeypatch, {"alpha": cases()}, names=("alpha", "beta"))
+    assert len(errors) == 1 and "missing trigger cases for skill `beta`" in errors[0]
+
+
+@pytest.mark.parametrize(
+    ("text", "message"),
+    [
+        (cases(should=5), "`should_trigger` needs at least 6"),
+        (cases(should_not=3), "`should_not_trigger` needs at least 4"),
+        (cases(skill="other"), "`skill` must match the file name"),
+        ("skill: alpha\nshould_trigger: [\n", "not valid YAML"),
+    ],
+)
+def test_malformed_trigger_cases_are_errors(tmp_path, monkeypatch, text, message):
+    errors = trigger_report(tmp_path, monkeypatch, {"alpha": text})
+    assert len(errors) == 1 and message in errors[0]
+
+
+def test_trigger_cases_for_unknown_skill_are_errors(tmp_path, monkeypatch):
+    errors = trigger_report(tmp_path, monkeypatch, {"alpha": cases(), "ghost": cases(skill="ghost")})
+    assert len(errors) == 1 and "skill that does not exist" in errors[0]

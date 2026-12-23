@@ -89,6 +89,18 @@ The prompt must stand on its own: it cannot refer to `SKILL.md` or supporting fi
 - Sentence case headings. British spelling, consistently.
 - No em dashes or en dashes; use commas, colons, brackets or full stops.
 
+## Trigger cases
+
+Every skill needs `evals/triggers/<skill-name>.yml`. It holds requests a person might type that should load the skill, and near misses that should not. Tools that pick skills automatically are tested against these files.
+
+```yaml
+skill: <skill-name>
+should_trigger:          # at least 6, in everyday words, at least half not reusing the skill's own wording
+  - "I need to chase a client who still has not paid"
+should_not_trigger:      # at least 4: requests for a related skill, or for no skill at all
+  - "Summarise this email thread into action items"
+```
+
 ## Curated skills
 
 To propose a third-party skill for `curated/`, confirm that its upstream licence is MIT, Apache-2.0, BSD, ISC, CC BY 4.0 or CC0, verified in the upstream repository. Copy the folder unmodified, add the attribution note at the top of the `SKILL.md` body, add the upstream `LICENSE` (and `NOTICE` for Apache-2.0 when present), and add an entry to `curated/sources.yml`. Skills under other licences can be added to `curated/further-reading.yml` as links only.

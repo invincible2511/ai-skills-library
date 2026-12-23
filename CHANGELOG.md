@@ -4,6 +4,11 @@ Notable changes to this library. The format follows [Keep a Changelog](https://k
 
 ## [Unreleased]
 
+### Added
+
+- Trigger cases for all 102 skills in `evals/triggers/`: six requests that should load each skill and four near misses that should not, so tools that pick skills automatically can be measured.
+- The validator requires trigger cases for every skill and checks their shape.
+
 ### Changed
 
 - Repository tooling moved from `scripts/` to `tools/`.
