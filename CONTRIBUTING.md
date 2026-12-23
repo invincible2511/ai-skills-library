@@ -112,6 +112,19 @@ should_not_trigger:      # at least 4: requests for a related skill, or for no s
   expect: none
 ```
 
+## Terse descriptions
+
+`terse/descriptions.yml` holds a shorter form of each skill's description (at most 30 words) for tools that list every skill at the start of a session. A terse form is used only where an A/B test showed a model picks skills at least as accurately with it as with the plain description (`use: terse`); elsewhere the plain description stays (`use: plain`).
+
+```yaml
+- skill: drafting-difficult-emails
+  source: "1a2b3c4d5e6f"   # first 12 hex digits of the SHA-256 of the description it was written from
+  terse: "Drafts hard emails and messages like saying no, chasing replies, apologising or bad news, offering two tone variants with subject lines."
+  use: terse
+```
+
+If you change a skill's `description`, the validator reports its terse form as out of date. Rewrite the terse form to match, set `source` to the value the validator message gives, and leave `use` for the next A/B run. A new skill may omit its terse entry; the plain description is used until one is added.
+
 ## Curated skills
 
 To propose a third-party skill for `curated/`, confirm that its upstream licence is MIT, Apache-2.0, BSD, ISC, CC BY 4.0 or CC0, verified in the upstream repository. Copy the folder unmodified, add the attribution note at the top of the `SKILL.md` body, add the upstream `LICENSE` (and `NOTICE` for Apache-2.0 when present), and add an entry to `curated/sources.yml`. Skills under other licences can be added to `curated/further-reading.yml` as links only.

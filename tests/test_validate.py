@@ -443,3 +443,33 @@ def test_ordinary_text_is_not_flagged(tmp_path, monkeypatch):
     text = "Follow the steps above. Remove the old folder with rm -r build. Use curl to fetch the page."
     report = risky_report(tmp_path, monkeypatch, original=text, curated=text)
     assert report.errors == [] and report.warnings == []
+
+
+def terse_report(tmp_path, monkeypatch, entries):
+    skill = tmp_path / "alpha"
+    skill.mkdir()
+    (skill / "SKILL.md").write_text("---\nname: alpha\ndescription: Does alpha things.\n---\n", encoding="utf-8")
+    terse = tmp_path / "terse.yml"
+    terse.write_text(entries, encoding="utf-8")
+    monkeypatch.setattr(validate, "TERSE_FILE", terse)
+    report = validate.Report()
+    return validate.check_terse(report, {"alpha": skill}), report.errors
+
+
+def test_terse_entry_matching_its_description_passes(tmp_path, monkeypatch):
+    source = validate.hashlib.sha256(b"Does alpha things.").hexdigest()[:12]
+    assert terse_report(tmp_path, monkeypatch, f'- skill: alpha\n  source: "{source}"\n  terse: "Alpha."\n') == (1, [])
+
+
+@pytest.mark.parametrize(
+    ("entries", "message"),
+    [
+        ('- skill: alpha\n  source: "000000000000"\n  terse: "Alpha."\n', "description changed"),
+        ("- skill: alpha\n  source: 123456789012\n  terse: \"Alpha.\"\n", "quoted string"),
+        ('- skill: ghost\n  source: "000000000000"\n  terse: "Ghost."\n', "does not name a skill"),
+        ('- skill: alpha\n  source: "000000000000"\n  terse: ""\n', "non-empty string"),
+    ],
+)
+def test_bad_terse_entries_are_errors(tmp_path, monkeypatch, entries, message):
+    _, errors = terse_report(tmp_path, monkeypatch, entries)
+    assert len(errors) == 1 and message in errors[0]

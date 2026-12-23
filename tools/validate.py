@@ -12,6 +12,7 @@ Exits 1 if any error is found. Warnings are printed but do not fail the run.
 
 from __future__ import annotations
 
+import hashlib
 import os
 import re
 import subprocess
@@ -69,6 +70,8 @@ SKIP_DIRS = {".git", "docs", "site", "site-pages", "node_modules", ".venv", "ven
 BLOCKED_TERMS_FILE = ".blocked-terms"
 TRIGGERS_DIR = ROOT / "evals" / "triggers"
 HELDOUT_DIR = ROOT / "evals" / "heldout"
+TERSE_FILE = ROOT / "terse" / "descriptions.yml"
+TERSE_MAX_WORDS = 30
 MIN_SHOULD, MIN_SHOULD_NOT = 6, 4
 
 # Text that would turn a skill against the person using it. Always an error, wherever it appears.
@@ -520,6 +523,41 @@ def check_heldout(report: Report, names: dict[str, Path]) -> int:
     return count
 
 
+def check_terse(report: Report, names: dict[str, Path]) -> int:
+    """Terse descriptions must belong to a skill and be rewritten whenever the description they came from changes."""
+    if not TERSE_FILE.is_file():
+        return 0
+    try:
+        data = yaml.safe_load(read_text(TERSE_FILE)) or []
+    except yaml.YAMLError as exc:
+        report.error(TERSE_FILE, f"not valid YAML: {exc}")
+        return 0
+    if not isinstance(data, list):
+        report.error(TERSE_FILE, "must be a list of {skill, source, terse} entries")
+        return 0
+    count = 0
+    for i, entry in enumerate(data, 1):
+        if not isinstance(entry, dict) or entry.get("skill") not in names:
+            report.error(TERSE_FILE, f"entry {i} does not name a skill")
+            continue
+        name, terse, source = entry["skill"], entry.get("terse"), entry.get("source")
+        if not isinstance(terse, str) or not terse.strip() or len(terse.split()) > TERSE_MAX_WORDS:
+            report.error(TERSE_FILE, f"`{name}`: `terse` must be a non-empty string of at most {TERSE_MAX_WORDS} words")
+            continue
+        if entry.get("use", "plain") not in ("plain", "terse"):
+            report.error(TERSE_FILE, f"`{name}`: `use` must be `plain` or `terse`")
+        if not isinstance(source, str):
+            report.error(TERSE_FILE, f"`{name}`: `source` must be a quoted string")
+            continue
+        meta, _ = split_front_matter(read_text(names[name] / "SKILL.md"))
+        expected = hashlib.sha256(str(meta.get("description", "")).strip().encode("utf-8")).hexdigest()[:12]
+        if source != expected:
+            report.error(TERSE_FILE, f'`{name}`: its description changed; rewrite the terse form and set `source: "{expected}"`')
+            continue
+        count += 1
+    return count
+
+
 def main() -> int:
     report = Report()
     names: dict[str, Path] = {}
@@ -529,6 +567,7 @@ def main() -> int:
     check_indexes(report)
     triggers = check_trigger_cases(report, names)
     heldout = check_heldout(report, names)
+    terse = check_terse(report, names)
     check_risky_text(report)
     files = check_tracked_files(report, blocked_terms())
 
@@ -538,7 +577,7 @@ def main() -> int:
         print(f"error: {e}")
     print(
         f"\nChecked {original} original skills, {curated} curated skills, {triggers} trigger case files, "
-        f"{heldout} held-out requests, {links} relative links and {files} tracked files: "
+        f"{heldout} held-out requests, {terse} terse descriptions, {links} relative links and {files} tracked files: "
         f"{len(report.errors)} errors, {len(report.warnings)} warnings."
     )
     return 1 if report.errors else 0
