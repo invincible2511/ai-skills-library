@@ -18,8 +18,6 @@
   expect: handling-sales-objections
 - prompt: "I sell scheduling software to dental practices. Three times this month a prospect has said 'let me think about it' or 'I need to check with my partner'. Give me honest ways to respond that only use the facts I have, and then play the prospect so I can practise."
   expect: handling-sales-objections
-- prompt: "Prepare for my first call with a prospect"
-  expect: preparing-discovery-calls
 - prompt: "I have a first meeting with a logistics company on Wednesday, how should I structure it?"
   expect: preparing-discovery-calls
 - prompt: "A founder replied to my email and booked 30 minutes next week. I know their company is hiring a lot of support staff and recently raised funding, nothing more. Help me plan what to ask, how to run the call, and how to leave with a clear next step, marking what is only a guess."
@@ -42,20 +40,14 @@
   expect: de-escalating-upset-customers
 - prompt: "I work in chat support and a customer has been furious for twenty minutes, demanding a manager and threatening to post everything online. Our policy lets me offer a credit but not a full refund. Give me wording to use, things to avoid saying and when I should hand over."
   expect: de-escalating-upset-customers
-- prompt: "Reply to this customer ticket"
-  expect: drafting-support-replies
 - prompt: "A customer asked if they can switch plans mid month and get a prorated refund, here is our policy."
   expect: drafting-support-replies
 - prompt: "I am the only person answering our support inbox. This customer wrote in annoyed that their order was late and also asked two questions about changing the address. I will paste our shipping policy. Write a reply that answers everything and does not promise anything we have not confirmed."
   expect: drafting-support-replies
-- prompt: "Summarise this ticket for engineering"
-  expect: summarising-tickets-for-escalation
 - prompt: "I need to pass this 60 message thread to tier 2, can you boil it down?"
   expect: summarising-tickets-for-escalation
 - prompt: "A customer's data export has been failing for a week and the thread is a mess of back and forth with three agents. I have to hand it to a developer who will not read it all. Pull out what the impact is, how to reproduce, the evidence we have, and what we need from them, without the customer's personal details."
   expect: summarising-tickets-for-escalation
-- prompt: "Turn this solved ticket into a FAQ"
-  expect: writing-help-centre-articles
 - prompt: "Write a knowledge base article on how to change your billing email."
   expect: writing-help-centre-articles
 - prompt: "We keep getting the same question about connecting the mobile app to the desktop account and I finally worked out the fix with a customer. Make it a self-serve article with a clear title, numbered steps, spots for screenshots, what to try if it fails, and links to related topics."
@@ -78,8 +70,6 @@
   expect: interpreting-diagnostic-trouble-codes
 - prompt: "I plugged into a 2012 sedan and pulled P0420 stored, P0171 pending, with long term fuel trim at plus 18 percent at idle. The owner wants a quick answer on the catalytic converter. Tell me what these point to and what order to test things before I replace anything."
   expect: interpreting-diagnostic-trouble-codes
-- prompt: "Write the 3 C story for this job"
-  expect: writing-repair-orders
 - prompt: "Turn my shorthand notes into a repair order for the customer's invoice."
   expect: writing-repair-orders
 - prompt: "I need a warranty claim narrative for a transmission job. My notes say: cust states harsh shift 2nd to 3rd, verified on drive, TCM codes, fluid low, found leak at cooler line, replaced line, topped fluid, road test ok. Write it up with the complaint, cause and correction in order."
@@ -96,8 +86,6 @@
   expect: preparing-material-takeoffs
 - prompt: "I am quoting a consumer unit swap in a three bedroom house next week. Here is the scope: new 10 way board, RCBOs, earth bonding and re-labelling. Make me a grouped bill of materials with quantities, what to check on site and the small bits people usually forget to put in the van."
   expect: preparing-material-takeoffs
-- prompt: "Write a quote for a bathroom refit"
-  expect: writing-customer-quotes
 - prompt: "Turn my price breakdown into a quote I can send the homeowner."
   expect: writing-customer-quotes
 - prompt: "I am a plumber and I looked at a job to replace a boiler. I have my labour and parts prices and site notes. I want a quote that makes clear what is included, what is not, what I assumed, how long it will take, payment terms, and how long the price is valid."

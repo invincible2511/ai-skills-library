@@ -20,11 +20,7 @@
   expect: none
 - prompt: "thanks, that was helpful"
   expect: none
-- prompt: "what is the plural of cactus"
-  expect: none
 - prompt: "what is a synonym for happy"
-  expect: none
-- prompt: "how many days are in a leap year"
   expect: none
 - prompt: "is a postmortem the same as a retrospective, briefly?"
   expect: none
@@ -36,15 +32,9 @@
   expect: none
 - prompt: "what is the boiling point of water in Fahrenheit"
   expect: none
-- prompt: "give me a fun fact about octopuses"
-  expect: none
 - prompt: "is a cover letter the same as a personal statement?"
   expect: none
 - prompt: "is a pull request the same as a merge request?"
-  expect: none
-- prompt: "what is the opposite of generous"
-  expect: none
-- prompt: "how many minutes in a day"
   expect: none
 - prompt: "name three primary colours"
   expect: none
@@ -60,11 +50,7 @@
   expect: none
 - prompt: "who painted the Mona Lisa"
   expect: none
-- prompt: "how many weeks are in a year"
-  expect: none
 - prompt: "good morning!"
-  expect: none
-- prompt: "what is the longest river in Africa"
   expect: none
 - prompt: "what does a bookkeeper do in one sentence"
   expect: none

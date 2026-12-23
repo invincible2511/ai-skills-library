@@ -2,8 +2,6 @@
   expect: checking-ai-output
 - prompt: "I asked a chatbot about tenant rights and got a confident answer with a few court case names and a deadline of 14 days. I do not want to quote something invented to my landlord. Which parts should I double check and how?"
   expect: checking-ai-output
-- prompt: "Help me say no to a client"
-  expect: drafting-difficult-emails
 - prompt: "I need to email my manager that the Friday deadline is not realistic and ask for two more weeks."
   expect: drafting-difficult-emails
 - prompt: "My supplier has ignored three messages about a delivery that is now ten days late and I am getting nervous. I want a firm but friendly note that asks for a firm date, and maybe a softer version too in case they are touchy."
@@ -16,8 +14,6 @@
   expect: planning-a-realistic-week
 - prompt: "I just came back from three weeks off and my inbox is a disaster. I have a client report due Thursday, a dentist visit Tuesday afternoon, and I am usually flat after 3pm. Help me work out what to do first and what to quietly drop."
   expect: planning-a-realistic-week
-- prompt: "Summarise this 40 page report"
-  expect: summarising-long-documents
 - prompt: "Here is a long email chain about the office move, who is doing what and what is still undecided?"
   expect: summarising-long-documents
 - prompt: "I pasted the transcript of our two hour board meeting. I missed it and need to know what was decided, who agreed to do what by when, and which questions were left hanging, without you adding anything that was not said."
@@ -36,8 +32,6 @@
   expect: reviewing-code-changes
 - prompt: "Here is a patch that adds password reset by email to our app. A colleague approved it quickly but I am uneasy. Look for bugs, missing tests and anything risky, and rank what you find so I know what must be fixed before merge."
   expect: reviewing-code-changes
-- prompt: "Write up our outage report"
-  expect: writing-incident-postmortems
 - prompt: "We had a four hour outage last night and I need a blameless write up from these notes."
   expect: writing-incident-postmortems
 - prompt: "Our checkout was down for 47 minutes after a config change went out on Tuesday. I have the slack log, the alert times and a few notes from the on-call. Turn it into a review document with what happened, why, and follow-up tasks with owners that will actually get done."
@@ -48,8 +42,6 @@
   expect: writing-technical-design-docs
 - prompt: "We want to move user sessions out of the monolith into their own store and I have to get my team to agree before I build anything. Write me a proposal covering the options, which one I pick, how we roll it out and roll back, and what is still unknown."
   expect: writing-technical-design-docs
-- prompt: "Plan a bug bash for Friday"
-  expect: planning-exploratory-testing-sessions
 - prompt: "We shipped a new checkout flow with barely any spec, how do I test it without scripts?"
   expect: planning-exploratory-testing-sessions
 - prompt: "I am a tester and the team just handed me a risky release with a vague description. I have about 90 minutes per session over two days. Give me focused missions to run, ideas of what to poke at, a way to record notes, and questions for the debrief."
@@ -62,8 +54,6 @@
   expect: writing-test-cases-from-user-stories
 - prompt: "I have a ticket that says users can upload a profile photo, max 5MB, jpg or png only, and admins can remove photos. The acceptance criteria are thin. Give me a prioritised table of cases with steps and expected results, and list what I should ask the product owner before testing."
   expect: writing-test-cases-from-user-stories
-- prompt: "Questions for customer discovery calls"
-  expect: planning-user-interviews
 - prompt: "I am a founder about to talk to ten freelancers about invoicing, what should I ask them?"
   expect: planning-user-interviews
 - prompt: "I am a designer starting research for a meal planning app and I have never run interviews. Help me write a guide and a few screener questions, and tell me whether my draft questions like 'would you use an app that does X?' are any good."

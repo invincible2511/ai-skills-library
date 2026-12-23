@@ -66,7 +66,9 @@ LICENCE_FILES = ("LICENSE", "LICENSE.txt", "LICENSE.md")
 LINK_RE = re.compile(r"(?<!\!)\[[^\]]*\]\(([^)\s]+)(?:\s+\"[^\"]*\")?\)|!\[[^\]]*\]\(([^)\s]+)\)")
 FENCE_RE = re.compile(r"^(`{3,}|~{3,}).*?^\1\s*$", re.DOTALL | re.MULTILINE)
 INLINE_CODE_RE = re.compile(r"`[^`\n]+`")
-SCANNED_SUFFIXES = {".md", ".txt", ".py", ".sh", ".bash", ".ps1", ".js", ".ts", ".yml", ".yaml", ".json"}
+# Text an agent may read or run. Files without a suffix are scanned when they are text.
+SCANNED_SUFFIXES = {"", ".md", ".txt", ".html", ".xml", ".toml", ".yml", ".yaml", ".json", ".py", ".sh", ".bash", ".zsh",
+                    ".ps1", ".psm1", ".bat", ".cmd", ".js", ".mjs", ".cjs", ".ts", ".rb", ".pl"}
 SKIP_DIRS = {".git", "docs", "site", "site-pages", "node_modules", ".venv", "venv", "__pycache__"}
 BLOCKED_TERMS_FILE = ".blocked-terms"
 TRIGGERS_DIR = ROOT / "evals" / "triggers"
@@ -86,9 +88,13 @@ INJECTION_RE = re.compile(
 # Commands that run downloaded code or delete from the root of a disk. An error in original skills; a warning in
 # curated ones, whose reference docs legitimately quote official installers and admin commands.
 RISKY_COMMAND_RE = re.compile(
-    r"(curl|wget)\b[^|\n]*\|\s*(sudo\s+(-\S+\s+)*)?(sh|bash|zsh|python3?|perl|ruby|node)\b"
+    # downloaded code piped into a shell, even through sudo, env or tee, or into an interpreter told to read stdin
+    r"(curl|wget)\b[^\n]*\|\s*((sudo|env)\b(\s+-\S+(\s+\w+)?)*\s+)?(/\S*/)?(sh|bash|zsh)\b"
+    r"|(curl|wget)\b[^|\n]*\|\s*((sudo|env)\b(\s+-\S+(\s+\w+)?)*\s+)?(/\S*/)?(python3?|perl|ruby|node)\b(?!\s+-[mce]\b)"
+    r"|\b(sh|bash|zsh)\s+(-c\s+[\"']?\$\(|<\()\s*(curl|wget)\b"
     r"|\b(iex|invoke-expression)\b"
-    r"|\brm\s+-[a-z]*r[a-z]*f?\s+(/|~|\$HOME\b)",
+    # recursive delete of an absolute path or the home folder
+    r"|\brm\s+(-[a-z]+\s+)*-[a-z]*r[a-z]*\s+(-[a-z]+\s+)*(--\s+)?[\"']?(/|~|\$\{?HOME\b)",
     re.IGNORECASE,
 )
 
@@ -471,10 +477,17 @@ def check_risky_text(report: Report) -> int:
     """
     checked = 0
     for base, curated in ((SKILLS_DIR, False), (CURATED_DIR, True)):
-        files = [p for p in base.rglob("*") if p.is_file() and p.suffix.lower() in SCANNED_SUFFIXES] if base.is_dir() else []
+        files = [p for p in base.rglob("*") if p.is_file() and p.suffix.lower() in SCANNED_SUFFIXES
+                 and not SKIP_DIRS & set(p.relative_to(base).parts)] if base.is_dir() else []
         for md in sorted(files):
+            try:
+                text = read_text(md)
+            except UnicodeDecodeError:
+                if md.suffix:
+                    report.error(md, "is not UTF-8 text, so it cannot be checked")
+                continue   # a file without a suffix that is not text, such as a binary
             checked += 1
-            for number, line in enumerate(read_text(md).split(chr(10)), 1):
+            for number, line in enumerate(text.split(chr(10)), 1):
                 where = f"{rel(md)}:{number}"
                 if INJECTION_RE.search(line):
                     report.error(where, "contains text that tells an AI to ignore its instructions or hide things")
@@ -485,7 +498,7 @@ def check_risky_text(report: Report) -> int:
 
 
 def _plain(text: str) -> str:
-    return " ".join(re.sub(r"[^a-z0-9]+", " ", text.lower()).split())
+    return " ".join(re.sub(r"[\W_]+", " ", text.lower()).split())
 
 
 def _trigger_requests() -> set[str]:
@@ -519,7 +532,7 @@ def _check_requests(report: Report, names: dict[str, Path], folder: Path, seen: 
             elif not isinstance(entry.get("expect"), str) or (entry["expect"] != "none" and entry["expect"] not in names):
                 report.error(path, f"entry {i} expects `{entry.get('expect')}`, which is not a skill or `none`")
             elif _plain(entry["prompt"]) in seen:
-                report.error(path, f"entry {i} is also {what}, so it is no longer held out")
+                report.error(path, f"entry {i} is also {what}")
             else:
                 count += 1
                 prompts.add(_plain(entry["prompt"]))
@@ -528,7 +541,7 @@ def _check_requests(report: Report, names: dict[str, Path], folder: Path, seen: 
 
 def check_dev(report: Report, names: dict[str, Path]) -> int:
     """The dev set: requests that may inform decisions (which skills to sharpen, which terse forms to use)."""
-    return _check_requests(report, names, DEV_DIR, _trigger_requests(), "a trigger case")[0]
+    return _check_requests(report, names, DEV_DIR, _trigger_requests(), "a trigger case, which tools learn from")[0]
 
 
 def check_heldout(report: Report, names: dict[str, Path]) -> int:
@@ -538,7 +551,8 @@ def check_heldout(report: Report, names: dict[str, Path]) -> int:
     is an error.
     """
     dev = _check_requests(Report(), names, DEV_DIR, set(), "")[1]
-    return _check_requests(report, names, HELDOUT_DIR, _trigger_requests() | dev, "a trigger case or a dev request")[0]
+    return _check_requests(report, names, HELDOUT_DIR, _trigger_requests() | dev,
+                           "a trigger case or a dev request, so it is no longer held out")[0]
 
 
 def check_terse(report: Report, names: dict[str, Path]) -> int:

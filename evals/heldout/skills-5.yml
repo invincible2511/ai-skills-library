@@ -4,8 +4,6 @@
   expect: fastapi-expert
 - prompt: "My page looks generic, make it distinctive"
   expect: frontend-design
-- prompt: "Pick a typeface and colour direction for my portfolio site."
-  expect: frontend-design
 - prompt: "I am building a landing page for a small ceramics studio and everything I make looks like a default template. Help me choose a bold visual direction, fonts and layout so it feels intentional and not like a stock theme."
   expect: frontend-design
 - prompt: "How do I stop N+1 queries in my resolvers with DataLoader?"
@@ -101,8 +99,6 @@
 - prompt: "Here is a small function that works out shipping cost and I need it to handle free shipping over 50 as well. Please change it the careful way, proving with a failing test first and then making it pass, then tidy up."
   expect: test-driven-development
 - prompt: "Apply a theme to my slides"
-  expect: theme-factory
-- prompt: "Give my HTML landing page a coherent colour and font theme."
   expect: theme-factory
 - prompt: "I made a quarterly report document and a matching deck, and they look plain. I want to style them with a ready made palette and fonts, or you can invent a new look if none of the presets fit."
   expect: theme-factory

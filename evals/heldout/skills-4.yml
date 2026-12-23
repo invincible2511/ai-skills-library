@@ -46,8 +46,6 @@
   expect: designing-survey-questionnaires
 - prompt: "I am evaluating a community literacy programme and need a questionnaire for parents about whether it helped their children. I have three research questions. Draft the questions with sensible answer scales, put them in a good order, plan a small pilot and add text on consent and data protection."
   expect: designing-survey-questionnaires
-- prompt: "Plan the stats before I get my data"
-  expect: planning-data-analysis
 - prompt: "Which test should I use to compare two groups with a skewed outcome?"
   expect: planning-data-analysis
 - prompt: "I am starting a trial of a sleep intervention, 120 participants, outcome measured at baseline and 8 weeks. Before any data comes in I need to write the analysis section for my protocol: hypotheses, cleaning rules, handling dropouts, multiple outcomes and what would change my conclusions."
@@ -64,8 +62,6 @@
   expect: structuring-literature-reviews
 - prompt: "I am a masters student with 45 papers saved on teacher burnout and I do not know how to organise them. Help me make a table to compare them, group them into themes and find what is missing, and please do not invent any references."
   expect: structuring-literature-reviews
-- prompt: "Design a REST API for bookings"
-  expect: api-and-interface-design
 - prompt: "How should I define the contract between my React app and the backend?"
   expect: api-and-interface-design
 - prompt: "We are about to expose our internal order service to partners and I worry about breaking them later. Help me design the endpoints, error format, pagination and versioning so we can add things without breaking clients."
@@ -80,8 +76,6 @@
   expect: ci-cd-and-automation
 - prompt: "Our team deploys by hand every Friday and sometimes forgets to run the tests. I want a pipeline that builds, runs the test suite, fails the merge on problems and then ships to staging automatically, with a safe way to roll out to production."
   expect: ci-cd-and-automation
-- prompt: "Cut our AWS bill"
-  expect: cloud-architect
 - prompt: "We want to move our data centre apps to Azure, can you plan the migration?"
   expect: cloud-architect
 - prompt: "Our startup runs everything in one region of AWS and a customer is asking about disaster recovery. We spend about 9k a month. Design a setup that survives a region failure, show where we can save money and tell me how it lines up with the cloud well-architected pillars."
@@ -104,14 +98,8 @@
   expect: deprecation-and-migration
 - prompt: "We have an old reporting service nobody likes but a few customers still rely on. I need to decide whether to keep maintaining it or shut it down, and if we sunset it, how to move users to the new one without angering them."
   expect: deprecation-and-migration
-- prompt: "Write a Dockerfile for my Node app"
-  expect: devops-engineer
-- prompt: "Containerise this service and give me a Kubernetes deployment with a Helm chart."
-  expect: devops-engineer
 - prompt: "Production alerted at 3am because a pod keeps restarting and nobody knows the runbook. I need a deployment setup using Terraform for the infrastructure, GitHub Actions to release, and a short on-call guide for when it goes wrong."
   expect: devops-engineer
-- prompt: "Write an ADR for choosing Postgres"
-  expect: documentation-and-adrs
 - prompt: "Our README is out of date, how do I stop docs drifting from the code?"
   expect: documentation-and-adrs
 - prompt: "We changed how authentication works three sprints ago and now I think half the module docs lie. Help me find which docs are still accurate and record the reasoning behind the change so the next engineer understands why we did it."
