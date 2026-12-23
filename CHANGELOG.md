@@ -16,7 +16,8 @@ Notable changes to this library. The format follows [Keep a Changelog](https://k
 ### Changed
 
 - Repository tooling moved from `scripts/` to `tools/`.
-- Pull requests run tests on Linux and Windows; `main` and release tags also run macOS.
+- Tests run on Linux and Windows for every push and pull request. macOS runs in its own workflow, weekly, on release tags and on demand, because its runners can queue for hours.
+- Every CI job has a time limit, and a new push to a pull request cancels its older run.
 
 ## [0.2.0] - 2026-12-23
 
