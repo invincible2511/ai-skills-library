@@ -4,6 +4,11 @@ Notable changes to this library. The format follows [Keep a Changelog](https://k
 
 ## [Unreleased]
 
+### Changed
+
+- Repository tooling moved from `scripts/` to `tools/`.
+- Pull requests run tests on Linux and Windows; `main` and release tags also run macOS.
+
 ## [0.2.0] - 2026-12-23
 
 ### Added
