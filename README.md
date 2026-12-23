@@ -12,6 +12,7 @@ Browse the website: **https://invincible2511.github.io/ai-skills-library/**
 ## Contents
 
 - [Skills by role](#skills-by-role)
+- [Easiest: use all skills with Titrate](#easiest-use-all-skills-with-titrate)
 - [How to use with Claude](#how-to-use-with-claude)
 - [How to use with ChatGPT, Gemini or other assistants](#how-to-use-with-chatgpt-gemini-or-other-assistants)
 - [Curated skills](#curated-skills)
@@ -46,6 +47,17 @@ Browse the website: **https://invincible2511.github.io/ai-skills-library/**
 <!-- skills-index:end -->
 
 Each role folder has its own README with a one-line summary of every skill.
+
+## Easiest: use all skills with Titrate
+
+[Titrate](https://github.com/invincible2511/titrate) installs every skill here in one step and connects them to Claude Code, Cursor, VS Code, OpenCode, Claude Desktop, Windsurf and Gemini CLI. Instead of listing every skill in each session (about 11,600 tokens), its local router points the AI to a skill only when a request needs one. It is free, needs no account and sends nothing anywhere.
+
+```bash
+uv tool install "titrate-ai[mcp]"    # or: pip install "titrate-ai[mcp]"
+titrate                              # guided setup: pick roles, connect your AI tools
+```
+
+No Python yet? See the [one-line installers](https://invincible2511.github.io/titrate/get-started/). To pick single skills by hand, read on.
 
 ## How to use with Claude
 
