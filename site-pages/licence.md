@@ -12,3 +12,9 @@ description: Original skills are licensed under CC BY 4.0 and scripts under MIT.
 ## Disclaimer
 
 The skills are provided as they are, without warranty. They are not legal, medical, financial, tax, safety or other professional advice. You are responsible for checking anything an assistant produces before you use it.
+
+Every original skill has a "Limits and safety" section that says when a qualified professional must be involved, for example with a dangerous electrical fault, a medical question, or a legal or financial decision. Laws, codes and standards differ between places; follow the ones that apply to you.
+
+## Privacy
+
+This library is a set of text files. It collects nothing: no accounts, no analytics, no tracking. The site is hosted on GitHub Pages, so GitHub may log visits as described in [GitHub's privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement). When you use a skill with an AI assistant, what you send is handled under that assistant's own privacy policy.

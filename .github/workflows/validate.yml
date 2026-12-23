@@ -26,6 +26,9 @@ jobs:
         env:
           BLOCKED_TERMS: ${{ secrets.BLOCKED_TERMS }}
         run: python tools/validate.py
+      - name: Token cost report
+        run: |
+          { echo "## Token cost of the library"; echo '```'; python tools/measure.py; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
       - name: Build the website in strict mode
         run: |
           python tools/build_docs.py
