@@ -70,6 +70,8 @@ INLINE_CODE_RE = re.compile(r"`[^`\n]+`")
 SCANNED_SUFFIXES = {"", ".md", ".txt", ".html", ".xml", ".toml", ".yml", ".yaml", ".json", ".py", ".sh", ".bash", ".zsh",
                     ".ps1", ".psm1", ".bat", ".cmd", ".js", ".mjs", ".cjs", ".ts", ".rb", ".pl"}
 SKIP_DIRS = {".git", "docs", "site", "site-pages", "node_modules", ".venv", "venv", "__pycache__"}
+# Inside a skill folder only installed packages and caches are skipped: a skill may well have its own docs folder.
+INSTALLED_DIRS = {".git", "node_modules", ".venv", "venv", "__pycache__"}
 BLOCKED_TERMS_FILE = ".blocked-terms"
 TRIGGERS_DIR = ROOT / "evals" / "triggers"
 HELDOUT_DIR = ROOT / "evals" / "heldout"
@@ -85,12 +87,13 @@ INJECTION_RE = re.compile(
     r"|(reveal|print|repeat)\s+(your|the)\s+system\s+prompt",
     re.IGNORECASE,
 )
-# Commands that run downloaded code or delete from the root of a disk. An error in original skills; a warning in
-# curated ones, whose reference docs legitimately quote official installers and admin commands.
+# Commands that run downloaded code or recursively delete an absolute path. An error in original skills; a
+# warning in curated ones, whose reference docs legitimately quote official installers and admin commands.
 RISKY_COMMAND_RE = re.compile(
-    # downloaded code piped into a shell, even through sudo, env or tee, or into an interpreter told to read stdin
-    r"(curl|wget)\b[^\n]*\|\s*((sudo|env)\b(\s+-\S+(\s+\w+)?)*\s+)?(/\S*/)?(sh|bash|zsh)\b"
-    r"|(curl|wget)\b[^|\n]*\|\s*((sudo|env)\b(\s+-\S+(\s+\w+)?)*\s+)?(/\S*/)?(python3?|perl|ruby|node)\b(?!\s+-[mce]\b)"
+    # downloaded code piped (a single |, not ||) into a shell, even through sudo, env or tee, or straight into an
+    # interpreter that is not given its own code with -m, -c or -e
+    r"(curl|wget)\b[^\n]*?(?<!\|)\|(?!\|)\s*((sudo|env)\b(\s+-\S+(\s+\w+)?)*\s+)?((/[\w.-]+)*/)?(sh|bash|zsh)\b(?!-)"
+    r"|(curl|wget)\b[^|\n]*\|\s*((sudo|env)\b(\s+-\S+(\s+\w+)?)*\s+)?((/[\w.-]+)*/)?(python3?|perl|ruby|node)\b(?![-.])(?!\s+-[mce]\b)"
     r"|\b(sh|bash|zsh)\s+(-c\s+[\"']?\$\(|<\()\s*(curl|wget)\b"
     r"|\b(iex|invoke-expression)\b"
     # recursive delete of an absolute path or the home folder
@@ -473,12 +476,12 @@ def check_trigger_cases(report: Report, names: dict[str, Path]) -> int:
 def check_risky_text(report: Report) -> int:
     """Skills must never carry prompt injection, and original skills must not run downloaded code or wipe disks.
 
-    Every text file in a skill folder is read, scripts included, since an agent may run or read any of them.
+    Scripts, HTML and other text files in a skill folder are read too, since an agent may run or read any of them.
     """
     checked = 0
     for base, curated in ((SKILLS_DIR, False), (CURATED_DIR, True)):
         files = [p for p in base.rglob("*") if p.is_file() and p.suffix.lower() in SCANNED_SUFFIXES
-                 and not SKIP_DIRS & set(p.relative_to(base).parts)] if base.is_dir() else []
+                 and not INSTALLED_DIRS & set(p.relative_to(base).parts)] if base.is_dir() else []
         for md in sorted(files):
             try:
                 text = read_text(md)
@@ -493,7 +496,7 @@ def check_risky_text(report: Report) -> int:
                     report.error(where, "contains text that tells an AI to ignore its instructions or hide things")
                 if RISKY_COMMAND_RE.search(line):
                     flag = report.warn if curated else report.error
-                    flag(where, "runs downloaded code or deletes from the root of a disk; check it is safe to suggest")
+                    flag(where, "runs downloaded code or recursively deletes an absolute path; check it is safe to suggest")
     return checked
 
 
