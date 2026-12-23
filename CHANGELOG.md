@@ -4,6 +4,8 @@ Notable changes to this library. The format follows [Keep a Changelog](https://k
 
 ## [Unreleased]
 
+## [0.3.0] - 2026-12-23
+
 ### Added
 
 - Trigger cases for every skill in `evals/triggers/`: twelve requests that should load each skill (half of them short, everyday wording) and six near misses that should not, many aimed at the skills each one is most often confused with, so tools that pick skills automatically can be measured and can learn everyday wording.
@@ -54,6 +56,7 @@ Notable changes to this library. The format follows [Keep a Changelog](https://k
 - 31 curated third-party skills, pinned to upstream commits, with licences and attribution.
 - Validator, index and website builders, and CI that checks every skill on each push.
 
-[Unreleased]: https://github.com/invincible2511/ai-skills-library/compare/v0.2.0...HEAD
+[Unreleased]: https://github.com/invincible2511/ai-skills-library/compare/v0.3.0...HEAD
+[0.3.0]: https://github.com/invincible2511/ai-skills-library/compare/v0.2.0...v0.3.0
 [0.2.0]: https://github.com/invincible2511/ai-skills-library/compare/v0.1.0...v0.2.0
 [0.1.0]: https://github.com/invincible2511/ai-skills-library/releases/tag/v0.1.0
