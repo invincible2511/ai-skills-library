@@ -4,6 +4,8 @@ Notable changes to this library. The format follows [Keep a Changelog](https://k
 
 ## [Unreleased]
 
+## [0.2.0] - 2026-12-23
+
 ### Added
 
 - `scripts/measure.py` estimates what the library costs an agent in context: tokens every session pays at startup, and tokens to load one skill.
@@ -29,5 +31,6 @@ Notable changes to this library. The format follows [Keep a Changelog](https://k
 - 31 curated third-party skills, pinned to upstream commits, with licences and attribution.
 - Validator, index and website builders, and CI that checks every skill on each push.
 
-[Unreleased]: https://github.com/invincible2511/ai-skills-library/compare/v0.1.0...HEAD
+[Unreleased]: https://github.com/invincible2511/ai-skills-library/compare/v0.2.0...HEAD
+[0.2.0]: https://github.com/invincible2511/ai-skills-library/compare/v0.1.0...v0.2.0
 [0.1.0]: https://github.com/invincible2511/ai-skills-library/releases/tag/v0.1.0
