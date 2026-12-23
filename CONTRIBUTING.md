@@ -96,11 +96,13 @@ To propose a third-party skill for `curated/`, confirm that its upstream licence
 ## Checks
 
 ```bash
-pip install -r requirements-docs.txt
+pip install -r requirements-dev.txt
 python scripts/build_index.py
 python scripts/validate.py
+python -m pytest -q tests
+ruff check scripts tests
 python scripts/build_docs.py
 mkdocs build --strict -f mkdocs.site.yml
 ```
 
-The same checks run in CI on every pull request. Content contributions are accepted under CC BY 4.0, and code contributions under MIT.
+The same checks run in CI on every pull request, plus a secret scan. Pull requests from forks do not receive the maintainer's private blocked-terms list, so that one check runs after merge. To block names of your own (an employer, a client), list them one per line in a `.blocked-terms` file at the repository root; it is gitignored. Content contributions are accepted under CC BY 4.0, and code contributions under MIT.
