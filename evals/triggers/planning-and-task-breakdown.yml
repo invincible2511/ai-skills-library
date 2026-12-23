@@ -12,6 +12,11 @@ should_trigger:
   - "We need to add two-factor login and I do not know which piece to build first."
   - "Take this one-paragraph idea for a team calendar and turn it into a list of small jobs with rough sizes."
   - "Our move from spreadsheets to a proper inventory system is approved but nobody knows where to start. Lay out the work in an order we can follow, mark which items two people could do side by side, and give a rough sense of effort for each."
+  - "List the steps to launch our newsletter"
+  - "What can we ship before Friday?"
+  - "Our support team wants a new refund process; break the rollout into ordered tasks with rough effort for each."
+  - "The redesign of our mobile app is approved but the team keeps arguing about where to start; give us a sequence of milestones and flag which parts two developers can pick up together."
+  - "We want to add dark mode across our web app and the ticket is a single line with no detail. Break it into small ordered tasks, point out which pieces can go ahead at the same time, and give each a rough size so I can plan the next two weeks."
 should_not_trigger:
   - "Write a PRD for the new notifications feature."
   - "Prioritise these backlog items for next quarter."
@@ -19,3 +24,5 @@ should_not_trigger:
   - "What is a Kanban board?"
   - "Write the requirements document for the new notification settings with goals and scope."
   - "Design the GraphQL schema for our product catalog with types and resolvers."
+  - "Write test cases for each acceptance criterion in these user stories."
+  - "Tighten this paragraph so it reads clearly and remove the repetition."

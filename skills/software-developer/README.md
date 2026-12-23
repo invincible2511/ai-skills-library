@@ -8,7 +8,7 @@ Each folder is an Agent Skill (`SKILL.md`) with a copy-paste version for any ass
 
 | Skill | What it does | Prompt |
 |-------|--------------|--------|
-| [Debugging systematically](debugging-systematically/SKILL.md) | Guides a reproduce, hypothesise, test and narrow loop from an error message, stack trace or unexpected behaviour to a confirmed root cause. | [PROMPT.md](debugging-systematically/PROMPT.md) |
+| [Debugging systematically](debugging-systematically/SKILL.md) | Guides a reproduce, hypothesise, test and narrow loop from an error message, stack trace or odd behaviour to a confirmed root cause. | [PROMPT.md](debugging-systematically/PROMPT.md) |
 | [Explaining unfamiliar code](explaining-unfamiliar-code/SKILL.md) | Explains an unfamiliar file or function to a newcomer, covering purpose, inputs and outputs, control flow, side effects, assumptions and risky areas. | [PROMPT.md](explaining-unfamiliar-code/PROMPT.md) |
 | [Reviewing code changes](reviewing-code-changes/SKILL.md) | Reviews a code diff or pull request for correctness, edge cases, security, error handling, tests and readability, with findings ranked by severity. | [PROMPT.md](reviewing-code-changes/PROMPT.md) |
 | [Writing incident postmortems](writing-incident-postmortems/SKILL.md) | Turns an incident timeline and notes into a blameless postmortem with impact, root cause, contributing factors and action items with owners and dates. | [PROMPT.md](writing-incident-postmortems/PROMPT.md) |

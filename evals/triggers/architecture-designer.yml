@@ -12,6 +12,12 @@ should_trigger:
   - "Draw a simple picture of how orders, billing and email fit together and point out the weak link."
   - "Our app outgrew one server and we need to know which pieces to separate first and why."
   - "We are building a video lesson platform expected to serve a hundred thousand students at exam time. Lay out the main parts, how they communicate, where it will strain, the choices you would trade off, and a short note leads can approve."
+  - "Where should uploaded files be stored?"
+  - "Which auth approach fits our mobile app?"
+  - "Should the app query the database directly?"
+  - "We are merging two products next year; show me how their data and user accounts should fit together at a high level."
+  - "The board wants a one-page view of how our ordering platform works today and where we plan to split it over the next year."
+  - "Our startup is choosing the technical foundation for a new scheduling product used by clinics. Lay out the major building blocks, compare a simple single-server start with a cloud-managed approach, note what we would have to change at a hundred clinics, and record the recommendation so the founders can sign off."
 should_not_trigger:
   - "Design the function signatures and types for this module."
   - "Write a Terraform module for the VPC and subnets."
@@ -19,3 +25,5 @@ should_not_trigger:
   - "What is a load balancer?"
   - "Write the ADR recording why we chose this database."
   - "Split our monolith into five bounded-context services with event flows."
+  - "Design the saga that coordinates payment, inventory and shipping when one step fails."
+  - "Turn our architecture overview into a customer-facing help article explaining how data is stored."

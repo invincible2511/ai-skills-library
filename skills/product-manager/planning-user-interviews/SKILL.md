@@ -1,6 +1,6 @@
 ---
 name: planning-user-interviews
-description: Writes a user interview research plan and discussion guide with learning goals, screener, open questions about past behaviour, probes and consent notes. Use when a product manager, designer, founder or researcher is preparing customer interviews, discovery calls, user research sessions or problem validation interviews and needs a discussion guide, interview script or screener questions, or wants a check that their draft questions are not leading, hypothetical or asking people to design the product.
+description: Writes a user interview plan and discussion guide with learning goals, a screener, open questions about past behaviour, probes and consent notes. Use when a product manager, designer, founder or researcher is about to talk to customers or users, for discovery calls, research sessions or problem validation, and needs questions to ask, an interview guide or script, or screener questions, or wants their draft questions checked so they are not leading, hypothetical or asking people to design the product.
 license: CC-BY-4.0
 metadata:
   author: Ajinkya Ashokrao Pawar

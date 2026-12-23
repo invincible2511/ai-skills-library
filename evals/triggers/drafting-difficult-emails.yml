@@ -12,6 +12,12 @@ should_trigger:
   - "My teammate keeps missing deadlines and I need to raise it without causing a fight."
   - "I have to tell a customer their order will be two weeks late, and I want it honest but gentle."
   - "A supplier promised a delivery for Monday and now says Friday. I need to push back firmly but keep the working relationship, and I also want a softer version in case they apologise and explain."
+  - "Tell my coworker their change broke mine"
+  - "Tell a volunteer we no longer need them"
+  - "Decline a wedding invite without hurting feelings"
+  - "A client asked for a discount after the contract was signed; write a reply that holds the price and keeps the relationship warm."
+  - "One of our volunteers missed three shifts in a row; say we need to talk and set clear expectations for the next month."
+  - "Our long-time printer just told us they lost our files and cannot finish the brochures by the event date. I need an email that tells them how serious this is, asks for a clear recovery plan by tomorrow, and still leaves room to keep working together, plus a shorter version for the phone."
 should_not_trigger:
   - "Give me talking points for a feedback conversation with an underperforming employee."
   - "Reply to this angry customer review and win them back."
@@ -19,3 +25,5 @@ should_not_trigger:
   - "What time is it in Tokyo right now?"
   - "Write a first note to a potential customer who has never heard of us, introducing our service and asking for a quick chat."
   - "Send a friendly reminder that invoice 88 was due last Friday and ask when payment will arrive."
+  - "Write a firm second reminder for an unpaid invoice that was due last month and mention the late fee."
+  - "Write up my critique notes on the new checkout screen so the designer knows what to change."

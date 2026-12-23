@@ -59,9 +59,9 @@
 - prompt: "A couple of our heaviest queries take seconds and I think the resolver layer is fetching the same records over and over for each item. How would you restructure the schema and data loading so it scales?"
   expect: graphql-architect
 - prompt: "Our Spring service takes two minutes to start and the main service class has grown past two thousand lines."
-  expect: java-architect
+  expect: spring-boot-engineer
 - prompt: "Four teams are all about to wire up token based login and I don't want each one inventing something slightly different. Sketch how we should share it, and cover the async endpoints too, because half the service is reactive."
-  expect: java-architect
+  expect: spring-boot-engineer
 - prompt: "Pods in staging keep dying and the dashboard doesn't tell me what's killing them."
   expect: kubernetes-specialist
 - prompt: "When we push a new version, a handful of requests fail while the old containers shut down, and we're also paying for a full set of nodes overnight when traffic is near zero. Sort out both for me."

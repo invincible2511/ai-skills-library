@@ -12,6 +12,10 @@ should_trigger:
   - "A customer reports that our price filter hides items at exactly the boundary; capture that exact case before changing the code."
   - "Before refactoring the retry helper, wrap its current behavior in checks so a mistake shows up immediately instead of in production."
   - "Our team is adding interest calculation to the savings feature. Capture a handful of worked examples from the product owner as checks, then implement until they pass and refactor the result so it reads clearly."
+  - "This discount logic has no checks"
+  - "Users say the date picker saves yesterday's date in some time zones; pin down the exact case as a check before you touch the conversion code."
+  - "Add a password strength meter to the signup form; start with a failing example for the weak, medium and strong cases, then implement it."
+  - "We keep shipping small bugs in the currency formatter. Build a set of tests from examples of amounts and expected displays, including zero and negative values, then fix the formatter and clean up the code while the checks stay green."
 should_not_trigger:
   - "Write test cases from these user stories for QA."
   - "Plan exploratory testing sessions for the checkout flow."
@@ -19,3 +23,5 @@ should_not_trigger:
   - "What is a unit test?"
   - "The build breaks only on CI with a strange path error; help me track down why."
   - "An intermittent timeout appears once every few hours; walk me through a careful process to isolate it."
+  - "The app crashes on startup after a config change; help me find which setting broke it."
+  - "Review my pull request for naming, structure and edge cases before I merge."

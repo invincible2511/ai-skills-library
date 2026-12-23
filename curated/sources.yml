@@ -107,15 +107,6 @@
   author: Jeffallan
   category: software-development
   summary: Designs GraphQL schemas, resolvers with batching, federation and subscriptions, and reviews query performance.
-- name: java-architect
-  path: curated/java-architect
-  repo: https://github.com/Jeffallan/claude-skills
-  upstream_path: plugin/skills/java-architect
-  commit: 781572d084b03fdd9f048af030d1dd7c841a6e4b
-  licence: MIT
-  author: Jeffallan
-  category: software-development
-  summary: Guides enterprise Java with Spring Boot 3, microservices, reactive programming, JPA tuning and OAuth2 security.
 - name: kubernetes-specialist
   path: curated/kubernetes-specialist
   repo: https://github.com/Jeffallan/claude-skills
@@ -233,15 +224,6 @@
   author: Jeffallan
   category: data-and-databases
   summary: Writes and optimises SQL across dialects, including complex joins, window functions, CTEs and schema design.
-- name: sre-engineer
-  path: curated/sre-engineer
-  repo: https://github.com/Jeffallan/claude-skills
-  upstream_path: plugin/skills/sre-engineer
-  commit: 781572d084b03fdd9f048af030d1dd7c841a6e4b
-  licence: MIT
-  author: Jeffallan
-  category: devops-and-infrastructure
-  summary: 'Applies site reliability practice: SLIs and SLOs, error budgets, incident response, capacity planning and toil reduction.'
 - name: terraform-engineer
   path: curated/terraform-engineer
   repo: https://github.com/Jeffallan/claude-skills

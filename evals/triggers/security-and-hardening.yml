@@ -12,6 +12,12 @@ should_trigger:
   - "Our API trusts an id sent from the browser to decide which account to load; review whether someone could read someone else's data."
   - "A vendor SDK we just installed asks for broad access to our cloud storage; what should I check before letting it run in production?"
   - "We are about to add a public webhook that receives payment updates from a partner. Walk through how someone could forge or replay those calls, how to verify the sender, and what to do about the personal details we keep for chargeback disputes."
+  - "Can users upload a script and run it?"
+  - "Is our admin API open to anyone?"
+  - "Check how we store login secrets"
+  - "Our marketing tool sends us a file of leads each night; before we import it, tell me what could go wrong and how to treat that data safely under privacy rules."
+  - "We are storing medical notes in a new database table; help me work out what personal data is kept, how long, and who can see it."
+  - "We are building a small partner portal where outside companies log in and see only their own shipments. Before we launch, walk through the ways one partner might reach another partner's records or trick the login, and show me what to change in the code and session handling."
 should_not_trigger:
   - "Review this pull request for code quality and style."
   - "Configure TLS certificates and firewall rules in our Terraform."
@@ -19,3 +25,5 @@ should_not_trigger:
   - "What does HTTPS stand for?"
   - "Review this pull request for naming and readability."
   - "Plan an exploratory test session on the checkout flow."
+  - "Write a browser test that tries to log in with a wrong password and checks the error message."
+  - "Add audit logs and metrics for each failed login so the security team can spot break-in attempts."

@@ -12,6 +12,12 @@ should_trigger:
   - "We want to understand how small shop owners track stock today; I need a script for 45-minute conversations with people who have never heard of us."
   - "I need a short screening quiz and a consent line before I talk to people about their budgeting habits."
   - "We are exploring why trial users stop logging in after a week. Please help me prepare a conversation plan and question script with clear learning goals, a few suitability questions, prompts that dig into real past behaviour, and an ethical opening statement."
+  - "Write questions for a study with nurses"
+  - "How do I recruit people for research?"
+  - "Help me pick families for next week's chats"
+  - "We want to test whether busy parents would use a meal-planning app; prepare an opening script and questions that get them talking about how they plan dinners now."
+  - "Our team keeps disagreeing about what we want to learn from talking to warehouse managers; help me write three clear things to find out, a short question list and follow-ups for the session."
+  - "We are about to release a tool that helps school administrators schedule substitute teachers. I will talk to eight principals next month and need a full plan for those conversations: what we hope to understand, a few questions to pick the right people, warm-up and main questions about how they handled absences last term, follow-ups to dig deeper, and a polite opening permission note."
 should_not_trigger:
   - "Summarise these interview transcripts into themes."
   - "Plan my upcoming week around the interviews."
@@ -19,3 +25,5 @@ should_not_trigger:
   - "Write a cold email inviting people to join the study."
   - "Prepare me for a first sales call with a mid-sized retailer: agenda, qualifying questions and next-step ask."
   - "Draft a one-on-one agenda for my weekly check-in with a new hire."
+  - "Help me prepare answers for my upcoming job interview and practice common questions."
+  - "Prepare me to run a sales discovery call with a hospital buyer: questions to find their pain, budget owner and timeline, plus a polite next-step ask."

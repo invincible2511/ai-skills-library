@@ -20,7 +20,6 @@ contains the upstream licence text. Original content in `skills/` is not covered
 | [fastapi-expert](curated/fastapi-expert) | https://github.com/Jeffallan/claude-skills/tree/781572d084b03fdd9f048af030d1dd7c841a6e4b/plugin/skills/fastapi-expert | `781572d084b0` | Jeffallan | MIT |
 | [frontend-design](curated/frontend-design) | https://github.com/anthropics/skills/tree/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/frontend-design | `c82f95bc9d46` | Anthropic, PBC | Apache-2.0 |
 | [graphql-architect](curated/graphql-architect) | https://github.com/Jeffallan/claude-skills/tree/781572d084b03fdd9f048af030d1dd7c841a6e4b/plugin/skills/graphql-architect | `781572d084b0` | Jeffallan | MIT |
-| [java-architect](curated/java-architect) | https://github.com/Jeffallan/claude-skills/tree/781572d084b03fdd9f048af030d1dd7c841a6e4b/plugin/skills/java-architect | `781572d084b0` | Jeffallan | MIT |
 | [kubernetes-specialist](curated/kubernetes-specialist) | https://github.com/Jeffallan/claude-skills/tree/781572d084b03fdd9f048af030d1dd7c841a6e4b/plugin/skills/kubernetes-specialist | `781572d084b0` | Jeffallan | MIT |
 | [mcp-builder](curated/mcp-builder) | https://github.com/anthropics/skills/tree/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/mcp-builder | `c82f95bc9d46` | Anthropic, PBC | Apache-2.0 |
 | [microservices-architect](curated/microservices-architect) | https://github.com/Jeffallan/claude-skills/tree/781572d084b03fdd9f048af030d1dd7c841a6e4b/plugin/skills/microservices-architect | `781572d084b0` | Jeffallan | MIT |
@@ -34,7 +33,6 @@ contains the upstream licence text. Original content in `skills/` is not covered
 | [spec-driven-development](curated/spec-driven-development) | https://github.com/addyosmani/agent-skills/tree/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/spec-driven-development | `57d90c8b288b` | Addy Osmani | MIT |
 | [spring-boot-engineer](curated/spring-boot-engineer) | https://github.com/Jeffallan/claude-skills/tree/781572d084b03fdd9f048af030d1dd7c841a6e4b/plugin/skills/spring-boot-engineer | `781572d084b0` | Jeffallan | MIT |
 | [sql-pro](curated/sql-pro) | https://github.com/Jeffallan/claude-skills/tree/781572d084b03fdd9f048af030d1dd7c841a6e4b/plugin/skills/sql-pro | `781572d084b0` | Jeffallan | MIT |
-| [sre-engineer](curated/sre-engineer) | https://github.com/Jeffallan/claude-skills/tree/781572d084b03fdd9f048af030d1dd7c841a6e4b/plugin/skills/sre-engineer | `781572d084b0` | Jeffallan | MIT |
 | [terraform-engineer](curated/terraform-engineer) | https://github.com/Jeffallan/claude-skills/tree/781572d084b03fdd9f048af030d1dd7c841a6e4b/plugin/skills/terraform-engineer | `781572d084b0` | Jeffallan | MIT |
 | [test-driven-development](curated/test-driven-development) | https://github.com/addyosmani/agent-skills/tree/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/test-driven-development | `57d90c8b288b` | Addy Osmani | MIT |
 | [theme-factory](curated/theme-factory) | https://github.com/anthropics/skills/tree/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/theme-factory | `c82f95bc9d46` | Anthropic, PBC | Apache-2.0 |

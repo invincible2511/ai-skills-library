@@ -12,6 +12,12 @@ should_trigger:
   - "We want each department to own and release its own piece of the product without waiting on the others."
   - "One failing step in the checkout chain should not lose a paid order; work out how the steps recover and where to keep state."
   - "We are modernising a ticketing platform that handles bookings, payments and seat maps in one program. Propose how to cut it into independently runnable parts, decide what shares a database, and describe a retry plan when the payment partner is briefly unavailable."
+  - "How can two systems commit one change together?"
+  - "Do we need a gateway in front?"
+  - "How should our events be named?"
+  - "The same customer record is written by three teams; decide which part should own it and how the others read it."
+  - "Our order flow calls the email flow synchronously and a mail outage stops checkouts; redesign that interaction so a mail delay cannot block sales."
+  - "We are adding a returns flow that touches refunds, stock and notifications across three existing services. Work out which service should own the new steps, how they coordinate when the payment provider fails midway, and what each service does when a message arrives twice."
 should_not_trigger:
   - "Set up Kubernetes deployments and network policies for our service."
   - "Build a Spring Boot service with JPA repositories and security config."
@@ -19,3 +25,5 @@ should_not_trigger:
   - "Explain what a message queue is."
   - "What load balancer and CDN layout should we use at the edge?"
   - "Reuse our conference talk as a blog post and a short social thread."
+  - "Compare a monolith with a few services for our new booking product and recommend one at a high level."
+  - "Write a decision memo comparing keeping our monolith versus splitting it, with weighted criteria and a final recommendation."

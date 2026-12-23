@@ -6,7 +6,7 @@ Notable changes to this library. The format follows [Keep a Changelog](https://k
 
 ### Added
 
-- Trigger cases for all 102 skills in `evals/triggers/`: twelve requests that should load each skill (half of them short, everyday wording) and six near misses that should not, many aimed at the skills each one is most often confused with, so tools that pick skills automatically can be measured and can learn everyday wording.
+- Trigger cases for every skill in `evals/triggers/`: twelve requests that should load each skill (half of them short, everyday wording) and six near misses that should not, many aimed at the skills each one is most often confused with, so tools that pick skills automatically can be measured and can learn everyday wording.
 - The validator requires trigger cases for every skill and checks their shape.
 - A held-out set in `evals/heldout/`: 264 requests written independently of the trigger cases, two per skill plus 60 that need no skill, for measuring skill pickers on wording they have never seen. The validator checks every entry names a real skill or `none`, and that none of them is also a `should_trigger` example.
 - The validator flags prompt injection (text telling an AI to ignore its instructions, hide things from the user or reveal its system prompt) anywhere, and commands that run downloaded code or delete from the root of a disk: errors in original skills, warnings in curated ones.
@@ -18,6 +18,12 @@ Notable changes to this library. The format follows [Keep a Changelog](https://k
 - Repository tooling moved from `scripts/` to `tools/`.
 - Tests run on Linux and Windows for every push and pull request. macOS runs in its own workflow, weekly, on release tags and on demand, because its runners can queue for hours.
 - Every CI job has a time limit, and a new push to a pull request cancels its older run.
+- Clearer descriptions, in the words people actually use, for understanding-difficult-concepts, debugging-systematically, drafting-difficult-emails and planning-user-interviews. Claude reads these to decide when to load a skill.
+
+### Removed
+
+- `java-architect`: it covered the same ground as `spring-boot-engineer` (same upstream author, same topics). Use `spring-boot-engineer`.
+- `sre-engineer`: tools that pick skills could rarely find it, and its requests went to `observability-and-instrumentation`, `writing-incident-postmortems` and `cloud-architect`. Curated skills stay only if they pass their trigger evals. The upstream skill remains available at Jeffallan/claude-skills.
 
 ## [0.2.0] - 2026-12-23
 

@@ -12,6 +12,12 @@ should_trigger:
   - "The images on our home page load one after another and the content jumps around while they arrive."
   - "The invoice export holds the browser for half a minute and users say the tab stops responding."
   - "After moving to a bigger customer, the account list screen takes six seconds instead of under one. Measure where the time goes in the browser and on the backend, then fix the worst causes without redesigning the page."
+  - "Why does saving take five seconds"
+  - "This report crawls on large files"
+  - "Our mobile map stutters when zooming"
+  - "The settings page takes nine seconds to become usable after I click it."
+  - "Each keystroke in the address form lags by a second before the letters show up."
+  - "Since we added the new chart to the customer page, the browser fan spins and the tab freezes for a good ten seconds. I would like to know where the time is going on the screen and on the server, and what to fix first without changing how the page looks."
 should_not_trigger:
   - "Write a new endpoint for our reviews feature."
   - "Optimize this SQL query with window functions for the monthly report."
@@ -19,3 +25,5 @@ should_not_trigger:
   - "Why is my laptop fan so loud?"
   - "Choose indexes for the slow join between orders and shipments."
   - "The checkout throws a 500 error after the last deploy; find the root cause."
+  - "The nightly aggregate job does a full table scan on the events table; tune the query and suggest an index."
+  - "Design the GraphQL schema for our catalog with types, resolvers and cursor pagination."
