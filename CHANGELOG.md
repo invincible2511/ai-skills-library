@@ -1,0 +1,33 @@
+# Changelog
+
+Notable changes to this library. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and versions follow [Semantic Versioning](https://semver.org/).
+
+## [Unreleased]
+
+### Added
+
+- `scripts/measure.py` estimates what the library costs an agent in context: tokens every session pays at startup, and tokens to load one skill.
+- Tests for the repository scripts, run in CI on Linux, Windows and macOS.
+- The validator now flags hidden characters (zero-width, bidirectional and tag characters) that can disguise text an agent will read, and real home folder paths.
+- Optional blocked terms: names that must never appear in the repo, read from a private `.blocked-terms` file or the `BLOCKED_TERMS` CI secret. Errors name the file and line, never the term.
+- CI lints Python with ruff and scans the full history for secrets with gitleaks.
+
+### Fixed
+
+- The skills table in the README escapes skill and role titles, so a `|` in a title no longer breaks it.
+
+### Changed
+
+- `LICENSE` now holds the standard MIT text so GitHub detects the licence. The README licence section still says which licence covers what.
+- Line endings are kept as LF on every platform, so scripts run unchanged in WSL and Linux.
+
+## [0.1.0] - 2026-12-06
+
+### Added
+
+- 71 original skills across 18 roles, each as an Agent Skill (`SKILL.md`) and a portable prompt (`PROMPT.md`).
+- 31 curated third-party skills, pinned to upstream commits, with licences and attribution.
+- Validator, index and website builders, and CI that checks every skill on each push.
+
+[Unreleased]: https://github.com/invincible2511/ai-skills-library/compare/v0.1.0...HEAD
+[0.1.0]: https://github.com/invincible2511/ai-skills-library/releases/tag/v0.1.0
