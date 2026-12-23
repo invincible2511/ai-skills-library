@@ -11,7 +11,7 @@ REPO = Path(__file__).resolve().parent.parent
 
 def test_check_on_real_repo_exits_zero():
     result = subprocess.run(
-        [sys.executable, str(REPO / "scripts" / "build_index.py"), "--check"],
+        [sys.executable, str(REPO / "tools" / "build_index.py"), "--check"],
         capture_output=True,
         text=True,
     )

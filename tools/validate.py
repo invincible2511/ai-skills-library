@@ -5,7 +5,7 @@ repository's house rules, checks curated skills in curated/ for licence and
 attribution, checks relative links in all Markdown files, and checks that the
 generated indexes are up to date.
 
-    python scripts/validate.py
+    python tools/validate.py
 
 Exits 1 if any error is found. Warnings are printed but do not fail the run.
 """

@@ -6,9 +6,9 @@ session pays when it opens one SKILL.md. Tokens are estimated at four
 characters each, which is close enough to compare collections without a
 tokenizer dependency.
 
-    python scripts/measure.py                    # skills/ and curated/
-    python scripts/measure.py path/to/skills ... # any folders holding SKILL.md files
-    python scripts/measure.py --json
+    python tools/measure.py                    # skills/ and curated/
+    python tools/measure.py path/to/skills ... # any folders holding SKILL.md files
+    python tools/measure.py --json
 """
 
 from __future__ import annotations

@@ -1,6 +1,6 @@
 # Base configuration. The navigation is generated into mkdocs.site.yml by
-# scripts/build_docs.py, so build with:
-#   python scripts/build_docs.py && mkdocs build --strict -f mkdocs.site.yml
+# tools/build_docs.py, so build with:
+#   python tools/build_docs.py && mkdocs build --strict -f mkdocs.site.yml
 site_name: AI Skills Library
 site_description: Practical AI skills for every role, as Agent Skills for Claude and copy-paste prompts for ChatGPT, Gemini and other assistants.
 site_url: https://invincible2511.github.io/ai-skills-library/

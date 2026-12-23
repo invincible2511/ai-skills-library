@@ -28,5 +28,5 @@ Thumbs.db
 CLAUDE.local.md
 .scratch/
 
-# Private list of names that must never appear in the repo (see scripts/validate.py)
+# Private list of names that must never appear in the repo (see tools/validate.py)
 .blocked-terms

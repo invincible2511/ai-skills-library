@@ -1,6 +1,6 @@
 line-length = 120
 target-version = "py311"
-src = ["scripts"]
+src = ["tools"]
 
 [lint]
 # Ruff's standard rules plus import sorting; nothing stricter, so contributors are not slowed down.

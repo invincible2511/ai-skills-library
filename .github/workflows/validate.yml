@@ -20,14 +20,14 @@ jobs:
           cache-dependency-path: requirements-*.txt
       - run: pip install -r requirements-dev.txt
       - name: Lint Python
-        run: ruff check scripts tests
+        run: ruff check tools tests
       - name: Check skills, licences, links, hidden characters, home paths and blocked terms
         env:
           BLOCKED_TERMS: ${{ secrets.BLOCKED_TERMS }}
-        run: python scripts/validate.py
+        run: python tools/validate.py
       - name: Build the website in strict mode
         run: |
-          python scripts/build_docs.py
+          python tools/build_docs.py
           mkdocs build --strict -f mkdocs.site.yml
 
   secrets:

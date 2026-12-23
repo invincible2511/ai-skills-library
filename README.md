@@ -158,7 +158,7 @@ skills/
     PROMPT.md                  copy-paste prompt version
     *.md                       optional templates and checklists
 curated/                       third-party skills with their licences
-scripts/
+tools/
   validate.py                  checks format, house rules, licences and links
   build_index.py               regenerates the README and role indexes
   build_docs.py                assembles the website source in docs/
@@ -169,8 +169,8 @@ To check everything and preview the website locally:
 
 ```bash
 pip install -r requirements-docs.txt
-python scripts/validate.py
-python scripts/build_docs.py
+python tools/validate.py
+python tools/build_docs.py
 mkdocs serve -f mkdocs.site.yml
 ```
 

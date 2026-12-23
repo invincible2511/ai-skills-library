@@ -22,7 +22,7 @@ skills/<role>/<skill-name>/
 
 - `<skill-name>` is kebab-case, preferably a gerund phrase (`writing-bug-reports`), at most 64 characters, unique across the whole library, and without the words "claude" or "anthropic".
 - New roles need an entry in `skills/roles.yml`.
-- Do not edit `skills/<role>/README.md` or the index tables in `README.md` by hand. Run `python scripts/build_index.py`.
+- Do not edit `skills/<role>/README.md` or the index tables in `README.md` by hand. Run `python tools/build_index.py`.
 
 ## SKILL.md template
 
@@ -97,11 +97,11 @@ To propose a third-party skill for `curated/`, confirm that its upstream licence
 
 ```bash
 pip install -r requirements-dev.txt
-python scripts/build_index.py
-python scripts/validate.py
+python tools/build_index.py
+python tools/validate.py
 python -m pytest -q tests
-ruff check scripts tests
-python scripts/build_docs.py
+ruff check tools tests
+python tools/build_docs.py
 mkdocs build --strict -f mkdocs.site.yml
 ```
 
