@@ -1,68 +1,116 @@
-- prompt: "Recursion baffles me. Explain it simply."
-  expect: understanding-difficult-concepts
-- prompt: "My tutor went over integration by parts twice and I still can't explain it back to anyone. Walk me through it slowly."
-  expect: understanding-difficult-concepts
-- prompt: "Phone screen tomorrow. What should I expect?"
-  expect: preparing-for-interviews
-- prompt: "First interview for a data analyst job on Tuesday and I have no idea what they'll ask. Can you run me through the likely questions?"
-  expect: preparing-for-interviews
-- prompt: "They offered me a role but the salary is less than what I earn now. How do I push back without wrecking it?"
-  expect: negotiating-job-offers
-- prompt: "I got an offer this morning with a 48 hour deadline. I want more remote days and a bit more money. Help me reply to the recruiter."
-  expect: negotiating-job-offers
-- prompt: "Here's my CV and the job ad. My bullets are all generic and I think the screening software is quietly dumping me."
-  expect: tailoring-resume-bullets
-- prompt: "Rewrite the work history part of my resume so it lines up with this posting. Everything in it has to be something I actually did."
-  expect: tailoring-resume-bullets
-- prompt: "Cover letter needed. I've never written one."
-  expect: writing-cover-letters
-- prompt: "My letters all sound like everybody else's. Make this one for a small physio clinic feel like it came from me."
-  expect: writing-cover-letters
-- prompt: "Invoice's a month late. Help me chase it."
-  expect: chasing-overdue-invoices
-- prompt: "Client hasn't paid for six weeks. I've already sent two friendly 'just checking in' notes. What do I put in the next one?"
-  expect: chasing-overdue-invoices
-- prompt: "Someone left a one star review saying they'd never even been to us. Do I still reply, and if so what do I say?"
+- prompt: "Someone left a nasty review of my restaurant claiming the food was cold, what do I write back?"
   expect: replying-to-negative-reviews
-- prompt: "Two star review on our map listing saying the food arrived cold and the waiter was rude. We were absolutely slammed that night but I still need to answer it properly."
+- prompt: "A person left a one star review on our map listing saying we ruined their daughter's birthday, but I cannot find any booking under that name. I want a calm public reply and a note for my team about what we can learn, and I am not sure how to handle it if it is fake."
   expect: replying-to-negative-reviews
-- prompt: "We take deposits for hair appointments and keep taking a hit when people don't turn up. I need something written for the website."
+- prompt: "My salon keeps getting no-shows, I need written cancellation rules for clients."
   expect: writing-customer-policies
-- prompt: "I run an online shop and people are sending worn clothes back after six weeks. Write me a returns policy that's clear and that I can actually enforce."
+- prompt: "I sell handmade candles online. I have decided that items can come back within 14 days if unused, I pay return postage only if faulty, and custom orders are final. Turn that into a plain wording policy my customers will understand and tell me where I might need a lawyer to check consumer rights."
   expect: writing-customer-policies
-- prompt: "Nobody closes up properly, the alarm keeps getting set wrong. I want a checklist the part-timers can follow."
+- prompt: "Write down how we close up the shop"
   expect: writing-standard-operating-procedures
-- prompt: "I need to write down how the end of day cash up works, because right now I'm the only one who knows and I'm away in June."
+- prompt: "I want a checklist so every new starter takes deliveries the same way."
   expect: writing-standard-operating-procedures
-- prompt: "Be the awkward prospect. I'll pitch, you object."
+- prompt: "I run a small bakery and every staff member does the morning opening differently, so some days the ovens are late. Write up a step by step procedure for opening that a new starter can follow, including timings and what to do if something goes wrong."
+  expect: writing-standard-operating-procedures
+- prompt: "Customer says we are too expensive"
   expect: handling-sales-objections
-- prompt: "Prospect liked the demo but says we're too expensive compared to what they already use. I don't want to just cave on price. Give me a way to handle that."
+- prompt: "What do I say when a prospect tells me they already use a competitor?"
   expect: handling-sales-objections
-- prompt: "First call with a potential client on Thursday. All I know is they run three bakery shops. What should I be asking?"
+- prompt: "I sell scheduling software to dental practices. Three times this month a prospect has said 'let me think about it' or 'I need to check with my partner'. Give me honest ways to respond that only use the facts I have, and then play the prospect so I can practise."
+  expect: handling-sales-objections
+- prompt: "Prepare for my first call with a prospect"
   expect: preparing-discovery-calls
-- prompt: "A twenty minute intro meeting is booked with someone who filled in our website form. Help me plan it so it isn't just me rambling for twenty minutes."
+- prompt: "I have a first meeting with a logistics company on Wednesday, how should I structure it?"
   expect: preparing-discovery-calls
-- prompt: "Need five Facebook headlines about our dog grooming service, thirty characters each so they don't get cut off."
+- prompt: "A founder replied to my email and booked 30 minutes next week. I know their company is hiring a lot of support staff and recently raised funding, nothing more. Help me plan what to ask, how to run the call, and how to leave with a clear next step, marking what is only a guess."
+  expect: preparing-discovery-calls
+- prompt: "Write Facebook ad headlines"
   expect: writing-ad-copy-variants
-- prompt: "Give me a few genuinely different angles to test for a search ad pushing our online cooking course."
+- prompt: "I need five search ad variations for my plumbing business under 30 characters each."
   expect: writing-ad-copy-variants
-- prompt: "Cold email to independent cafe owners about our card machine. Please skip the fake 'loved your website' opener."
+- prompt: "I am launching a reusable water bottle that keeps drinks cold for 24 hours, verified by our own lab test. I want several different angles for a social ad to A/B test, headline max 40 characters and body max 125, and I want you to check I am not making claims I cannot back up."
+  expect: writing-ad-copy-variants
+- prompt: "Write a cold email to a prospect"
   expect: writing-cold-outreach
-- prompt: "Write me a short LinkedIn note to a marketing manager I've never met, then a follow up for a week later if they ignore it."
+- prompt: "I need a LinkedIn connection note to a head of operations I have never met."
   expect: writing-cold-outreach
-- prompt: "Customer is shouting down the phone because their delivery is two days late and I started last week. What do I say?"
+- prompt: "I run a small accounting practice and want to reach founders of e-commerce brands who might have messy books. I saw one recently posted about a tough tax season. Write a short first email, two follow ups if they do not reply, and an easy way for them to say no thanks."
+  expect: writing-cold-outreach
+- prompt: "Customer is screaming at me on the phone"
   expect: de-escalating-upset-customers
-- prompt: "This person has emailed four times now and is threatening to post about us publicly. I need to calm it down without promising anything I can't actually deliver."
+- prompt: "How do I calm down someone who has been promised a refund three times?"
   expect: de-escalating-upset-customers
-- prompt: "Ticket says the app logged them out three times today. I've checked and we did have a short outage. Draft the reply."
+- prompt: "I work in chat support and a customer has been furious for twenty minutes, demanding a manager and threatening to post everything online. Our policy lets me offer a credit but not a full refund. Give me wording to use, things to avoid saying and when I should hand over."
+  expect: de-escalating-upset-customers
+- prompt: "Reply to this customer ticket"
   expect: drafting-support-replies
-- prompt: "Someone wants a refund for something outside our usual window but they're clearly upset and it's their third contact. What do I write back?"
+- prompt: "A customer asked if they can switch plans mid month and get a prorated refund, here is our policy."
   expect: drafting-support-replies
-- prompt: "Forty messages back and forth about a broken export. Engineering won't read all that. Boil it down for them."
+- prompt: "I am the only person answering our support inbox. This customer wrote in annoyed that their order was late and also asked two questions about changing the address. I will paste our shipping policy. Write a reply that answers everything and does not promise anything we have not confirmed."
+  expect: drafting-support-replies
+- prompt: "Summarise this ticket for engineering"
   expect: summarising-tickets-for-escalation
-- prompt: "Handing this account over to the next shift and I need a short summary so they don't have to reread the whole thread."
+- prompt: "I need to pass this 60 message thread to tier 2, can you boil it down?"
   expect: summarising-tickets-for-escalation
-- prompt: "We keep answering the same 'how do I reset my password' email. Turn it into a help page."
+- prompt: "A customer's data export has been failing for a week and the thread is a mess of back and forth with three agents. I have to hand it to a developer who will not read it all. Pull out what the impact is, how to reproduce, the evidence we have, and what we need from them, without the customer's personal details."
+  expect: summarising-tickets-for-escalation
+- prompt: "Turn this solved ticket into a FAQ"
   expect: writing-help-centre-articles
-- prompt: "The new feature went out this week and support is drowning in the same how-to questions. Write the article for it."
+- prompt: "Write a knowledge base article on how to change your billing email."
   expect: writing-help-centre-articles
+- prompt: "We keep getting the same question about connecting the mobile app to the desktop account and I finally worked out the fix with a customer. Make it a self-serve article with a clear title, numbered steps, spots for screenshots, what to try if it fails, and links to related topics."
+  expect: writing-help-centre-articles
+- prompt: "Car shudders at 60 mph, where to start?"
+  expect: diagnosing-vehicle-symptoms
+- prompt: "A customer says there is a grinding noise when braking, what should I check first?"
+  expect: diagnosing-vehicle-symptoms
+- prompt: "A 2014 hatchback came in with a rough idle, a faint sweet smell and the temperature needle creeping up in traffic. The owner wants to know what is wrong. Give me an ordered plan of what to test to narrow it down so I do not just start swapping parts."
+  expect: diagnosing-vehicle-symptoms
+- prompt: "Explain this brake job to the customer"
+  expect: explaining-repairs-to-customers
+- prompt: "I need to tell the owner what we found on the inspection without scaring them."
+  expect: explaining-repairs-to-customers
+- prompt: "Our multi-point check on a customer's van found worn pads, a seeping shock and an old battery. They are on a tight budget. Help me write what to say on the phone so they understand what is urgent and what can wait, with our own prices and no pressure."
+  expect: explaining-repairs-to-customers
+- prompt: "What does P0171 mean?"
+  expect: interpreting-diagnostic-trouble-codes
+- prompt: "Scan tool shows P0300 and some fuel trim numbers, what tests next?"
+  expect: interpreting-diagnostic-trouble-codes
+- prompt: "I plugged into a 2012 sedan and pulled P0420 stored, P0171 pending, with long term fuel trim at plus 18 percent at idle. The owner wants a quick answer on the catalytic converter. Tell me what these point to and what order to test things before I replace anything."
+  expect: interpreting-diagnostic-trouble-codes
+- prompt: "Write the 3 C story for this job"
+  expect: writing-repair-orders
+- prompt: "Turn my shorthand notes into a repair order for the customer's invoice."
+  expect: writing-repair-orders
+- prompt: "I need a warranty claim narrative for a transmission job. My notes say: cust states harsh shift 2nd to 3rd, verified on drive, TCM codes, fluid low, found leak at cooler line, replaced line, topped fluid, road test ok. Write it up with the complaint, cause and correction in order."
+  expect: writing-repair-orders
+- prompt: "RCD keeps tripping, how to trace it?"
+  expect: planning-electrical-troubleshooting
+- prompt: "As an electrician I have a dead socket circuit in a kitchen, what is a safe order of checks?"
+  expect: planning-electrical-troubleshooting
+- prompt: "I am an electrician and tomorrow I am visiting a house where the lights on the upstairs circuit flicker and dim when the washing machine runs. Give me a plan starting with isolating safely, which tests to do in what order and the likely causes."
+  expect: planning-electrical-troubleshooting
+- prompt: "Materials list for a kitchen rewire"
+  expect: preparing-material-takeoffs
+- prompt: "I need an ordering list for fitting an EV charger circuit, with 10 percent waste."
+  expect: preparing-material-takeoffs
+- prompt: "I am quoting a consumer unit swap in a three bedroom house next week. Here is the scope: new 10 way board, RCBOs, earth bonding and re-labelling. Make me a grouped bill of materials with quantities, what to check on site and the small bits people usually forget to put in the van."
+  expect: preparing-material-takeoffs
+- prompt: "Write a quote for a bathroom refit"
+  expect: writing-customer-quotes
+- prompt: "Turn my price breakdown into a quote I can send the homeowner."
+  expect: writing-customer-quotes
+- prompt: "I am a plumber and I looked at a job to replace a boiler. I have my labour and parts prices and site notes. I want a quote that makes clear what is included, what is not, what I assumed, how long it will take, payment terms, and how long the price is valid."
+  expect: writing-customer-quotes
+- prompt: "Toolbox talk for working at height"
+  expect: writing-job-safety-briefings
+- prompt: "I need a job hazard analysis for replacing lights in a warehouse ceiling."
+  expect: writing-job-safety-briefings
+- prompt: "I am the lead on a crew of four doing hot work next to another trade tomorrow in a plant room, partly in a tight space. Write me a pre-job briefing covering the hazards, the controls, protective equipment, any permits we need and what we do in an emergency."
+  expect: writing-job-safety-briefings
+- prompt: "Appointment reminder text for the clinic"
+  expect: drafting-patient-communications
+- prompt: "I need a template to tell patients their test results are ready and to call us."
+  expect: drafting-patient-communications
+- prompt: "I am the receptionist at a small dental practice. The dentist gave me the prep instructions for a surgery next week: no food after midnight, bring someone to drive. I need a reusable letter and a short SMS version, with blanks for name and date, not real patient details."
+  expect: drafting-patient-communications

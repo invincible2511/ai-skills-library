@@ -1,120 +1,82 @@
-- prompt: "What is photosynthesis?"
+- prompt: "is a rubric the same as a checklist?"
   expect: none
-- prompt: "How do I say \"where is the bathroom\" in Spanish?"
+- prompt: "convert 5 miles to kilometres"
   expect: none
-- prompt: "What's 15 percent of 47.50?"
+- prompt: "hi, how are you today?"
   expect: none
-- prompt: "Tell me a joke about a bad chef."
+- prompt: "what does SOP mean"
   expect: none
-- prompt: "How do you make simple pancake batter at home?"
+- prompt: "who wrote Pride and Prejudice"
   expect: none
-- prompt: "My coffee went cold again. How do I keep it hot longer?"
+- prompt: "is a bug the same as a defect?"
   expect: none
-- prompt: "What's the capital of Portugal?"
+- prompt: "what is the difference between a quote and an estimate, in one line"
   expect: none
-- prompt: "What does the word \"ubiquitous\" mean?"
+- prompt: "spell necessary for me"
   expect: none
-- prompt: "How many minutes are there in two and a half hours?"
+- prompt: "what year did the Berlin Wall fall"
   expect: none
-- prompt: "How do you say thank you in Japanese?"
+- prompt: "convert 72 Fahrenheit to Celsius"
   expect: none
-- prompt: "Why is the sky blue? My daughter asked and I had no idea."
+- prompt: "thanks, that was helpful"
   expect: none
-- prompt: "Quick one: is a tomato a fruit or a vegetable?"
+- prompt: "what is the plural of cactus"
   expect: none
-- prompt: "Can you give me a dad joke about bicycles?"
+- prompt: "what is a synonym for happy"
   expect: none
-- prompt: "I've only got eggs, flour and milk in the house. What simple dinner can I make?"
+- prompt: "how many days are in a leap year"
   expect: none
-- prompt: "How do I get a coffee stain out of a white shirt?"
+- prompt: "is a postmortem the same as a retrospective, briefly?"
   expect: none
-- prompt: "What is a mortgage, in plain words?"
+- prompt: "what is 12 times 13"
   expect: none
-- prompt: "How long do penguins live in the wild?"
+- prompt: "fix the typo: recieve"
   expect: none
-- prompt: "Dinner came to 60 dollars and we're splitting three ways. How much is each of us paying?"
+- prompt: "which is bigger, a gigabyte or a megabyte?"
   expect: none
-- prompt: "How do you say goodbye in French?"
+- prompt: "what is the boiling point of water in Fahrenheit"
   expect: none
-- prompt: "What does \"irony\" actually mean? I keep using it in the wrong place."
+- prompt: "give me a fun fact about octopuses"
   expect: none
-- prompt: "Morning! Nothing much happening here, just finishing my tea. How are you today?"
+- prompt: "is a cover letter the same as a personal statement?"
   expect: none
-- prompt: "What's the largest planet in our solar system?"
+- prompt: "is a pull request the same as a merge request?"
   expect: none
-- prompt: "My cat slept on my keyboard all night, so I'm starting late. Anyway, how do I make scrambled eggs that aren't rubbery?"
+- prompt: "what is the opposite of generous"
   expect: none
-- prompt: "How do I convert 5 kilometres into miles?"
+- prompt: "how many minutes in a day"
   expect: none
-- prompt: "How do you say \"excuse me\" in Italian?"
+- prompt: "name three primary colours"
   expect: none
-- prompt: "What is inflation?"
+- prompt: "what is a good name for a pet goldfish"
   expect: none
-- prompt: "Give me a short joke about a dentist."
+- prompt: "capitalise this: the quick brown fox"
   expect: none
-- prompt: "What's the longest river in the world?"
+- prompt: "what is the chemical symbol for gold"
   expect: none
-- prompt: "How do I make overnight oats?"
+- prompt: "is a survey the same as a poll?"
   expect: none
-- prompt: "How do I tie a tie properly?"
+- prompt: "convert 3 litres to millilitres"
   expect: none
-- prompt: "What is 7 times 8?"
+- prompt: "who painted the Mona Lisa"
   expect: none
-- prompt: "How do you say bread in German?"
+- prompt: "how many weeks are in a year"
   expect: none
-- prompt: "What is democracy?"
+- prompt: "good morning!"
   expect: none
-- prompt: "How many seconds are there in a whole day?"
+- prompt: "what is the longest river in Africa"
   expect: none
-- prompt: "Tell me something funny, I've had a really long day."
+- prompt: "what does a bookkeeper do in one sentence"
   expect: none
-- prompt: "How do I boil an egg so the yolk stays soft in the middle?"
+- prompt: "add 450 and 275 for me"
   expect: none
-- prompt: "First proper snow of the year here. Does cold weather actually make people sick, or is that a myth?"
+- prompt: "what is the abbreviation for Monday"
   expect: none
-- prompt: "What's the difference between weather and climate?"
+- prompt: "what is the past tense of swim"
   expect: none
-- prompt: "How do you say \"how much does this cost\" in Thai?"
+- prompt: "is a wireframe the same as a mockup?"
   expect: none
-- prompt: "Can you give me a pun about coffee?"
+- prompt: "tell me something nice to say to a friend who just got a new job"
   expect: none
-- prompt: "How do I get grass stains out of kids' clothes?"
-  expect: none
-- prompt: "What is a tariff?"
-  expect: none
-- prompt: "How many continents are there?"
-  expect: none
-- prompt: "I can't sleep. Tell me something calm to think about."
-  expect: none
-- prompt: "What's the area of a circle with a radius of 5 cm?"
-  expect: none
-- prompt: "I've got a lot on at work this week and everything feels equally urgent. There's a stack of messages I've been ignoring, two people waiting on me for something, and I can't tell what actually matters first. Can you help me get on top of it?"
-  expect: none
-- prompt: "Help me get better at my job."
-  expect: none
-- prompt: "My team seems off lately. Any ideas what might be going on?"
-  expect: none
-- prompt: "I need to write something for work but I'm not sure what shape it should take yet. My manager just said to put together a few notes on where we stand, which could be a paragraph or could be five pages. I don't want to send the wrong thing and waste everyone's time."
-  expect: none
-- prompt: "Can you help me plan my work? It's all a bit of a mess at the moment."
-  expect: none
-- prompt: "I feel stuck in my career. Any thoughts on what I should do next?"
-  expect: none
-- prompt: "We should really tidy up how we do things around here at some point."
-  expect: none
-- prompt: "I have a project starting next month and I want it to go better than the last one did. Where would you even begin?"
-  expect: none
-- prompt: "Something awkward came up with my team this week and I'm not sure how to handle it."
-  expect: none
-- prompt: "What should I be focusing on at work this quarter?"
-  expect: none
-- prompt: "I need to get more organised at work. Where would you start?"
-  expect: none
-- prompt: "Things at work could be running better but I can't put my finger on what's off. Deadlines slip a little every month and everyone is busy, yet nothing ever seems to land on time. I suspect it's partly how we do things, but I couldn't explain it to anyone if they asked."
-  expect: none
-- prompt: "Can you look at how we do things here and tell us what to improve?"
-  expect: none
-- prompt: "I've got way too much on my plate and no idea how to trim it down."
-  expect: none
-- prompt: "I started a new job recently and I'm still finding my feet. Any general advice?"
+- prompt: "what is half of 3.5"
   expect: none

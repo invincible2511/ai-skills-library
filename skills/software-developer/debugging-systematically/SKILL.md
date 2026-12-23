@@ -1,6 +1,6 @@
 ---
 name: debugging-systematically
-description: Guides a reproduce, hypothesise, test and narrow loop from an error message, stack trace or odd behaviour to a confirmed root cause. Use when a developer says something is broken or worked yesterday but not today, an app crashes, hangs or returns the wrong result, a test is flaky or only fails on CI, a bug shows up only in production or after a deploy or upgrade, or they need to trace where a bad value comes from, and want help finding the cause rather than trying fixes at random.
+description: Guides a reproduce, hypothesise, test and narrow loop from an error message, stack trace or odd behaviour to a confirmed root cause. Use when a developer says something is broken or worked yesterday but not today, an app crashes, hangs or returns the wrong result, a test is flaky or only fails on CI, a bug shows up only in production or after a deploy or upgrade, or needs to trace where a bad value comes from, and wants help finding the cause rather than trying fixes at random.
 license: CC-BY-4.0
 metadata:
   author: Ajinkya Ashokrao Pawar

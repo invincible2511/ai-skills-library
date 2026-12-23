@@ -66,10 +66,12 @@ LICENCE_FILES = ("LICENSE", "LICENSE.txt", "LICENSE.md")
 LINK_RE = re.compile(r"(?<!\!)\[[^\]]*\]\(([^)\s]+)(?:\s+\"[^\"]*\")?\)|!\[[^\]]*\]\(([^)\s]+)\)")
 FENCE_RE = re.compile(r"^(`{3,}|~{3,}).*?^\1\s*$", re.DOTALL | re.MULTILINE)
 INLINE_CODE_RE = re.compile(r"`[^`\n]+`")
+SCANNED_SUFFIXES = {".md", ".txt", ".py", ".sh", ".bash", ".ps1", ".js", ".ts", ".yml", ".yaml", ".json"}
 SKIP_DIRS = {".git", "docs", "site", "site-pages", "node_modules", ".venv", "venv", "__pycache__"}
 BLOCKED_TERMS_FILE = ".blocked-terms"
 TRIGGERS_DIR = ROOT / "evals" / "triggers"
 HELDOUT_DIR = ROOT / "evals" / "heldout"
+DEV_DIR = ROOT / "evals" / "dev"
 TERSE_FILE = ROOT / "terse" / "descriptions.yml"
 TERSE_MAX_WORDS = 30
 MIN_SHOULD, MIN_SHOULD_NOT = 6, 4
@@ -84,9 +86,9 @@ INJECTION_RE = re.compile(
 # Commands that run downloaded code or delete from the root of a disk. An error in original skills; a warning in
 # curated ones, whose reference docs legitimately quote official installers and admin commands.
 RISKY_COMMAND_RE = re.compile(
-    r"(curl|wget)\b[^|\n]*\|\s*(sudo\s+)?(sh|bash|zsh)\b"
+    r"(curl|wget)\b[^|\n]*\|\s*(sudo\s+(-\S+\s+)*)?(sh|bash|zsh|python3?|perl|ruby|node)\b"
     r"|\b(iex|invoke-expression)\b"
-    r"|\brm\s+-[a-z]*r[a-z]*f?\s+/",
+    r"|\brm\s+-[a-z]*r[a-z]*f?\s+(/|~|\$HOME\b)",
     re.IGNORECASE,
 )
 
@@ -463,10 +465,14 @@ def check_trigger_cases(report: Report, names: dict[str, Path]) -> int:
 
 
 def check_risky_text(report: Report) -> int:
-    """Skills must never carry prompt injection, and original skills must not run downloaded code or wipe disks."""
+    """Skills must never carry prompt injection, and original skills must not run downloaded code or wipe disks.
+
+    Every text file in a skill folder is read, scripts included, since an agent may run or read any of them.
+    """
     checked = 0
     for base, curated in ((SKILLS_DIR, False), (CURATED_DIR, True)):
-        for md in sorted(base.rglob("*.md")) if base.is_dir() else []:
+        files = [p for p in base.rglob("*") if p.is_file() and p.suffix.lower() in SCANNED_SUFFIXES] if base.is_dir() else []
+        for md in sorted(files):
             checked += 1
             for number, line in enumerate(read_text(md).split(chr(10)), 1):
                 where = f"{rel(md)}:{number}"
@@ -495,14 +501,10 @@ def _trigger_requests() -> set[str]:
     return requests
 
 
-def check_heldout(report: Report, names: dict[str, Path]) -> int:
-    """Held-out requests, never used to tune a router: each names the skill it needs, or `none`.
-
-    A held-out request that is also a should_trigger example would be learned from, so it is an error.
-    """
-    count = 0
-    seen = _trigger_requests()
-    for path in sorted(HELDOUT_DIR.glob("*.yml")) if HELDOUT_DIR.is_dir() else []:
+def _check_requests(report: Report, names: dict[str, Path], folder: Path, seen: set[str], what: str) -> tuple[int, set[str]]:
+    """Request files: each entry a {prompt, expect} naming a skill or `none`, and none of them in `seen`."""
+    count, prompts = 0, set()
+    for path in sorted(folder.glob("*.yml")) if folder.is_dir() else []:
         try:
             data = yaml.safe_load(read_text(path))
         except yaml.YAMLError as exc:
@@ -514,13 +516,29 @@ def check_heldout(report: Report, names: dict[str, Path]) -> int:
         for i, entry in enumerate(data, 1):
             if not (isinstance(entry, dict) and isinstance(entry.get("prompt"), str) and entry["prompt"].strip()):
                 report.error(path, f"entry {i} needs a non-empty `prompt`")
-            elif entry.get("expect") != "none" and entry.get("expect") not in names:
+            elif not isinstance(entry.get("expect"), str) or (entry["expect"] != "none" and entry["expect"] not in names):
                 report.error(path, f"entry {i} expects `{entry.get('expect')}`, which is not a skill or `none`")
             elif _plain(entry["prompt"]) in seen:
-                report.error(path, f"entry {i} is also a trigger case, so it is no longer held out")
+                report.error(path, f"entry {i} is also {what}, so it is no longer held out")
             else:
                 count += 1
-    return count
+                prompts.add(_plain(entry["prompt"]))
+    return count, prompts
+
+
+def check_dev(report: Report, names: dict[str, Path]) -> int:
+    """The dev set: requests that may inform decisions (which skills to sharpen, which terse forms to use)."""
+    return _check_requests(report, names, DEV_DIR, _trigger_requests(), "a trigger case")[0]
+
+
+def check_heldout(report: Report, names: dict[str, Path]) -> int:
+    """Held-out requests, never used to tune or decide anything: each names the skill it needs, or `none`.
+
+    A held-out request that is also a should_trigger example or a dev request would have informed a decision, so it
+    is an error.
+    """
+    dev = _check_requests(Report(), names, DEV_DIR, set(), "")[1]
+    return _check_requests(report, names, HELDOUT_DIR, _trigger_requests() | dev, "a trigger case or a dev request")[0]
 
 
 def check_terse(report: Report, names: dict[str, Path]) -> int:
@@ -536,16 +554,22 @@ def check_terse(report: Report, names: dict[str, Path]) -> int:
         report.error(TERSE_FILE, "must be a list of {skill, source, terse} entries")
         return 0
     count = 0
+    seen: set[str] = set()
     for i, entry in enumerate(data, 1):
-        if not isinstance(entry, dict) or entry.get("skill") not in names:
+        if not isinstance(entry, dict) or not isinstance(entry.get("skill"), str) or entry["skill"] not in names:
             report.error(TERSE_FILE, f"entry {i} does not name a skill")
             continue
         name, terse, source = entry["skill"], entry.get("terse"), entry.get("source")
+        if name in seen:
+            report.error(TERSE_FILE, f"`{name}` has more than one entry")
+            continue
+        seen.add(name)
         if not isinstance(terse, str) or not terse.strip() or len(terse.split()) > TERSE_MAX_WORDS:
             report.error(TERSE_FILE, f"`{name}`: `terse` must be a non-empty string of at most {TERSE_MAX_WORDS} words")
             continue
         if entry.get("use", "plain") not in ("plain", "terse"):
             report.error(TERSE_FILE, f"`{name}`: `use` must be `plain` or `terse`")
+            continue
         if not isinstance(source, str):
             report.error(TERSE_FILE, f"`{name}`: `source` must be a quoted string")
             continue
@@ -566,6 +590,7 @@ def main() -> int:
     links = check_links(report)
     check_indexes(report)
     triggers = check_trigger_cases(report, names)
+    dev = check_dev(report, names)
     heldout = check_heldout(report, names)
     terse = check_terse(report, names)
     check_risky_text(report)
@@ -577,7 +602,7 @@ def main() -> int:
         print(f"error: {e}")
     print(
         f"\nChecked {original} original skills, {curated} curated skills, {triggers} trigger case files, "
-        f"{heldout} held-out requests, {terse} terse descriptions, {links} relative links and {files} tracked files: "
+        f"{dev} dev requests, {heldout} held-out requests, {terse} terse descriptions, {links} relative links and {files} tracked files: "
         f"{len(report.errors)} errors, {len(report.warnings)} warnings."
     )
     return 1 if report.errors else 0

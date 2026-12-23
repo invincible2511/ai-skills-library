@@ -48,6 +48,8 @@
   expect: sql-pro
 - prompt: "We page people for CPU spikes but nobody gets warned when the queue stops draining."
   expect: observability-and-instrumentation
+- prompt: "We page someone whenever CPU crosses eighty percent, half those pages are noise, and the real outages still slip past us. I want written goals for how reliable this service should be, alerts that actually match those goals, and a plain plan the on-call person can follow when something breaks at 3am."
+  expect: observability-and-instrumentation
 - prompt: "Put our cloud resources into Terraform."
   expect: terraform-engineer
 - prompt: "Everything in our cloud account was clicked together in the console by people who have since left, and the two environments that are supposed to be identical drift apart every week. Start converting it to infrastructure as code, and include how we store state so two engineers can work at the same time without overwriting each other."

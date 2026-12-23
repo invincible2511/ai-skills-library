@@ -50,7 +50,7 @@ Each role folder has its own README with a one-line summary of every skill.
 
 ## Easiest: use all skills with Titrate
 
-[Titrate](https://github.com/invincible2511/titrate) installs every skill here in one step and connects them to Claude Code, Cursor, VS Code, OpenCode, Claude Desktop, Windsurf and Gemini CLI. Instead of listing every skill in each session (about 11,600 tokens), its local router points the AI to a skill only when a request needs one. It is free, needs no account and sends nothing anywhere.
+[Titrate](https://github.com/invincible2511/titrate) installs every skill here in one step and connects them to Claude Code, Cursor, VS Code, OpenCode, Claude Desktop, Windsurf and Gemini CLI. Instead of listing every skill in each session (about 11,500 tokens), its local router points the AI to a skill only when a request needs one. It is free, needs no account and sends nothing anywhere.
 
 ```bash
 uv tool install "titrate-ai[mcp]"    # or: pip install "titrate-ai[mcp]"

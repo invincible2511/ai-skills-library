@@ -1,68 +1,106 @@
-- prompt: "One of my team keeps turning up late and the others have started mentioning it. I need to say something without it blowing up."
-  expect: giving-difficult-feedback
-- prompt: "How do I tell someone their deck was confusing? I don't want to crush them, but I can't put them in front of clients like that."
-  expect: giving-difficult-feedback
-- prompt: "I've got a catch-up with someone tomorrow and I've forgotten what we last talked about. Help me pull a few things together."
-  expect: preparing-one-on-one-meetings
-- prompt: "New starter on Monday. What do I actually ask them?"
-  expect: preparing-one-on-one-meetings
-- prompt: "Appraisal season. I've got a year of scribbled notes in my notebook and I have to write something up for one of my people."
-  expect: writing-performance-reviews
-- prompt: "I need to rate someone who's done fine but never impressed anyone. How do I write that so it doesn't sound made up?"
-  expect: writing-performance-reviews
-- prompt: "Thursday's design review and the marketing director is going to ask why we ignored his idea. I need to be ready."
+- prompt: "How do I present my logo design to the client?"
   expect: presenting-design-rationale
-- prompt: "I'm walking the product lead through the new checkout screens and I know he'll just say he prefers the old ones. Help me talk him through my reasoning."
+- prompt: "I have a review with stakeholders tomorrow and need to defend why I chose this layout."
   expect: presenting-design-rationale
-- prompt: "A classmate sent me their poster layout and asked for notes. I don't want to be harsh but I want to be useful."
+- prompt: "I redesigned the onboarding screens and the director usually says things like 'can we just make it pop more'. I have to walk twelve people through it on Thursday. Help me structure what I say, what options I rejected and why, and prepare for the pushback."
+  expect: presenting-design-rationale
+- prompt: "What is wrong with this landing page mockup, the hierarchy feels off?"
   expect: running-design-critiques
-- prompt: "Something's off with this app screen and I can't put my finger on it. Tell me what's wrong."
+- prompt: "I am a design student and I made a flyer for a charity bake sale. The goal is that people notice the date and come. I will describe it: big photo on top, title in a script font, details in small grey text at the bottom. Tell me honestly what works and what does not."
   expect: running-design-critiques
-- prompt: "The client just said they want something fresh for their sale and then hung up. I need to pin down what we're actually making before I start sketching."
+- prompt: "Client wants a logo, write the brief"
   expect: writing-creative-briefs
-- prompt: "A freelance illustrator starts next week and I've never written a brief in my life. What belongs in it?"
+- prompt: "A client emailed 'make something nice for our launch', how do I scope this?"
   expect: writing-creative-briefs
-- prompt: "The error box in our app just says 'something went wrong' and people keep emailing support about it. Can you rewrite it?"
+- prompt: "I am a freelance illustrator and a cafe owner asked for 'some artwork for the walls and menus'. I do not know the budget, the sizes or the deadline. Help me turn that into a clear written brief and give me the questions to ask them first."
+  expect: writing-creative-briefs
+- prompt: "Better error message for failed upload"
   expect: writing-interface-microcopy
-- prompt: "Need better wording for the buttons on the signup flow. Three words max each, please."
+- prompt: "What should the empty state say when a user has no projects yet?"
   expect: writing-interface-microcopy
-- prompt: "Here's the first chapter of my report. It rambles. Tighten it up but keep it sounding like me."
+- prompt: "Our app says 'Error 403: operation not permitted' when a user tries to delete a shared folder, and the delete button just says 'Submit'. Rewrite these and a couple of tooltips so they are short and friendly, and give me a few options with the number of characters for each."
+  expect: writing-interface-microcopy
+- prompt: "Tighten this paragraph for me"
   expect: editing-for-clarity
-- prompt: "This paragraph is 120 words and says almost nothing. Cut it down without adding anything new."
+- prompt: "Please line edit my blog post, cut the wordiness but keep it sounding like me."
   expect: editing-for-clarity
-- prompt: "I want to write about offices calling people back in, but all I have is a title. Where do I even start?"
+- prompt: "Here is a section of my report that feels long winded and I keep losing the point. Edit it so it is clearer and shorter, but show me what you changed and why, do not rewrite it in some other voice, and point out any claim I have not backed up."
+  expect: editing-for-clarity
+- prompt: "Outline a blog post on remote onboarding"
   expect: outlining-articles
-- prompt: "Give me a few angles for a post on why small businesses keep losing track of their paperwork."
+- prompt: "I want to write about why small farms are switching to solar, help me find an angle and structure."
   expect: outlining-articles
-- prompt: "We recorded a 40 minute webinar last week and I need stuff to post for the rest of the month out of it."
+- prompt: "I am a nurse and my editor asked for 1200 words for a newsletter on sleep and shift work. I have no idea how to start. Give me a few possible angles, a working headline, what the reader should walk away with, and what I should look up for each section. I will write it myself."
+  expect: outlining-articles
+- prompt: "I wrote a long case study, can you make a newsletter blurb, a LinkedIn post and a short video script from it?"
   expect: repurposing-content-across-channels
-- prompt: "Turn my blog post about bad hiring decisions into a couple of LinkedIn updates and something short for the newsletter."
+- prompt: "I gave a 30 minute talk and have the transcript. I want to get more out of it: an email version, a post for professional social media, a thread, and a 45 second video script. Keep every claim exactly as I said it and do not add new stats."
   expect: repurposing-content-across-channels
-- prompt: "This worksheet is way above my Year 5s. Make it readable for the ones who struggle without dumbing down the science."
+- prompt: "Simplify this passage for year 4"
   expect: adapting-texts-for-reading-levels
-- prompt: "I need the same passage written two ways: one for confident readers and one for kids still building up."
+- prompt: "I need three versions of this science article for my mixed ability class."
   expect: adapting-texts-for-reading-levels
-- prompt: "I mark the same essay task four times a year and every year I grade it differently. I want a proper marking grid."
+- prompt: "I teach a class where half the kids are learning English. Here is a textbook page about the water cycle. Rewrite it so a nine year old reader can follow it but keep the key terms, add a short word list and a few questions, and tell me what got lost in the simpler version."
+  expect: adapting-texts-for-reading-levels
+- prompt: "Make a marking rubric for an essay"
   expect: creating-assessment-rubrics
-- prompt: "Building a rubric for a group presentation, including how to score the ones who just rode along."
+- prompt: "I need a grading grid for a group science project presentation."
   expect: creating-assessment-rubrics
-- prompt: "45 minutes on fractions tomorrow, mixed ability class, and half of them will finish in ten minutes. Plan it for me."
+- prompt: "Our department marks the year 9 history coursework differently teacher to teacher and it causes arguments. I want a rubric with clear levels and descriptors based on what students can observably do, plus a student friendly version they can use to check their own work."
+  expect: creating-assessment-rubrics
+- prompt: "Plan a 50 minute maths lesson"
   expect: planning-differentiated-lessons
-- prompt: "I need a lesson outline on photosynthesis for a class where three students have additional support needs."
+- prompt: "I need a lesson on fractions for year 6, some of them struggle and a few are far ahead."
   expect: planning-differentiated-lessons
-- prompt: "A parent emailed me furious about their child's mark and I need to reply without making it worse."
+- prompt: "I am teaching persuasive writing to 13 year olds tomorrow for an hour. Last time the fast ones finished early and got bored while two EAL pupils were lost. Give me a timed plan with a starter, a check on understanding, and different tasks for those who need help and those who need a challenge."
+  expect: planning-differentiated-lessons
+- prompt: "Email to a parent about missing homework"
   expect: writing-parent-communications
-- prompt: "I want to tell families about the trip next month: the cost, the deadline and what to pack. Can you draft it?"
+- prompt: "I need to tell a parent her son pushed another child at break, how do I word it gently?"
   expect: writing-parent-communications
-- prompt: "Ten water cycle questions and a key."
+- prompt: "One of my pupils has just made huge progress in reading and I want to let his dad know. Separately, I have a draft about the trip fee deadline that sounds too stiff and full of school jargon. Can you write the good news note and soften the other one?"
+  expect: writing-parent-communications
+- prompt: "Make a 10 question quiz on the Romans"
   expect: writing-quiz-questions
-- prompt: "My practice test is all easy recall. I want a couple of questions that actually make them think."
+- prompt: "I need exit ticket questions for today's lesson on photosynthesis."
   expect: writing-quiz-questions
-- prompt: "Four exams in three weeks and I work weekends. Build me a schedule that's actually doable."
+- prompt: "I am a corporate trainer and just finished a course on data privacy. I want multiple choice questions, some easy recall and some where people have to apply it to a scenario, with the right answers explained and wrong options that reflect what people commonly get wrong."
+  expect: writing-quiz-questions
+- prompt: "I have five exams in three weeks and no idea where to start studying."
   expect: making-exam-study-plans
-- prompt: "Finals are coming and I've barely started. Where do I put my hours first?"
+- prompt: "My finals start on 12 May. I have chemistry, history and maths, and I am weak on organic chemistry but fine at history. I work weekends at a cafe and have about 3 hours free on weekdays. Build me a schedule that does not leave the hard stuff to the end."
   expect: making-exam-study-plans
-- prompt: "Quiz me on my chapter 6 notes, one question at a time, and don't hand me the answer straight away."
+- prompt: "Quiz me on my notes"
   expect: practising-with-self-test-questions
-- prompt: "Ask me things from my slides so I can see what I've actually remembered before Friday's test."
+- prompt: "I am going to paste my biology notes, ask me questions one at a time so I can practise."
   expect: practising-with-self-test-questions
+- prompt: "I have a vocab test on Spanish verbs tomorrow and just rereading the list is not working. I will give you my flashcards. Test me, start easy and get harder, tell me how I did after each answer, and keep track of the ones I keep getting wrong. Please do not just give me the answers."
+  expect: practising-with-self-test-questions
+- prompt: "I do not get recursion"
+  expect: understanding-difficult-concepts
+- prompt: "Can you explain compound interest in a way that finally clicks?"
+  expect: understanding-difficult-concepts
+- prompt: "I can recite the formula for standard deviation but I have no idea what it actually tells me. My lecture went way too fast. Explain it from scratch with an everyday comparison, then ask me a couple of questions to see if I got it, and tell me what people usually get wrong."
+  expect: understanding-difficult-concepts
+- prompt: "A recruiter wants my salary expectations before the first call, what do I say?"
+  expect: negotiating-job-offers
+- prompt: "I got an offer for 62k with a start date in three weeks and they want an answer by Friday. I would love 70k, and remote two days a week matters more to me than the bonus. Help me work out what to ask for and write what to say if they push back."
+  expect: negotiating-job-offers
+- prompt: "Interview tomorrow, what will they ask?"
+  expect: preparing-for-interviews
+- prompt: "Can you run a mock interview with me for a project manager role?"
+  expect: preparing-for-interviews
+- prompt: "I have a panel interview on Thursday for a customer success role and I freeze on behavioural questions. I will tell you about a few real projects I have worked on. Help me shape them into answers and then ask me practice questions one at a time with feedback."
+  expect: preparing-for-interviews
+- prompt: "Here is a job posting and my resume, can you rewrite my bullets to match?"
+  expect: tailoring-resume-bullets
+- prompt: "I am applying for a data analyst job and I will paste the ad and my work history. My bullets are bland, like 'responsible for reports'. Make them stronger for this role without making anything up, and tell me what numbers you would need from me to make them concrete."
+  expect: tailoring-resume-bullets
+- prompt: "My cover letter sounds generic, can you help me make it fit this job?"
+  expect: writing-cover-letters
+- prompt: "I am switching from teaching to instructional design and need to write to a hiring manager at an education software firm. I will paste the ad and a few things I have done. I admire how they make tools for rural schools. Keep it short and use only what I tell you."
+  expect: writing-cover-letters
+- prompt: "Client has not paid my invoice"
+  expect: chasing-overdue-invoices
+- prompt: "I am a freelance photographer and a customer owes me 1,200 for a wedding shoot, now 30 days overdue after two friendly nudges. I need a firmer message and a script for a phone call, and I am not sure whether to mention late fees or stopping work."
+  expect: chasing-overdue-invoices

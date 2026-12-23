@@ -1,68 +1,114 @@
-- prompt: "Help me write my analysis plan."
-  expect: planning-data-analysis
-- prompt: "I'm putting in a pre-registration for a three group trial and I want to nail down now which tests I'll run, how I'll handle the 10% of participants who always drop out, and what result would actually change my mind. I'd rather settle it before the data is unblinded."
-  expect: planning-data-analysis
-- prompt: "Reviewers came back with nine comments and I can't tell which ones I can push back on."
-  expect: responding-to-peer-review
-- prompt: "Two of the three reviewers want experiments I simply can't do with the data I already have. Draft a reply that declines the ones we can't do, agrees to the rest, and gives me a list of every figure or paragraph that has to change."
-  expect: responding-to-peer-review
-- prompt: "I've got 60 papers saved in a folder and no idea how to turn them into a chapter."
-  expect: structuring-literature-reviews
-- prompt: "Before I write a single sentence, help me decide what belongs in scope for my review, what to throw out, and give me a search string I can paste into the databases next week."
-  expect: structuring-literature-reviews
-- prompt: "Frontend and backend disagree about signup fields."
-  expect: api-and-interface-design
-- prompt: "The mobile team wants to start building against our endpoints next sprint and nothing is written down yet. Can you pin down the request and response shapes so we're not renaming fields halfway through?"
-  expect: api-and-interface-design
-- prompt: "One giant app, nobody willing to touch it. I need a way to break it apart without starting over."
-  expect: architecture-designer
-- prompt: "We have to pick how to handle expected traffic growth over the next two years, and there are two very different options on the table. Talk me through the tradeoffs and then write the decision down properly so we don't relitigate it every quarter."
-  expect: architecture-designer
-- prompt: "Releases are still manual. Fix that."
-  expect: ci-cd-and-automation
-- prompt: "Our checks run but nobody trusts them, because things still break in production after a green build. Rework the pipeline so a failing test or a lint error actually stops the merge, and so the same steps run for every branch."
-  expect: ci-cd-and-automation
-- prompt: "We're leaving our own racks for a cloud provider and I need the shape of the new setup, plus what happens when an entire region disappears."
-  expect: cloud-architect
-- prompt: "The monthly bill has doubled since spring and I'm fairly sure we're paying for capacity nobody uses. Show me where the spend is concentrated and what you'd shrink first, without risking an outage."
-  expect: cloud-architect
-- prompt: "Checkout query got suddenly slow."
-  expect: database-optimizer
-- prompt: "The order history page takes twenty seconds now, and the plan I ran says it's reading the entire table every time someone opens it. Which change would you make first, and how do I confirm it actually helped?"
-  expect: database-optimizer
-- prompt: "Site went down and I'm lost. Help."
-  expect: debugging-and-error-recovery
-- prompt: "A job that has run fine for months started throwing a timeout on Tuesday, and the stack trace points at a line that hasn't changed in a year. Walk me through how you'd find the real cause instead of just bumping the timeout."
-  expect: debugging-and-error-recovery
-- prompt: "We need to retire the old upload format, but customers still have files from last year sitting in it."
-  expect: deprecation-and-migration
-- prompt: "We renamed a few columns during a cleanup and now half the internal reports throw errors. I don't want to roll the change back or take the app offline. Give me a staged way to finish the job."
-  expect: deprecation-and-migration
-- prompt: "Want this thing running the same way on my laptop and in production."
-  expect: devops-engineer
-- prompt: "Setting up a new environment currently means someone digging through old chat messages for ports and passwords. Turn that into repeatable config so a fresh environment is an hour of work, and write down what we do when production is on fire at 2am."
-  expect: devops-engineer
-- prompt: "We changed how refunds work weeks ago and the docs still describe the old flow."
-  expect: documentation-and-adrs
-- prompt: "Before we ship the new sign-in scheme I want the reasoning captured, because two engineers already suggested going back to the previous approach. Write it up so the next person understands what we rejected and why."
-  expect: documentation-and-adrs
-- prompt: "Building a Python service that has to answer thousands of requests at once without everything queueing up."
+- prompt: "I need an async Python API with Pydantic models and a Postgres connection."
   expect: fastapi-expert
-- prompt: "I need endpoints that validate the incoming data properly, talk to the database without blocking the event loop, and publish up-to-date API docs automatically. What's the right structure to start from?"
+- prompt: "I am building a backend for a todo app in Python. It needs user signup and login with tokens, CRUD for tasks using async SQLAlchemy, a websocket for live updates and generated interactive docs. Show me a clean structure."
   expect: fastapi-expert
-- prompt: "Our homepage looks like a template."
+- prompt: "My page looks generic, make it distinctive"
   expect: frontend-design
-- prompt: "The product screens work fine but they feel like five different apps stitched together, and the fonts change from page to page. Give me a visual direction with a type scale and spacing rules I can actually apply."
+- prompt: "Pick a typeface and colour direction for my portfolio site."
   expect: frontend-design
-- prompt: "The phone app needs a lot of nested data in one round trip and our REST endpoints are getting clumsy."
+- prompt: "I am building a landing page for a small ceramics studio and everything I make looks like a default template. Help me choose a bold visual direction, fonts and layout so it feels intentional and not like a stock theme."
+  expect: frontend-design
+- prompt: "How do I stop N+1 queries in my resolvers with DataLoader?"
   expect: graphql-architect
-- prompt: "A couple of our heaviest queries take seconds and I think the resolver layer is fetching the same records over and over for each item. How would you restructure the schema and data loading so it scales?"
+- prompt: "We have three teams each owning a service and want one graph in front. Help me set up Apollo Federation, split the types by owner, and add a subscription for live comment updates."
   expect: graphql-architect
-- prompt: "Our Spring service takes two minutes to start and the main service class has grown past two thousand lines."
-  expect: spring-boot-engineer
-- prompt: "Four teams are all about to wire up token based login and I don't want each one inventing something slightly different. Sketch how we should share it, and cover the async endpoints too, because half the service is reactive."
-  expect: spring-boot-engineer
-- prompt: "Pods in staging keep dying and the dashboard doesn't tell me what's killing them."
+- prompt: "My pod keeps crashing in Kubernetes"
   expect: kubernetes-specialist
-- prompt: "When we push a new version, a handful of requests fail while the old containers shut down, and we're also paying for a full set of nodes overnight when traffic is near zero. Sort out both for me."
+- prompt: "Write a deployment manifest with resource limits and a network policy."
   expect: kubernetes-specialist
+- prompt: "A pod in our cluster is stuck in CrashLoopBackOff and I can see OOMKilled in the events. I also need to tighten RBAC so the service account only reads configmaps. Walk me through the diagnosis and fix, and help me right-size the memory."
+  expect: kubernetes-specialist
+- prompt: "Build an MCP server for my notes API"
+  expect: mcp-builder
+- prompt: "I want Claude to talk to our internal ticket system through a tool server."
+  expect: mcp-builder
+- prompt: "I have a REST API for our inventory and want to expose search and update actions as tools for an LLM using the Python FastMCP library. Help me design the tools, their inputs and their error messages, and write the server."
+  expect: mcp-builder
+- prompt: "Break our monolith into services"
+  expect: microservices-architect
+- prompt: "How do I handle a distributed transaction across order and payment services?"
+  expect: microservices-architect
+- prompt: "We have a ten year old Rails monolith and teams keep stepping on each other. I want to find sensible service boundaries, decide which should be events and which calls, and make sure one failing service does not take everything down."
+  expect: microservices-architect
+- prompt: "Add logging and metrics to my service"
+  expect: observability-and-instrumentation
+- prompt: "Production is slow sometimes and I cannot tell why, I need tracing."
+  expect: observability-and-instrumentation
+- prompt: "Users complain that exports fail but our logs only say 'error' with no context and we have no dashboards. Add structured logs, a few useful metrics and request tracing to this service so next time we can see what happened."
+  expect: observability-and-instrumentation
+- prompt: "Why is my page so slow?"
+  expect: performance-optimization
+- prompt: "My Python loop over 2 million rows takes forever, how do I speed it up?"
+  expect: performance-optimization
+- prompt: "Our product listing page scores badly on Core Web Vitals and the API behind it makes a database call for every item. Look at what is slow, fix the repeated queries and tell me how to measure the improvement."
+  expect: performance-optimization
+- prompt: "Break this feature into tasks"
+  expect: planning-and-task-breakdown
+- prompt: "I have the spec for a notifications feature, split it into ordered tickets with estimates."
+  expect: planning-and-task-breakdown
+- prompt: "My team has a clear spec for a new checkout flow but the whole thing feels too big to start. Cut it into small tasks in the right order, mark which can be done in parallel by two developers, and give a rough sense of scope."
+  expect: planning-and-task-breakdown
+- prompt: "Explain this EXPLAIN ANALYZE output"
+  expect: postgres-pro
+- prompt: "How do I set up streaming replication in Postgres?"
+  expect: postgres-pro
+- prompt: "Our Postgres table with a JSONB column has bloated and autovacuum seems to lag behind. Queries filtering on a nested JSON key are slow. Tell me how to index it, tune vacuum and what to monitor."
+  expect: postgres-pro
+- prompt: "Add type hints and mypy strict"
+  expect: python-pro
+- prompt: "Write pytest tests with fixtures and mocks for this async client."
+  expect: python-pro
+- prompt: "I have a messy Python script that downloads files and I want it cleaned up for production: dataclasses, async I/O, proper error handling, logging, type hints that pass mypy strict, and ruff and black clean."
+  expect: python-pro
+- prompt: "Is my login code safe?"
+  expect: security-and-hardening
+- prompt: "Check this form handler for SQL injection and XSS."
+  expect: security-and-hardening
+- prompt: "We are adding file uploads and a session cookie login to our web app and storing users' addresses, so GDPR applies. Audit what we have, tell me what could go wrong against the common top ten web risks, and check whether our dependencies have known vulnerabilities."
+  expect: security-and-hardening
+- prompt: "Help me write a new skill"
+  expect: skill-creator
+- prompt: "My skill is not triggering when it should, can you improve its description?"
+  expect: skill-creator
+- prompt: "I made a skill for formatting meeting notes and want to know whether it actually helps. Set up test prompts, run them with and without the skill, compare the results and then tune the description so it fires at the right time."
+  expect: skill-creator
+- prompt: "Write a spec before I code this"
+  expect: spec-driven-development
+- prompt: "I only have a vague idea for a referral program, help me define it properly first."
+  expect: spec-driven-development
+- prompt: "We shipped version one of our scheduling feature and now stakeholders keep adding ideas. I want to decide what stays in V1, park the rest in a later backlog and write a short follow-up spec for the one change we agreed to make."
+  expect: spec-driven-development
+- prompt: "Create a Spring Boot REST controller"
+  expect: spring-boot-engineer
+- prompt: "Set up Spring Security 6 with JWT for my Java API."
+  expect: spring-boot-engineer
+- prompt: "I am building a Java microservice with Spring Boot 3 that uses JPA repositories for customers and orders and has a reactive WebFlux endpoint for streaming updates. Generate the configuration, controllers and repository interfaces."
+  expect: spring-boot-engineer
+- prompt: "Write a window function for running totals"
+  expect: sql-pro
+- prompt: "Convert this Oracle query to PostgreSQL."
+  expect: sql-pro
+- prompt: "I have a query joining five tables with a recursive CTE for an org chart and it is slow. Rewrite it, tell me which covering index would help and compare the before and after timings so I can see it worked."
+  expect: sql-pro
+- prompt: "How do I import existing resources into Terraform state?"
+  expect: terraform-engineer
+- prompt: "Our Terraform state is in a local file and two of us keep overwriting each other. I need to move it to a remote backend, split things into reusable modules for dev, staging and prod, and add tests for the modules."
+  expect: terraform-engineer
+- prompt: "Add tests to this function"
+  expect: test-driven-development
+- prompt: "Fix this bug in my discount calculator, here is the code."
+  expect: test-driven-development
+- prompt: "Here is a small function that works out shipping cost and I need it to handle free shipping over 50 as well. Please change it the careful way, proving with a failing test first and then making it pass, then tidy up."
+  expect: test-driven-development
+- prompt: "Apply a theme to my slides"
+  expect: theme-factory
+- prompt: "Give my HTML landing page a coherent colour and font theme."
+  expect: theme-factory
+- prompt: "I made a quarterly report document and a matching deck, and they look plain. I want to style them with a ready made palette and fonts, or you can invent a new look if none of the presets fit."
+  expect: theme-factory
+- prompt: "Test my local web app with Playwright"
+  expect: webapp-testing
+- prompt: "Take screenshots of my page running on localhost."
+  expect: webapp-testing
+- prompt: "My dev server is running locally and the signup form seems to do nothing when I click submit. Drive it in a real browser, check the console logs, grab screenshots and tell me what the UI is doing."
+  expect: webapp-testing

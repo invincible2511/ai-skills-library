@@ -24,9 +24,9 @@
   terse: "Condenses a long document, report or thread into key points, decisions, owned action items and open questions, flagging what was left out."
   use: terse
 - skill: debugging-systematically
-  source: "0c59e0435ed0"
+  source: "5608a958327d"
   terse: "Guides a developer through reproducing, hypothesising, testing and narrowing an error or odd behaviour to a confirmed root cause, instead of guessing fixes."
-  use: terse
+  use: plain
 - skill: explaining-unfamiliar-code
   source: "971654e489aa"
   terse: "Explains unfamiliar code to a newcomer, covering purpose, inputs, outputs, control flow, side effects, assumptions and risks, plus questions to ask its author."

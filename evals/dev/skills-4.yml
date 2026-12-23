@@ -1,0 +1,68 @@
+- prompt: "Car shudders when I brake. What's wrong?"
+  expect: diagnosing-vehicle-symptoms
+- prompt: "The van has been hard to start on cold mornings and it idles rough once it does. I don't want to start throwing parts at it, so give me the order you'd actually test things in."
+  expect: diagnosing-vehicle-symptoms
+- prompt: "Gearbox is gone. What do I say?"
+  expect: explaining-repairs-to-customers
+- prompt: "The customer rings back at three about the inspection results and I need to explain why the bill is close to double the estimate. Make it sound honest and calm, not like I'm upselling them."
+  expect: explaining-repairs-to-customers
+- prompt: "Got a P0171. What's my first test?"
+  expect: interpreting-diagnostic-trouble-codes
+- prompt: "Here's the freeze frame off my scanner: a P0300 with fuel trims way off at idle, and it only misfires once the engine is warm. What could actually set that, and which check do I run first?"
+  expect: interpreting-diagnostic-trouble-codes
+- prompt: "Got a pile of scribbled notes from yesterday and the repair order has to be written up before I go home."
+  expect: writing-repair-orders
+- prompt: "The warranty people want a proper story of what we found and what we did on this job. Turn my shorthand into something they'll accept instead of kicking it back."
+  expect: writing-repair-orders
+- prompt: "Customer's RCD keeps tripping every few hours and I can't see anything wrong on that circuit. What's my safe order of tests?"
+  expect: planning-electrical-troubleshooting
+- prompt: "Lights on the ground floor dim every time the fridge kicks in. Before I start pulling fittings off the ceiling, what do I want to isolate and measure first?"
+  expect: planning-electrical-troubleshooting
+- prompt: "Rewiring a three bedroom house next week and I keep forgetting stuff. Build me a shopping list so I'm not making a second run to the wholesaler."
+  expect: preparing-material-takeoffs
+- prompt: "Need the materials for swapping out a consumer unit and adding two circuits in a small shop, with a little spare included so I'm not short on the day."
+  expect: preparing-material-takeoffs
+- prompt: "Quote needed for two outdoor sockets."
+  expect: writing-customer-quotes
+- prompt: "My quotes are just a number and a bunch of hours, and people keep asking what is actually covered. Make this one read properly, with what's in, what's out, how long it takes and how long the price stands."
+  expect: writing-customer-quotes
+- prompt: "Crew starts at 7 tomorrow working next to live boards. Write me a five minute toolbox talk I can read out on site."
+  expect: writing-job-safety-briefings
+- prompt: "Two lads are going onto a warehouse roof on Thursday. Give me a proper risk assessment covering the height work, the open edges and what we do if the weather turns."
+  expect: writing-job-safety-briefings
+- prompt: "We're moving to new rooms in March and every patient needs telling. Draft it for text, email and letter."
+  expect: drafting-patient-communications
+- prompt: "People keep arriving for their blood tests having had breakfast. I want a short reminder we can send the night before that doesn't sound like a telling off."
+  expect: drafting-patient-communications
+- prompt: "Patient doesn't understand her bill. Help."
+  expect: explaining-billing-statements
+- prompt: "Someone emailed to ask why their insurer paid less than the amount charged and they're now owing the rest. Write a reply they'll actually understand, and tell me what they should be asking the insurer."
+  expect: explaining-billing-statements
+- prompt: "The insurer won't even look at the referral until pre-approval is in. Pull a cover letter together from the notes the specialist sent over."
+  expect: preparing-prior-authorisation-letters
+- prompt: "The payer has a checklist of documents they require for this funding request. Tell me what we've already got and what's still missing before I submit it."
+  expect: preparing-prior-authorisation-letters
+- prompt: "New receptionist starts Monday and I need her to know exactly what to do when someone rings saying they can't breathe."
+  expect: writing-front-desk-procedures
+- prompt: "Write up how check-in should work at our clinic, including the walk-in with no appointment and what we do when someone simply doesn't turn up."
+  expect: writing-front-desk-procedures
+- prompt: "Pulled three months of card statements and need them coded before the accountant chases me. Here's my list of accounts."
+  expect: categorising-transactions
+- prompt: "I think personal spending has leaked into the business account. Go through these lines and flag anything that shouldn't get posted, plus anything that looks like it's been entered twice."
+  expect: categorising-transactions
+- prompt: "Month end is chaos, everyone does it their own way. Give me a checklist with who does what and by when."
+  expect: preparing-month-end-close-checklists
+- prompt: "I took over the close from someone who left and there's no written order to any of it. Build me a day by day rundown with the reconciliations and accruals, and a place for the reviewer to sign off."
+  expect: preparing-month-end-close-checklists
+- prompt: "Bank rec won't balance. Help."
+  expect: reconciling-bank-accounts
+- prompt: "Match the ledger against the statement for me, list what's still unmatched, and flag anything that looks like a duplicate, a transposition slip or a bank fee we never recorded."
+  expect: reconciling-bank-accounts
+- prompt: "I need a formula that returns a total from another sheet when the reference numbers match. Mine keeps pulling the wrong row."
+  expect: writing-spreadsheet-formulas
+- prompt: "How do I total the hours per person per week out of this sheet? The dates and names are all over the place and my sums keep coming out wrong."
+  expect: writing-spreadsheet-formulas
+- prompt: "Staff survey questions sound leading. Fix them."
+  expect: designing-survey-questionnaires
+- prompt: "We want to find out why people stop coming to our classes, and my draft keeps asking loaded questions in the wrong order. Rewrite it with a proper scale, and add the bit about consent at the end."
+  expect: designing-survey-questionnaires

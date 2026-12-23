@@ -1,0 +1,68 @@
+- prompt: "One of my team keeps turning up late and the others have started mentioning it. I need to say something without it blowing up."
+  expect: giving-difficult-feedback
+- prompt: "How do I tell someone their deck was confusing? I don't want to crush them, but I can't put them in front of clients like that."
+  expect: giving-difficult-feedback
+- prompt: "I've got a catch-up with someone tomorrow and I've forgotten what we last talked about. Help me pull a few things together."
+  expect: preparing-one-on-one-meetings
+- prompt: "New starter on Monday. What do I actually ask them?"
+  expect: preparing-one-on-one-meetings
+- prompt: "Appraisal season. I've got a year of scribbled notes in my notebook and I have to write something up for one of my people."
+  expect: writing-performance-reviews
+- prompt: "I need to rate someone who's done fine but never impressed anyone. How do I write that so it doesn't sound made up?"
+  expect: writing-performance-reviews
+- prompt: "Thursday's design review and the marketing director is going to ask why we ignored his idea. I need to be ready."
+  expect: presenting-design-rationale
+- prompt: "I'm walking the product lead through the new checkout screens and I know he'll just say he prefers the old ones. Help me talk him through my reasoning."
+  expect: presenting-design-rationale
+- prompt: "A classmate sent me their poster layout and asked for notes. I don't want to be harsh but I want to be useful."
+  expect: running-design-critiques
+- prompt: "Something's off with this app screen and I can't put my finger on it. Tell me what's wrong."
+  expect: running-design-critiques
+- prompt: "The client just said they want something fresh for their sale and then hung up. I need to pin down what we're actually making before I start sketching."
+  expect: writing-creative-briefs
+- prompt: "A freelance illustrator starts next week and I've never written a brief in my life. What belongs in it?"
+  expect: writing-creative-briefs
+- prompt: "The error box in our app just says 'something went wrong' and people keep emailing support about it. Can you rewrite it?"
+  expect: writing-interface-microcopy
+- prompt: "Need better wording for the buttons on the signup flow. Three words max each, please."
+  expect: writing-interface-microcopy
+- prompt: "Here's the first chapter of my report. It rambles. Tighten it up but keep it sounding like me."
+  expect: editing-for-clarity
+- prompt: "This paragraph is 120 words and says almost nothing. Cut it down without adding anything new."
+  expect: editing-for-clarity
+- prompt: "I want to write about offices calling people back in, but all I have is a title. Where do I even start?"
+  expect: outlining-articles
+- prompt: "Give me a few angles for a post on why small businesses keep losing track of their paperwork."
+  expect: outlining-articles
+- prompt: "We recorded a 40 minute webinar last week and I need stuff to post for the rest of the month out of it."
+  expect: repurposing-content-across-channels
+- prompt: "Turn my blog post about bad hiring decisions into a couple of LinkedIn updates and something short for the newsletter."
+  expect: repurposing-content-across-channels
+- prompt: "This worksheet is way above my Year 5s. Make it readable for the ones who struggle without dumbing down the science."
+  expect: adapting-texts-for-reading-levels
+- prompt: "I need the same passage written two ways: one for confident readers and one for kids still building up."
+  expect: adapting-texts-for-reading-levels
+- prompt: "I mark the same essay task four times a year and every year I grade it differently. I want a proper marking grid."
+  expect: creating-assessment-rubrics
+- prompt: "Building a rubric for a group presentation, including how to score the ones who just rode along."
+  expect: creating-assessment-rubrics
+- prompt: "45 minutes on fractions tomorrow, mixed ability class, and half of them will finish in ten minutes. Plan it for me."
+  expect: planning-differentiated-lessons
+- prompt: "I need a lesson outline on photosynthesis for a class where three students have additional support needs."
+  expect: planning-differentiated-lessons
+- prompt: "A parent emailed me furious about their child's mark and I need to reply without making it worse."
+  expect: writing-parent-communications
+- prompt: "I want to tell families about the trip next month: the cost, the deadline and what to pack. Can you draft it?"
+  expect: writing-parent-communications
+- prompt: "Ten water cycle questions and a key."
+  expect: writing-quiz-questions
+- prompt: "My practice test is all easy recall. I want a couple of questions that actually make them think."
+  expect: writing-quiz-questions
+- prompt: "Four exams in three weeks and I work weekends. Build me a schedule that's actually doable."
+  expect: making-exam-study-plans
+- prompt: "Finals are coming and I've barely started. Where do I put my hours first?"
+  expect: making-exam-study-plans
+- prompt: "Quiz me on my chapter 6 notes, one question at a time, and don't hand me the answer straight away."
+  expect: practising-with-self-test-questions
+- prompt: "Ask me things from my slides so I can see what I've actually remembered before Friday's test."
+  expect: practising-with-self-test-questions

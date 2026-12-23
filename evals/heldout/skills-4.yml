@@ -1,68 +1,118 @@
-- prompt: "Car shudders when I brake. What's wrong?"
-  expect: diagnosing-vehicle-symptoms
-- prompt: "The van has been hard to start on cold mornings and it idles rough once it does. I don't want to start throwing parts at it, so give me the order you'd actually test things in."
-  expect: diagnosing-vehicle-symptoms
-- prompt: "Gearbox is gone. What do I say?"
-  expect: explaining-repairs-to-customers
-- prompt: "The customer rings back at three about the inspection results and I need to explain why the bill is close to double the estimate. Make it sound honest and calm, not like I'm upselling them."
-  expect: explaining-repairs-to-customers
-- prompt: "Got a P0171. What's my first test?"
-  expect: interpreting-diagnostic-trouble-codes
-- prompt: "Here's the freeze frame off my scanner: a P0300 with fuel trims way off at idle, and it only misfires once the engine is warm. What could actually set that, and which check do I run first?"
-  expect: interpreting-diagnostic-trouble-codes
-- prompt: "Got a pile of scribbled notes from yesterday and the repair order has to be written up before I go home."
-  expect: writing-repair-orders
-- prompt: "The warranty people want a proper story of what we found and what we did on this job. Turn my shorthand into something they'll accept instead of kicking it back."
-  expect: writing-repair-orders
-- prompt: "Customer's RCD keeps tripping every few hours and I can't see anything wrong on that circuit. What's my safe order of tests?"
-  expect: planning-electrical-troubleshooting
-- prompt: "Lights on the ground floor dim every time the fridge kicks in. Before I start pulling fittings off the ceiling, what do I want to isolate and measure first?"
-  expect: planning-electrical-troubleshooting
-- prompt: "Rewiring a three bedroom house next week and I keep forgetting stuff. Build me a shopping list so I'm not making a second run to the wholesaler."
-  expect: preparing-material-takeoffs
-- prompt: "Need the materials for swapping out a consumer unit and adding two circuits in a small shop, with a little spare included so I'm not short on the day."
-  expect: preparing-material-takeoffs
-- prompt: "Quote needed for two outdoor sockets."
-  expect: writing-customer-quotes
-- prompt: "My quotes are just a number and a bunch of hours, and people keep asking what is actually covered. Make this one read properly, with what's in, what's out, how long it takes and how long the price stands."
-  expect: writing-customer-quotes
-- prompt: "Crew starts at 7 tomorrow working next to live boards. Write me a five minute toolbox talk I can read out on site."
-  expect: writing-job-safety-briefings
-- prompt: "Two lads are going onto a warehouse roof on Thursday. Give me a proper risk assessment covering the height work, the open edges and what we do if the weather turns."
-  expect: writing-job-safety-briefings
-- prompt: "We're moving to new rooms in March and every patient needs telling. Draft it for text, email and letter."
-  expect: drafting-patient-communications
-- prompt: "People keep arriving for their blood tests having had breakfast. I want a short reminder we can send the night before that doesn't sound like a telling off."
-  expect: drafting-patient-communications
-- prompt: "Patient doesn't understand her bill. Help."
+- prompt: "Why does the patient owe 240?"
   expect: explaining-billing-statements
-- prompt: "Someone emailed to ask why their insurer paid less than the amount charged and they're now owing the rest. Write a reply they'll actually understand, and tell me what they should be asking the insurer."
+- prompt: "A patient is confused by the adjustment line on her statement, how do I explain it?"
   expect: explaining-billing-statements
-- prompt: "The insurer won't even look at the referral until pre-approval is in. Pull a cover letter together from the notes the specialist sent over."
+- prompt: "I work at the front desk and a patient phoned upset because insurance paid only part of her visit and she still has a balance. I will paste the itemised statement. I need a plain language explanation of each line, how the balance was worked out and what she should ask her insurer."
+  expect: explaining-billing-statements
+- prompt: "Prior auth cover letter for an MRI"
   expect: preparing-prior-authorisation-letters
-- prompt: "The payer has a checklist of documents they require for this funding request. Tell me what we've already got and what's still missing before I submit it."
+- prompt: "I need to put together a referral letter for the doctor to sign, what is missing?"
   expect: preparing-prior-authorisation-letters
-- prompt: "New receptionist starts Monday and I need her to know exactly what to do when someone rings saying they can't breathe."
+- prompt: "The doctor gave me notes on a patient needing a specialist referral and a funding approval for a procedure. I have the diagnosis and history but not sure what the insurer needs. Draft the cover letter for the clinician to review, list what the payer requires and tell me what is still missing."
+  expect: preparing-prior-authorisation-letters
+- prompt: "Write our reception phone script"
   expect: writing-front-desk-procedures
-- prompt: "Write up how check-in should work at our clinic, including the walk-in with no appointment and what we do when someone simply doesn't turn up."
+- prompt: "We need a no-show procedure for our physio clinic front desk."
   expect: writing-front-desk-procedures
-- prompt: "Pulled three months of card statements and need them coded before the accountant chases me. Here's my list of accounts."
+- prompt: "I manage a small medical practice and we have no written process for new patient registration or what reception says when someone calls with chest pain. Write procedures for check in, cancellations and call handling that hand clinical questions to the nurses."
+  expect: writing-front-desk-procedures
+- prompt: "Categorise my bank export"
   expect: categorising-transactions
-- prompt: "I think personal spending has leaked into the business account. Go through these lines and flag anything that shouldn't get posted, plus anything that looks like it's been entered twice."
+- prompt: "Here is my credit card statement CSV and my account list, can you code each line?"
   expect: categorising-transactions
-- prompt: "Month end is chaos, everyone does it their own way. Give me a checklist with who does what and by when."
+- prompt: "I run a small design studio. I will paste 80 transactions from my business bank and my chart of accounts. Match each to an account with how sure you are, and flag anything that looks personal, a duplicate, a transfer between accounts or a big purchase that might be an asset."
+  expect: categorising-transactions
+- prompt: "Month end close checklist please"
   expect: preparing-month-end-close-checklists
-- prompt: "I took over the close from someone who left and there's no written order to any of it. Build me a day by day rundown with the reconciliations and accruals, and a place for the reviewer to sign off."
+- prompt: "Our close takes ten days and is chaotic, can you make a schedule by working day?"
   expect: preparing-month-end-close-checklists
-- prompt: "Bank rec won't balance. Help."
+- prompt: "I do the books for a small wholesale company and the owner wants a repeatable monthly routine. List the tasks, who does each, when they are due, what needs to be done first, what proof to keep and what the reviewer signs off at the end."
+  expect: preparing-month-end-close-checklists
+- prompt: "My books do not match the bank"
   expect: reconciling-bank-accounts
-- prompt: "Match the ledger against the statement for me, list what's still unmatched, and flag anything that looks like a duplicate, a transposition slip or a bank fee we never recorded."
+- prompt: "Ledger shows 14,320 but the bank statement says 13,980, how do I find the difference?"
   expect: reconciling-bank-accounts
-- prompt: "I need a formula that returns a total from another sheet when the reference numbers match. Mine keeps pulling the wrong row."
+- prompt: "I am trying to reconcile the March bank account. There is a 340 gap I cannot explain. I have the ledger list and the statement list. Help me match them, separate cheques not yet cleared from real errors, and spot any duplicates or bank fees I did not record."
+  expect: reconciling-bank-accounts
+- prompt: "Formula to sum by month in Sheets"
   expect: writing-spreadsheet-formulas
-- prompt: "How do I total the hours per person per week out of this sheet? The dates and names are all over the place and my sums keep coming out wrong."
+- prompt: "I need a formula to put invoices into 30, 60 and 90 day ageing buckets."
   expect: writing-spreadsheet-formulas
-- prompt: "Staff survey questions sound leading. Fix them."
+- prompt: "My column of dates is stored as text and my sums come out as zero. I also need to add up amounts where the customer is 'Acme' and the date falls in a given month. Give me the formulas for Excel, tell me what could go wrong, and I use semicolons as separators."
+  expect: writing-spreadsheet-formulas
+- prompt: "Write a satisfaction survey"
   expect: designing-survey-questionnaires
-- prompt: "We want to find out why people stop coming to our classes, and my draft keeps asking loaded questions in the wrong order. Rewrite it with a proper scale, and add the bit about consent at the end."
+- prompt: "Can you check my survey questions for leading wording?"
   expect: designing-survey-questionnaires
+- prompt: "I am evaluating a community literacy programme and need a questionnaire for parents about whether it helped their children. I have three research questions. Draft the questions with sensible answer scales, put them in a good order, plan a small pilot and add text on consent and data protection."
+  expect: designing-survey-questionnaires
+- prompt: "Plan the stats before I get my data"
+  expect: planning-data-analysis
+- prompt: "Which test should I use to compare two groups with a skewed outcome?"
+  expect: planning-data-analysis
+- prompt: "I am starting a trial of a sleep intervention, 120 participants, outcome measured at baseline and 8 weeks. Before any data comes in I need to write the analysis section for my protocol: hypotheses, cleaning rules, handling dropouts, multiple outcomes and what would change my conclusions."
+  expect: planning-data-analysis
+- prompt: "Help me answer reviewer comments"
+  expect: responding-to-peer-review
+- prompt: "I got three reviews back on my paper and need a response letter."
+  expect: responding-to-peer-review
+- prompt: "Reviewer 2 says my sample is too small and wants a new robustness check, and Reviewer 1 wants me to reframe the intro, which I disagree with. I will paste all comments. Organise them into a point by point reply, show what I changed and where, and help me push back politely with evidence."
+  expect: responding-to-peer-review
+- prompt: "Help me structure my lit review"
+  expect: structuring-literature-reviews
+- prompt: "What search terms and inclusion criteria should I use for a review on remote work and wellbeing?"
+  expect: structuring-literature-reviews
+- prompt: "I am a masters student with 45 papers saved on teacher burnout and I do not know how to organise them. Help me make a table to compare them, group them into themes and find what is missing, and please do not invent any references."
+  expect: structuring-literature-reviews
+- prompt: "Design a REST API for bookings"
+  expect: api-and-interface-design
+- prompt: "How should I define the contract between my React app and the backend?"
+  expect: api-and-interface-design
+- prompt: "We are about to expose our internal order service to partners and I worry about breaking them later. Help me design the endpoints, error format, pagination and versioning so we can add things without breaking clients."
+  expect: api-and-interface-design
+- prompt: "Review our system architecture"
+  expect: architecture-designer
+- prompt: "Should we split reads and writes in our platform, write me an ADR for the decision?"
+  expect: architecture-designer
+- prompt: "We are a team of eight building an online marketplace expected to grow tenfold this year. I need a high level architecture with the main components, a comparison of two technology choices and a decision record I can share with the CTO, covering how it scales."
+  expect: architecture-designer
+- prompt: "I want tests and linting to block merges and auto deploy on main."
+  expect: ci-cd-and-automation
+- prompt: "Our team deploys by hand every Friday and sometimes forgets to run the tests. I want a pipeline that builds, runs the test suite, fails the merge on problems and then ships to staging automatically, with a safe way to roll out to production."
+  expect: ci-cd-and-automation
+- prompt: "Cut our AWS bill"
+  expect: cloud-architect
+- prompt: "We want to move our data centre apps to Azure, can you plan the migration?"
+  expect: cloud-architect
+- prompt: "Our startup runs everything in one region of AWS and a customer is asking about disaster recovery. We spend about 9k a month. Design a setup that survives a region failure, show where we can save money and tell me how it lines up with the cloud well-architected pillars."
+  expect: cloud-architect
+- prompt: "Our MySQL queries are slow at peak"
+  expect: database-optimizer
+- prompt: "How should I partition a 500 million row orders table?"
+  expect: database-optimizer
+- prompt: "Our reporting query on MySQL takes 40 seconds and sometimes blocks writers during the day. I have the table definitions and slow log. Look at the plan, suggest indexes or rewrites and tell me about the locking problem."
+  expect: database-optimizer
+- prompt: "Why does this throw a TypeError?"
+  expect: debugging-and-error-recovery
+- prompt: "This test started failing after my last commit, here is the diff, what broke?"
+  expect: debugging-and-error-recovery
+- prompt: "I pasted a short function and the traceback below. It says 'NoneType has no attribute get' on line 12 and I think it is obvious but cannot see why. Name the actual cause, give me the smallest fix and tell me how to confirm it worked."
+  expect: debugging-and-error-recovery
+- prompt: "Retire our v1 API"
+  expect: deprecation-and-migration
+- prompt: "How do I rename a database column in production without downtime?"
+  expect: deprecation-and-migration
+- prompt: "We have an old reporting service nobody likes but a few customers still rely on. I need to decide whether to keep maintaining it or shut it down, and if we sunset it, how to move users to the new one without angering them."
+  expect: deprecation-and-migration
+- prompt: "Write a Dockerfile for my Node app"
+  expect: devops-engineer
+- prompt: "Containerise this service and give me a Kubernetes deployment with a Helm chart."
+  expect: devops-engineer
+- prompt: "Production alerted at 3am because a pod keeps restarting and nobody knows the runbook. I need a deployment setup using Terraform for the infrastructure, GitHub Actions to release, and a short on-call guide for when it goes wrong."
+  expect: devops-engineer
+- prompt: "Write an ADR for choosing Postgres"
+  expect: documentation-and-adrs
+- prompt: "Our README is out of date, how do I stop docs drifting from the code?"
+  expect: documentation-and-adrs
+- prompt: "We changed how authentication works three sprints ago and now I think half the module docs lie. Help me find which docs are still accurate and record the reasoning behind the change so the next engineer understands why we did it."
+  expect: documentation-and-adrs

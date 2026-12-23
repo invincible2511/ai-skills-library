@@ -1,68 +1,106 @@
-- prompt: "I asked a chatbot how much a small wedding costs and it gave me a whole list of numbers. How do I know which of that is real?"
+- prompt: "Can you check this summary my assistant wrote for made-up facts before I send it to my boss?"
   expect: checking-ai-output
-- prompt: "My uncle forwarded me an AI-written piece about a new diet and it references studies. Can you go through it and tell me what I should double check before I believe any of it?"
+- prompt: "I asked a chatbot about tenant rights and got a confident answer with a few court case names and a deadline of 14 days. I do not want to quote something invented to my landlord. Which parts should I double check and how?"
   expect: checking-ai-output
-- prompt: "I have to tell a freelancer we're not going to keep working together and I don't want to sound harsh. Can you write the email?"
+- prompt: "Help me say no to a client"
   expect: drafting-difficult-emails
-- prompt: "Our supplier shipped the wrong order for the third time. I want to write to them without sounding angry but I need it fixed by Friday."
+- prompt: "I need to email my manager that the Friday deadline is not realistic and ask for two more weeks."
   expect: drafting-difficult-emails
-- prompt: "Should I take the contract role that pays more but has no sick leave, or stay where I am? I keep going back and forth."
+- prompt: "My supplier has ignored three messages about a delivery that is now ten days late and I am getting nervous. I want a firm but friendly note that asks for a firm date, and maybe a softer version too in case they are touchy."
+  expect: drafting-difficult-emails
+- prompt: "I cannot decide whether to buy a used car or keep leasing, can you lay out how to think about it?"
   expect: making-decisions-with-tradeoffs
-- prompt: "I'm choosing between three laptops for work and I have no idea how to compare them fairly. Can you help me lay out the trade-offs?"
+- prompt: "I have two flats I can rent, one is cheaper but a 50 minute commute, the other is close to work but small and loud. I keep going round in circles, so help me weigh money, sleep, and how easy it is to leave the lease, and tell me what facts would tip it."
   expect: making-decisions-with-tradeoffs
-- prompt: "Here's everything I need to do next week plus my daughter's appointments and two training days. It's far more than fits. Help me plan it."
+- prompt: "I have fifteen tasks, three meetings and school pickups, so what should I do on which day?"
   expect: planning-a-realistic-week
-- prompt: "I've got 12 things on my list and only three free days. What should I actually focus on?"
+- prompt: "I just came back from three weeks off and my inbox is a disaster. I have a client report due Thursday, a dentist visit Tuesday afternoon, and I am usually flat after 3pm. Help me work out what to do first and what to quietly drop."
   expect: planning-a-realistic-week
-- prompt: "This planning application notice runs to 40 pages and I only need the key points before I object. Can you break it down?"
+- prompt: "Summarise this 40 page report"
   expect: summarising-long-documents
-- prompt: "I have to read this entire policy document before a meeting tomorrow morning and there's no way I'll manage it. Give me the short version with what I'm supposed to do."
+- prompt: "Here is a long email chain about the office move, who is doing what and what is still undecided?"
   expect: summarising-long-documents
-- prompt: "My script works fine on my laptop but crashes on the server with a segmentation fault. Where do I even start?"
+- prompt: "I pasted the transcript of our two hour board meeting. I missed it and need to know what was decided, who agreed to do what by when, and which questions were left hanging, without you adding anything that was not said."
+  expect: summarising-long-documents
+- prompt: "My service worked fine yesterday and since the deploy it returns empty lists, how do I find out why?"
   expect: debugging-systematically
-- prompt: "We bumped the library version yesterday and now the app throws a null pointer error on the login screen. It worked the day before."
+- prompt: "Our nightly job started hanging about once in five runs after we upgraded the database driver. There is no stack trace, just a timeout in the log. I want to narrow it down properly instead of changing random things, so walk me through it."
   expect: debugging-systematically
-- prompt: "I've just joined a new team and nobody's back until next week. What does this file actually do?"
+- prompt: "I inherited this payments module with no comments and I need to understand it before touching it."
   expect: explaining-unfamiliar-code
-- prompt: "I inherited this module and I have to change it without breaking anything. Walk me through how it works and what's risky."
+- prompt: "I just joined a team and was told to fix something in a 600 line file nobody wrote documentation for. I will paste it below. Tell me what it is for, what it reads and writes, where it could bite me, and what I should ask the person who left."
   expect: explaining-unfamiliar-code
-- prompt: "Here's the diff for my pull request, can you look it over before I ask a teammate?"
+- prompt: "Review my pull request please"
   expect: reviewing-code-changes
-- prompt: "My colleague is away and I'm the only one who can approve this change. Give it a proper once-over."
+- prompt: "Can you look over this diff and tell me if it is safe to merge?"
   expect: reviewing-code-changes
-- prompt: "We had the site down for 40 minutes last night. I've got the alert times and the chat log, help me write it up for tomorrow's review."
+- prompt: "Here is a patch that adds password reset by email to our app. A colleague approved it quickly but I am uneasy. Look for bugs, missing tests and anything risky, and rank what you find so I know what must be fixed before merge."
+  expect: reviewing-code-changes
+- prompt: "Write up our outage report"
   expect: writing-incident-postmortems
-- prompt: "I need to put together the write-up of yesterday's payment outage. I don't want it to sound like we're blaming anyone."
+- prompt: "We had a four hour outage last night and I need a blameless write up from these notes."
   expect: writing-incident-postmortems
-- prompt: "I want to write up a proposal for adding a caching layer before I start coding. Can you help me structure it?"
+- prompt: "Our checkout was down for 47 minutes after a config change went out on Tuesday. I have the slack log, the alert times and a few notes from the on-call. Turn it into a review document with what happened, why, and follow-up tasks with owners that will actually get done."
+  expect: writing-incident-postmortems
+- prompt: "Draft an RFC for our new queue"
   expect: writing-technical-design-docs
-- prompt: "The team asked me for a short design doc on how we'd move file uploads to a separate service. I don't know what sections they expect."
+- prompt: "I need a design doc comparing two ways to add real-time notifications to our app."
   expect: writing-technical-design-docs
-- prompt: "We've got a new settings page with no test cases for it. I'd rather just poke around for an hour, but I want it to be structured."
+- prompt: "We want to move user sessions out of the monolith into their own store and I have to get my team to agree before I build anything. Write me a proposal covering the options, which one I pick, how we roll it out and roll back, and what is still unknown."
+  expect: writing-technical-design-docs
+- prompt: "Plan a bug bash for Friday"
   expect: planning-exploratory-testing-sessions
-- prompt: "I'm running a bug bash with three testers on Friday. Can you help me plan how we'll use the time and what we'll look for?"
+- prompt: "We shipped a new checkout flow with barely any spec, how do I test it without scripts?"
   expect: planning-exploratory-testing-sessions
-- prompt: "The checkout button sometimes does nothing on mobile. I have a screen recording but no idea how to write this up properly."
+- prompt: "I am a tester and the team just handed me a risky release with a vague description. I have about 90 minutes per session over two days. Give me focused missions to run, ideas of what to poke at, a way to record notes, and questions for the debrief."
+  expect: planning-exploratory-testing-sessions
+- prompt: "The export button sometimes gives a blank file, can you write that up so a developer can reproduce it?"
   expect: writing-bug-reports
-- prompt: "Here are my messy notes from testing this morning, can you turn them into a ticket the developers won't just send back to me?"
+- prompt: "Our support person sent me this message: 'app is broken again, my invoices vanished after I changed the language, attached screenshot'. I need to log a proper ticket in Jira with steps, what should have happened, what did, and how bad it is."
   expect: writing-bug-reports
-- prompt: "This user story only says that a user can reset their password, with almost no acceptance criteria. What should we actually test?"
+- prompt: "Here is a story: as a user I can reset my password by email, what should I test?"
   expect: writing-test-cases-from-user-stories
-- prompt: "I need a checklist of test scenarios for the new invoice upload feature before sprint review."
+- prompt: "I have a ticket that says users can upload a profile photo, max 5MB, jpg or png only, and admins can remove photos. The acceptance criteria are thin. Give me a prioritised table of cases with steps and expected results, and list what I should ask the product owner before testing."
   expect: writing-test-cases-from-user-stories
-- prompt: "I'm meeting five customers next week about their billing problems and I don't want to waste their time. How should I prepare?"
+- prompt: "Questions for customer discovery calls"
   expect: planning-user-interviews
-- prompt: "Can you look at these interview questions I wrote and tell me if they're nudging people toward the answer I already want?"
+- prompt: "I am a founder about to talk to ten freelancers about invoicing, what should I ask them?"
   expect: planning-user-interviews
-- prompt: "We've got about 60 tickets and ideas piled up and room for only 8 this sprint. How do we choose?"
+- prompt: "I am a designer starting research for a meal planning app and I have never run interviews. Help me write a guide and a few screener questions, and tell me whether my draft questions like 'would you use an app that does X?' are any good."
+  expect: planning-user-interviews
+- prompt: "Rank our feature requests"
   expect: prioritising-the-backlog
-- prompt: "I need to explain to the founders why half the feature requests aren't getting built this quarter. Can you help me sort the list?"
+- prompt: "We have 40 items in the backlog and room for 8 next quarter, how do we pick?"
   expect: prioritising-the-backlog
-- prompt: "I've exported 400 app reviews and support chats into a spreadsheet. What are people actually complaining about?"
+- prompt: "I run a small SaaS and the sales team, support and the CEO all want different things built. I have a list of about 25 ideas with rough effort guesses. Help me score them, show how confident we are, draw the line for the quarter, and word the no for the ones we are dropping."
+  expect: prioritising-the-backlog
+- prompt: "Find themes in these survey comments"
   expect: synthesising-customer-feedback
-- prompt: "We ran a survey and got pages of comments. I need the main themes with a few real quotes I can drop into a deck."
+- prompt: "I have 200 app store reviews, what are people actually complaining about?"
   expect: synthesising-customer-feedback
-- prompt: "The boss just says we need a referral feature and nothing else. I have to turn that into something the team can build."
+- prompt: "I exported three months of support tickets and some interview notes into one sheet. I need to know the main problems customers have, how many people mention each, a couple of real quotes per theme, and the difference between what they ask for and what they really need."
+  expect: synthesising-customer-feedback
+- prompt: "Write a one page PRD"
   expect: writing-product-requirements
-- prompt: "I need a one-page spec for the new notification settings screen so design and engineering stop asking me clarifying questions."
+- prompt: "Our CEO wants a way for customers to share reports, can you turn that into a proper spec?"
   expect: writing-product-requirements
+- prompt: "Sales keeps asking for a customer-facing dashboard, but all I have is a Slack thread and a hunch. I need a short requirements document before design starts, with who it is for, what we will not do, how we will know it worked, and the open questions."
+  expect: writing-product-requirements
+- prompt: "How do I tell someone their work is slipping?"
+  expect: giving-difficult-feedback
+- prompt: "One of my team keeps missing deadlines and I need to talk to them this week, what should I say?"
+  expect: giving-difficult-feedback
+- prompt: "A senior colleague of mine has been dismissive in meetings and two people have quietly told me they dread presenting. I am nervous he will get defensive. Help me plan the opening line, what to say about the effect, and how to handle pushback."
+  expect: giving-difficult-feedback
+- prompt: "Agenda for my 1:1 tomorrow"
+  expect: preparing-one-on-one-meetings
+- prompt: "I manage a new hire starting Monday, what should I ask in our first one to one?"
+  expect: preparing-one-on-one-meetings
+- prompt: "I have a weekly catch up with a developer who has seemed flat for a few weeks. I have scribbled notes from last time, including a promise to look at her workload. Help me build an agenda that lets her lead, and a simple template to track what we agree."
+  expect: preparing-one-on-one-meetings
+- prompt: "Write a performance review for my report"
+  expect: writing-performance-reviews
+- prompt: "Help me write the half-year appraisal for Sam from my bullet points."
+  expect: writing-performance-reviews
+- prompt: "It is review season and I have rough notes on one of my analysts: she shipped the pricing model, was late on two reports and mentors the juniors. I want a fair written review with real examples, goals for next year, and a check that I am not being biased or vague."
+  expect: writing-performance-reviews
