@@ -52,9 +52,9 @@ def readme_skills_block(roles: list[dict], grouped: dict) -> str:
     lines = ["| Role | Skills |", "|------|--------|"]
     for role in roles:
         links = ", ".join(
-            f"[{s.title}](skills/{role['id']}/{s.folder}/SKILL.md)" for s in grouped.get(role["id"], [])
+            f"[{md_escape_cell(s.title)}](skills/{role['id']}/{s.folder}/SKILL.md)" for s in grouped.get(role["id"], [])
         )
-        lines.append(f"| [{role['title']}](skills/{role['id']}/README.md) | {links} |")
+        lines.append(f"| [{md_escape_cell(role['title'])}](skills/{role['id']}/README.md) | {links} |")
     return "\n".join(lines)
 
 
