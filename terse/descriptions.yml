@@ -1,28 +1,28 @@
 # Terse descriptions: shorter forms of each skill's description, for tools that list every skill.
 # `source` is the first 12 hex digits of the SHA-256 of the description it was written from; the validator
 # fails when a description changes and its terse form has not been reviewed. `use` records the A/B result
-# (decision D9 in Titrate): terse is used only where it was at least as accurate as plain.
+# (Titrate's tools/ab_terse.py): terse only where it was at least as accurate as plain, plain until then.
 
 - skill: checking-ai-output
   source: "c8b15f259659"
   terse: "Checks an AI or other assistant's answer, article or report for unverified claims and hallucinations, giving a verification checklist and marked-up revision."
-  use: terse
+  use: plain
 - skill: drafting-difficult-emails
   source: "961c0e99e7c4"
   terse: "Drafts hard emails and messages like saying no, chasing replies, apologising or bad news, offering two tone variants with subject lines."
-  use: terse
+  use: plain
 - skill: making-decisions-with-tradeoffs
   source: "5fece37134c4"
   terse: "Breaks a decision into weighted options, risks, reversibility and changeable facts without deciding for the user, supporting personal, financial or medical judgement."
-  use: terse
+  use: plain
 - skill: planning-a-realistic-week
   source: "a2101196bd7f"
   terse: "Turns a messy task list, commitments and energy limits into a prioritised week plan with time blocks, buffers and a Friday review."
-  use: terse
+  use: plain
 - skill: summarising-long-documents
   source: "a9400a2ea6be"
   terse: "Condenses a long document, report or thread into key points, decisions, owned action items and open questions, flagging what was left out."
-  use: terse
+  use: plain
 - skill: debugging-systematically
   source: "5608a958327d"
   terse: "Guides a developer through reproducing, hypothesising, testing and narrowing an error or odd behaviour to a confirmed root cause, instead of guessing fixes."
@@ -30,87 +30,87 @@
 - skill: explaining-unfamiliar-code
   source: "971654e489aa"
   terse: "Explains unfamiliar code to a newcomer, covering purpose, inputs, outputs, control flow, side effects, assumptions and risks, plus questions to ask its author."
-  use: terse
+  use: plain
 - skill: reviewing-code-changes
   source: "89304200382b"
   terse: "Reviews a diff, patch or pull request for correctness, edge cases, security, error handling, tests and readability, ranking findings by severity."
-  use: terse
+  use: plain
 - skill: writing-incident-postmortems
   source: "a57b236dc80c"
   terse: "Turns incident timelines, logs and notes into a blameless postmortem with impact, root cause, contributing factors and owned action items."
-  use: terse
+  use: plain
 - skill: writing-technical-design-docs
   source: "9852dc6be94f"
   terse: "Turns a feature idea into an engineering design doc or RFC with goals, options, trade-offs, chosen approach, rollout and risks."
-  use: terse
+  use: plain
 - skill: planning-exploratory-testing-sessions
   source: "ba403244ba27"
   terse: "Plans timeboxed exploratory testing sessions for a tester, with charters, heuristics, test ideas, notes templates and debrief questions."
-  use: terse
+  use: plain
 - skill: writing-bug-reports
   source: "6bb6319c674a"
   terse: "Turns rough defect notes into a reproducible bug report with steps, expected and actual results and severity, so a developer needs no follow-up."
-  use: terse
+  use: plain
 - skill: writing-test-cases-from-user-stories
   source: "19f1eeb2bea9"
   terse: "Turns a user story and acceptance criteria into a prioritised test case table with preconditions, steps and expected results."
-  use: terse
+  use: plain
 - skill: planning-user-interviews
   source: "00c2d751d14c"
   terse: "Writes a user interview plan and discussion guide with learning goals, screener, open past-behaviour questions, probes and consent notes."
-  use: terse
+  use: plain
 - skill: prioritising-the-backlog
   source: "494330519388"
   terse: "Scores backlog items with RICE or value versus effort, records confidence and assumptions, and produces a ranked list with a cut line."
-  use: terse
+  use: plain
 - skill: synthesising-customer-feedback
   source: "e92209eb6385"
   terse: "Clusters raw customer feedback such as tickets, interviews or reviews into themes with counts, quotes, segments and severity, separating requests from underlying problems."
-  use: terse
+  use: plain
 - skill: writing-product-requirements
   source: "623206eaa71a"
   terse: "Drafts a one-page product requirements document with evidence, users, goals, scope, prioritised requirements, success metrics, non-goals, risks and open questions."
-  use: terse
+  use: plain
 - skill: giving-difficult-feedback
   source: "b2b822f9ad29"
   terse: "Prepares a difficult feedback conversation using situation, behaviour and impact, with a request, likely reactions and follow-up; sends misconduct, legal and health matters to HR."
-  use: terse
+  use: plain
 - skill: preparing-one-on-one-meetings
   source: "fd57aaacb7f5"
   terse: "Prepares a one-to-one agenda from prior notes, covering the report's topics first then wins, blockers, growth, feedback and follow-ups."
-  use: terse
+  use: plain
 - skill: writing-performance-reviews
   source: "f65ba6621ce6"
   terse: "Drafts an evidence-based performance review with specific examples, impact, strengths, growth areas, goals and a bias check for a direct report."
-  use: terse
+  use: plain
 - skill: presenting-design-rationale
   source: "3d95a61fb1b6"
   terse: "Prepares how to present a design to stakeholders, covering problem, constraints, options, trade-offs, likely objections and feedback wanted."
-  use: terse
+  use: plain
 - skill: running-design-critiques
   source: "6d74cd16806d"
   terse: "Critiques a design against its goal, covering hierarchy, layout, typography, colour, accessibility and consistency, or prepares actionable notes to give someone else."
-  use: terse
+  use: plain
 - skill: writing-creative-briefs
   source: "f4b5a2d7e983"
   terse: "Turns a vague client request into a creative brief with objective, audience, message, deliverables, mandatories, constraints and timeline before concept work starts."
-  use: terse
+  use: plain
 - skill: writing-interface-microcopy
   source: "d0aeffcfa7f6"
   terse: "Writes interface text such as buttons, empty states, error messages, confirmations and onboarding hints, with options and character counts for each string."
-  use: terse
+  use: plain
 - skill: editing-for-clarity
   source: "3454f715d80a"
   terse: "Line edits a draft for clarity and concision, keeping the author's voice, showing each change and reason, and flagging unsupported claims; adds no facts."
-  use: terse
+  use: plain
 - skill: outlining-articles
   source: "03ca600e2482"
   terse: "Plans an article from topic and audience with angle options, working headline, reader promise, section outline and evidence needed; the writer still writes it."
-  use: terse
+  use: plain
 - skill: repurposing-content-across-channels
   source: "0367dd1d2285"
   terse: "Turns one article, talk or transcript into a newsletter, social post, video script and thread while keeping every claim faithful to the source."
-  use: terse
+  use: plain
 - skill: adapting-texts-for-reading-levels
   source: "94208b7572a1"
   terse: "Rewrites a passage at a target reading level, keeping key vocabulary and meaning, with a glossary, comprehension questions and notes on what was lost."
@@ -118,7 +118,7 @@
 - skill: creating-assessment-rubrics
   source: "bc4cc0178595"
   terse: "Builds an analytic marking rubric from a task and its learning objectives, with criteria, performance levels, descriptors and a student version."
-  use: terse
+  use: plain
 - skill: planning-differentiated-lessons
   source: "5718d632c91e"
   terse: "Builds a timed lesson plan from subject, age group and class profile, with differentiation for support, core and stretch, and checks for understanding."
@@ -126,19 +126,19 @@
 - skill: writing-parent-communications
   source: "d7e55452417c"
   terse: "Drafts clear, respectful messages and emails to parents and carers about progress, behaviour, good news or events, with facts and next steps."
-  use: terse
+  use: plain
 - skill: writing-quiz-questions
   source: "a2bdfe5f41ec"
   terse: "Writes quiz questions at mixed difficulty with an answer key, explanations and distractors based on real misconceptions, or reviews existing questions for ambiguity."
-  use: terse
+  use: plain
 - skill: making-exam-study-plans
   source: "16706e070c77"
   terse: "Builds a revision timetable from exam dates, topics, confidence ratings and available hours, using spaced repetition, interleaving and catch-up slots."
-  use: terse
+  use: plain
 - skill: practising-with-self-test-questions
   source: "913055e5f1d7"
   terse: "Plays quiz partner on the student's own notes, asking recall questions one at a time with feedback, tracking weak spots and not giving answers early."
-  use: terse
+  use: plain
 - skill: understanding-difficult-concepts
   source: "6c724cc6d946"
   terse: "Explains a hard idea step by step at the learner's level with everyday analogies, then checks understanding with questions and names common misconceptions."
@@ -146,51 +146,51 @@
 - skill: negotiating-job-offers
   source: "0ffe34db5566"
   terse: "Prepares a candidate for a job offer conversation with ranked priorities, a private walk-away point, market evidence and scripts for pushback, never inventing salary figures."
-  use: terse
+  use: plain
 - skill: preparing-for-interviews
   source: "d0f4be49a44f"
   terse: "Prepares a candidate for a specific interview with likely questions, situation-action-result stories built from real experience, and practice rounds with feedback."
-  use: terse
+  use: plain
 - skill: tailoring-resume-bullets
   source: "aab1a44aa13f"
   terse: "Rewrites resume bullets to fit a specific job description using only the candidate's real experience, and lists gaps and questions to surface real metrics."
-  use: terse
+  use: plain
 - skill: writing-cover-letters
   source: "fc6a79c2825a"
   terse: "Drafts a short, specific cover letter from a job description and the candidate's real experience, tracing every claim to what the user provided."
-  use: terse
+  use: plain
 - skill: chasing-overdue-invoices
   source: "51b2eb8b45fb"
   terse: "Writes a polite but firm sequence of payment reminders for an unpaid invoice, from a pre-due note through to a final notice."
-  use: terse
+  use: plain
 - skill: replying-to-negative-reviews
   source: "eafeb4a3bd81"
   terse: "Drafts a calm public reply to a negative online review plus an internal note on the cause and prevention, covering fake or abusive reviews too."
-  use: terse
+  use: plain
 - skill: writing-customer-policies
   source: "615195f760b1"
   terse: "Turns a business owner's decisions into a plain-language refund, returns, cancellation or booking policy that customers understand and staff can apply, flagging legal review points."
-  use: terse
+  use: plain
 - skill: writing-standard-operating-procedures
   source: "7273e7af7c17"
   terse: "Writes a staff-readable standard operating procedure for a recurring small business task, from purpose and timing to numbered steps and checks."
-  use: terse
+  use: plain
 - skill: handling-sales-objections
   source: "36eff6f9f143"
   terse: "Prepares honest responses to common sales objections using an acknowledge, clarify, respond and check pattern, backed only by evidence the user has."
-  use: terse
+  use: plain
 - skill: preparing-discovery-calls
   source: "98c165fed265"
   terse: "Builds a plan for a first sales or qualification call with known facts, testable hypotheses, an agenda, open questions and a notes template."
-  use: terse
+  use: plain
 - skill: writing-ad-copy-variants
   source: "193020eed429"
   terse: "Writes ad copy variants for one platform from verified product facts, with headlines and body text inside the user's character limits, plus a claims checklist."
-  use: terse
+  use: plain
 - skill: writing-cold-outreach
   source: "f0b9275b46f6"
   terse: "Writes personalised, honest cold outreach emails and messages with a short follow-up sequence, a true reason for relevance, one clear ask and an easy opt-out."
-  use: terse
+  use: plain
 - skill: de-escalating-upset-customers
   source: "f25ae789376f"
   terse: "Plans the approach and wording for calming an upset customer by chat, email or phone, offering options within policy and clear points to escalate."
@@ -202,163 +202,163 @@
 - skill: summarising-tickets-for-escalation
   source: "bbaec9fad3bf"
   terse: "Condenses a long support ticket thread into a handoff summary covering impact, reproduction steps, evidence and the ask, while removing unneeded personal data."
-  use: terse
+  use: plain
 - skill: writing-help-centre-articles
   source: "9bf9c18a957f"
   terse: "Writes a scannable help centre article from a resolved ticket or feature, with a task-based title, steps, troubleshooting and related articles."
-  use: terse
+  use: plain
 - skill: diagnosing-vehicle-symptoms
   source: "71dc8fbaff0c"
   terse: "Turns a reported vehicle problem such as a noise, warning light, smell or leak into an ordered diagnostic plan with ranked likely causes and tests."
-  use: terse
+  use: plain
 - skill: explaining-repairs-to-customers
   source: "3ae45a40ce4c"
   terse: "Turns technician findings into a plain, jargon-free explanation of vehicle repairs for the owner, sorted by urgency, with honest options and the shop's own prices."
-  use: terse
+  use: plain
 - skill: interpreting-diagnostic-trouble-codes
   source: "53a38fc62cc5"
   terse: "Turns OBD-II trouble codes and symptoms into an ordered test plan treating each code as a condition to verify, not a part to replace."
-  use: terse
+  use: plain
 - skill: writing-repair-orders
   source: "3d6f1b3931ab"
   terse: "Turns technician notes into a complaint, cause, correction repair order recording tests, results, parts and recommendations, for the customer, warranty provider or shop records."
-  use: terse
+  use: plain
 - skill: planning-electrical-troubleshooting
   source: "6d7dd44e7530"
   terse: "Builds a safety-first troubleshooting plan for a qualified electrician facing a tripping breaker, dead circuit, flickering lights or other fault, covering safe isolation and tests."
-  use: terse
+  use: plain
 - skill: preparing-material-takeoffs
   source: "dfaf7d97a84e"
   terse: "Builds a grouped materials list from a scope of work, with quantities, a user-set waste allowance, items to confirm on site and commonly forgotten items."
-  use: terse
+  use: plain
 - skill: writing-customer-quotes
   source: "c08cf64ff2f0"
   terse: "Writes a clear job quote from a tradesperson's own scope and prices, covering inclusions, exclusions, assumptions, permits, timeline, payment terms and validity."
-  use: terse
+  use: plain
 - skill: writing-job-safety-briefings
   source: "fe60b3887326"
   terse: "Prepares a pre-job safety briefing or job hazard analysis with tasks, hazards, controls, PPE, permits and emergency plans for a specific job and crew."
-  use: terse
+  use: plain
 - skill: drafting-patient-communications
   source: "45697e5c5aad"
   terse: "Drafts reusable patient message templates for reminders, rescheduling, preparation and results-ready notices, with placeholders instead of patient data."
-  use: terse
+  use: plain
 - skill: explaining-billing-statements
   source: "09fcd05ddb73"
   terse: "Explains an itemised patient bill or statement in plain language, covering charges, adjustments, payments, balance and what to ask the insurer."
-  use: terse
+  use: plain
 - skill: preparing-prior-authorisation-letters
   source: "73073654fad9"
   terse: "Assembles a prior authorisation or referral cover letter from clinician-supplied information, with a payer checklist and a list of what is still missing."
-  use: terse
+  use: plain
 - skill: writing-front-desk-procedures
   source: "23ba6d2fbbf9"
   terse: "Writes front-desk standard operating procedures for a clinic, covering check-in, registration, cancellations, no-shows and phone routing that passes clinical questions to clinical staff."
-  use: terse
+  use: plain
 - skill: categorising-transactions
   source: "21492b6c96ef"
   terse: "Categorises bank and card transactions against your own chart of accounts, giving a suggested account, confidence, reason and review flags, plus an import-ready CSV."
-  use: terse
+  use: plain
 - skill: preparing-month-end-close-checklists
   source: "c99f9d4f9d42"
   terse: "Builds a tailored month-end close checklist with tasks, owners, deadlines, dependencies, evidence to keep and review sign-off for a business."
-  use: terse
+  use: plain
 - skill: reconciling-bank-accounts
   source: "c57c347c7fdb"
   terse: "Guides a bank reconciliation by matching ledger to bank statement, listing timing differences and unmatched items, and proposing adjustments for review."
-  use: terse
+  use: plain
 - skill: writing-spreadsheet-formulas
   source: "f938e7ba19f3"
   terse: "Writes and explains Excel or Google Sheets formulas for bookkeeping tasks, with test cases, pitfalls and the right separators for your locale."
-  use: terse
+  use: plain
 - skill: designing-survey-questionnaires
   source: "8f6cafbb67d7"
   terse: "Drafts a survey questionnaire from research questions, with neutral wording, response scales, ordering, a pilot plan and consent notes."
-  use: terse
+  use: plain
 - skill: planning-data-analysis
   source: "7428ab505ae0"
   terse: "Writes a data analysis plan before results are seen, covering hypotheses, variables, cleaning rules, methods, assumptions, missing data and multiple testing."
-  use: terse
+  use: plain
 - skill: responding-to-peer-review
   source: "1e13604371b4"
   terse: "Organises reviewer comments into a point-by-point response letter with each comment quoted, a reply, the change made and where, plus a tracker for new work."
-  use: terse
+  use: plain
 - skill: structuring-literature-reviews
   source: "2e68068c18b9"
   terse: "Plans and structures a literature review from researcher-supplied sources, with search strategy, inclusion criteria, synthesis matrix, themes and gaps, without inventing any papers or citations."
-  use: terse
+  use: plain
 - skill: api-and-interface-design
   source: "b40013cf3717"
   terse: "Guides stable API and interface design, covering REST or GraphQL endpoints, type contracts between modules, and boundaries between frontend and backend, or other public interfaces."
-  use: terse
+  use: plain
 - skill: architecture-designer
   source: "67f9067f622c"
   terse: "Designs high-level system architecture and reviews existing designs, with architecture diagrams, decision records, trade-off evaluations and scalability plans, not code-level or database-only design."
-  use: terse
+  use: plain
 - skill: ci-cd-and-automation
   source: "81b2d48abf28"
   terse: "Automates CI/CD pipeline setup, including build and deployment pipelines, quality gates, test runners and deployment strategies."
-  use: terse
+  use: plain
 - skill: cloud-architect
   source: "e0f5961116c0"
   terse: "Designs cloud architectures, migration plans, cost optimization recommendations and disaster recovery strategies across AWS, Azure and GCP, including landing zones and serverless design."
-  use: terse
+  use: plain
 - skill: database-optimizer
   source: "3cc1877da79b"
   terse: "Optimizes database queries and performance across PostgreSQL and MySQL, covering execution plans, index design, query rewrites, configuration tuning, partitioning and lock contention."
-  use: terse
+  use: plain
 - skill: debugging-and-error-recovery
   source: "b7db6ba4b740"
   terse: "Guides systematic root-cause debugging when tests fail, builds break or behavior is unexpected, naming the cause, giving a minimal fix and how to confirm it."
-  use: terse
+  use: plain
 - skill: deprecation-and-migration
   source: "7d945f5693f2"
   terse: "Manages deprecation and migration: retiring old systems or features, moving users between implementations, changing a production database schema without downtime, or deciding what to sunset."
-  use: terse
+  use: plain
 - skill: devops-engineer
   source: "ef74fa3878b1"
   terse: "Creates Dockerfiles, CI/CD pipelines, Kubernetes manifests and Terraform or Pulumi templates, plus deployment automation, GitOps, incident runbooks and platform tooling."
-  use: terse
+  use: plain
 - skill: documentation-and-adrs
   source: "524580d4d74e"
   terse: "Records architecture decisions and documentation, and detects when docs drift from the code they describe, setting up checks so they cannot silently go stale."
-  use: terse
+  use: plain
 - skill: fastapi-expert
   source: "2a711d764eb8"
   terse: "Builds async Python APIs with FastAPI and Pydantic V2: REST and WebSocket endpoints, models, JWT authentication, async SQLAlchemy and OpenAPI docs."
-  use: terse
+  use: plain
 - skill: frontend-design
   source: "f6aca329665c"
   terse: "Guides distinctive, intentional visual design for new or reshaped interfaces, covering aesthetic direction, typography and avoiding templated defaults."
-  use: terse
+  use: plain
 - skill: graphql-architect
   source: "25ed56e4313e"
   terse: "Designs GraphQL schemas and real-time subscriptions, implements Apollo Federation, and covers resolvers with DataLoader, query optimization and federation directives."
-  use: terse
+  use: plain
 - skill: kubernetes-specialist
   source: "f81c049d8dec"
   terse: "Deploys and manages Kubernetes workloads: deployment manifests, service accounts, network isolation, pod debugging, resource sizing, Helm, RBAC, storage and multi-cluster GitOps."
-  use: terse
+  use: plain
 - skill: mcp-builder
   source: "dd9ba25d5205"
   terse: "Builds high-quality Model Context Protocol servers so LLMs can use external services through well-designed tools, in Python with FastMCP or Node and TypeScript."
-  use: terse
+  use: plain
 - skill: microservices-architect
   source: "bc5ad7e360b9"
   terse: "Designs distributed architectures and decomposes monoliths into bounded-context services with communication patterns, boundary diagrams and resilience strategies, including sagas, event sourcing and CQRS."
-  use: terse
+  use: plain
 - skill: observability-and-instrumentation
   source: "ee9965eefc45"
   terse: "Instruments code with logging, metrics, tracing and alerting so production behavior is visible and diagnosable, and confirms shipped features have evidence they work."
-  use: terse
+  use: plain
 - skill: performance-optimization
   source: "38f14d748210"
   terse: "Optimizes application performance across frontend, backend, queries and databases, covering slow code, regressions, Core Web Vitals, load times, N+1 queries and profiling bottlenecks."
-  use: terse
+  use: plain
 - skill: planning-and-task-breakdown
   source: "c0250b0e598e"
   terse: "Breaks a spec or clear requirements into ordered, implementable tasks, helping when work feels too large, needs scope estimates or allows parallel effort."
-  use: terse
+  use: plain
 - skill: postgres-pro
   source: "ed901b1a97e1"
   terse: "Optimizes PostgreSQL queries, replication and advanced features, including EXPLAIN analysis, JSONB operations, extensions, VACUUM tuning and performance monitoring."
@@ -366,40 +366,40 @@
 - skill: python-pro
   source: "293e79866309"
   terse: "Builds Python 3.11+ applications with type safety, async programming, dataclasses and error handling, generating type-annotated code, strict mypy, pytest suites, black and ruff."
-  use: terse
+  use: plain
 - skill: security-and-hardening
   source: "8a044a7fc409"
   terse: "Hardens code against vulnerabilities: trusts no input, secures authentication, sessions, storage and third-party integrations, checks the OWASP Top Ten, audits dependencies and covers privacy compliance."
-  use: terse
+  use: plain
 - skill: skill-creator
   source: "dc3522ad3e3e"
   terse: "Creates, edits and improves AI skills, running evals and benchmarks with variance analysis, and optimizes skill descriptions for better triggering accuracy."
-  use: terse
+  use: plain
 - skill: spec-driven-development
   source: "55724cfdb484"
   terse: "Writes specifications before coding for new projects or changes, turning vague or ambiguous requirements into a capability map, PRD and evolving V1 or V2 specs."
-  use: terse
+  use: plain
 - skill: spring-boot-engineer
   source: "f9cb22870d34"
   terse: "Builds Spring Boot 3.x applications and Java microservices, including REST controllers, Spring Security 6 authentication, Spring Data JPA repositories, reactive WebFlux and Spring Cloud."
-  use: terse
+  use: plain
 - skill: sql-pro
   source: "f8c68ea4ddd4"
   terse: "Optimizes SQL queries, designs and migrates schemas and troubleshoots performance: complex joins, window functions, CTEs, indexing, query plans, benchmarking and dialect migration."
-  use: terse
+  use: plain
 - skill: terraform-engineer
   source: "33c402285014"
   terse: "Implements infrastructure as code with Terraform on AWS, Azure or GCP, covering reusable modules, state management, provider configuration, multi-environment workflows and infrastructure testing."
-  use: terse
+  use: plain
 - skill: test-driven-development
   source: "e5ba3127c4fa"
   terse: "Drives development with red-green-refactor tests, writing the failing test before changing code for any logic, bug fix or behavior change, even when tests go unmentioned."
-  use: terse
+  use: plain
 - skill: theme-factory
   source: "35f48ac45701"
   terse: "Styles artifacts such as slides, documents, reports and HTML landing pages with 10 pre-set color and font themes, or generates a new theme."
-  use: terse
+  use: plain
 - skill: webapp-testing
   source: "05bd234ecb67"
   terse: "Interacts with and tests local web applications using Playwright: verifying frontend functionality, debugging UI behavior, capturing browser screenshots and viewing browser logs."
-  use: terse
+  use: plain

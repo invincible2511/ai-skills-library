@@ -13,7 +13,7 @@ Notable changes to this library. The format follows [Keep a Changelog](https://k
 - The validator flags prompt injection (text telling an AI to ignore its instructions, hide things from the user or reveal its system prompt) anywhere, and commands that run downloaded code or recursively delete an absolute path or the home folder: errors in original skills, warnings in curated ones. It reads every text file in a skill folder, scripts and HTML included, skips installed packages such as `node_modules`, and reports a file that is not UTF-8.
 - A Code of Conduct (Contributor Covenant 2.1), a privacy section on the licence page, and a fuller professional disclaimer.
 - CI reports the library's token cost on each run's summary page.
-- `terse/descriptions.yml`: a shorter description for every skill (at most 30 words), for tools that list every skill. In an A/B test where a model chose skills for 350 requests, the terse forms were as accurate as the plain ones (96.6% against 96.0%); they are marked for use on the 94 skills where they lost nothing, which cuts the cost of listing every skill from about 11,500 tokens to about 5,100. The validator flags a terse form whose description has changed since it was written.
+- `terse/descriptions.yml`: a shorter description for every skill (at most 30 words), for tools that list every skill. Listing all of them would cost about 4,700 tokens instead of about 11,500. Each is marked `use: plain` until Titrate's A/B test shows it is as accurate as the plain description; the first run with a free model answered too few requests to decide. The validator flags a terse form whose description has changed since it was written.
 
 ### Changed
 
