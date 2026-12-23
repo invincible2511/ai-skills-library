@@ -1,0 +1,326 @@
+import pytest
+
+import validate
+
+VALID_DESCRIPTION = "Does a demo thing."
+VALID_PROMPT = "# Prompt\n\n```text\nDo the demo.\n```\n"
+
+
+def valid_body():
+    return "# Demo\n\n" + "\n\n".join(f"## {section}\n\nText." for section in validate.REQUIRED_SECTIONS) + "\n"
+
+
+def write_skill(root, name="demo-skill", *, description=VALID_DESCRIPTION, license_value="CC-BY-4.0",
+                body=None, prompt=VALID_PROMPT, front_extra="", extra_files=None, write_skill=True):
+    folder = root / name
+    folder.mkdir(parents=True, exist_ok=True)
+    if write_skill:
+        front = f"name: {name}\ndescription: {description}\n"
+        if license_value is not None:
+            front += f"license: {license_value}\n"
+        front += front_extra
+        text = f"---\n{front}---\n{body if body is not None else valid_body()}"
+        (folder / "SKILL.md").write_text(text, encoding="utf-8")
+    if prompt is not None:
+        (folder / "PROMPT.md").write_text(prompt, encoding="utf-8")
+    for filename, content in (extra_files or {}).items():
+        (folder / filename).write_text(content, encoding="utf-8")
+    return folder
+
+
+SPEC_CASES = [
+    ("name too long", "name: " + "a" * 65 + "\ndescription: Good.\n", "a" * 65, "body\n", "longer than 64"),
+    ("name pattern", "name: Bad_Name\ndescription: Good.\n", "Bad_Name", "body\n", "lowercase letters"),
+    ("name folder mismatch", "name: demo\ndescription: Good.\n", "other", "body\n", "does not match the folder name"),
+    ("reserved word", "name: claude-helper\ndescription: Good.\n", "claude-helper", "body\n", "reserved word"),
+    ("description too long", "name: demo\ndescription: " + "a" * 1025 + "\n", "demo", "body\n", "limit is 1024"),
+    ("xml in description", "name: demo\ndescription: Uses <b>tags</b>.\n", "demo", "body\n", "XML tags"),
+    ("unknown key", "name: demo\ndescription: Good.\nowner: me\n", "demo", "body\n", "unknown front matter keys: owner"),
+    (
+        "metadata types",
+        "name: demo\ndescription: Good.\nmetadata:\n  level: 1\n",
+        "demo",
+        "body\n",
+        "`metadata` must map string keys to string values",
+    ),
+    (
+        "compatibility too long",
+        "name: demo\ndescription: Good.\ncompatibility: " + "x" * 501 + "\n",
+        "demo",
+        "body\n",
+        "`compatibility` is longer than 500",
+    ),
+    ("body too long", "name: demo\ndescription: Good.\n", "demo", "\n".join(["text"] * 501), "body is over 500 lines"),
+]
+
+
+@pytest.mark.parametrize(("label", "front", "folder", "body", "expected"), SPEC_CASES)
+def test_check_spec_limit_is_error_when_strict_and_warning_otherwise(tmp_path, label, front, folder, body, expected):
+    skill_md = tmp_path / folder / "SKILL.md"
+    skill_md.parent.mkdir(parents=True, exist_ok=True)
+    skill_md.write_text(f"---\n{front}---\n{body}", encoding="utf-8")
+
+    strict = validate.Report()
+    assert validate.check_spec(strict, skill_md, folder, strict=True) is not None
+    assert len(strict.errors) == 1, strict.errors
+    assert expected in strict.errors[0]
+    assert strict.warnings == []
+
+    relaxed = validate.Report()
+    assert validate.check_spec(relaxed, skill_md, folder, strict=False) is not None
+    assert len(relaxed.warnings) == 1, relaxed.warnings
+    assert expected in relaxed.warnings[0]
+    assert relaxed.errors == []
+
+
+def test_check_spec_missing_name_and_description_stay_errors_when_relaxed(tmp_path):
+    skill_md = tmp_path / "SKILL.md"
+    skill_md.write_text("---\nlicense: CC-BY-4.0\n---\nbody\n", encoding="utf-8")
+    report = validate.Report()
+    parsed = validate.check_spec(report, skill_md, "demo", strict=False)
+    assert parsed is not None
+    assert any("`name` is missing" in error for error in report.errors)
+    assert any("`description` is missing" in error for error in report.errors)
+    assert report.warnings == []
+
+
+def test_check_spec_invalid_front_matter_returns_none(tmp_path):
+    skill_md = tmp_path / "SKILL.md"
+    skill_md.write_text("no front matter\n", encoding="utf-8")
+    report = validate.Report()
+    assert validate.check_spec(report, skill_md, "demo", strict=True) is None
+    assert len(report.errors) == 1
+    assert "missing YAML front matter" in report.errors[0]
+
+
+@pytest.mark.parametrize(
+    ("text", "expected"),
+    [
+        ("Clean text with ASCII only.", None),
+        ("Bad \u2014 dash.", "em dash"),
+        ("Bad \u2013 dash.", "en dash"),
+        ("Bad \U0001F600 face.", "emoji"),
+    ],
+)
+def test_check_style(tmp_path, text, expected):
+    path = tmp_path / "file.md"
+    path.write_text(text, encoding="utf-8")
+    report = validate.Report()
+    validate.check_style(report, path)
+    if expected is None:
+        assert report.errors == []
+        assert report.warnings == []
+    else:
+        assert len(report.errors) == 1
+        assert expected in report.errors[0]
+        assert report.warnings == []
+
+
+def test_check_original_skill_minimal_valid_passes(tmp_path):
+    folder = write_skill(tmp_path, extra_files={"NOTES.md": "# Notes\n"})
+    report = validate.Report()
+    names = {}
+    validate.check_original_skill(report, folder, names)
+    assert report.errors == []
+    assert report.warnings == []
+    assert names == {"demo-skill": folder}
+
+
+def test_check_original_skill_missing_skill_md(tmp_path):
+    folder = write_skill(tmp_path, write_skill=False)
+    report = validate.Report()
+    validate.check_original_skill(report, folder, {})
+    assert len(report.errors) == 1
+    assert "missing SKILL.md" in report.errors[0]
+
+
+def test_check_original_skill_missing_prompt_md(tmp_path):
+    folder = write_skill(tmp_path, prompt=None)
+    report = validate.Report()
+    validate.check_original_skill(report, folder, {})
+    assert len(report.errors) == 1
+    assert "missing PROMPT.md" in report.errors[0]
+
+
+def test_check_original_skill_missing_section(tmp_path):
+    body = valid_body().replace("## Example\n\nText.\n\n", "")
+    folder = write_skill(tmp_path, body=body)
+    report = validate.Report()
+    validate.check_original_skill(report, folder, {})
+    assert any("missing section `## Example`" in error for error in report.errors)
+
+
+def test_check_original_skill_sections_out_of_order(tmp_path):
+    sections = list(validate.REQUIRED_SECTIONS)
+    sections[0], sections[1] = sections[1], sections[0]
+    body = "# Demo\n\n" + "\n\n".join(f"## {section}\n\nText." for section in sections) + "\n"
+    folder = write_skill(tmp_path, body=body)
+    report = validate.Report()
+    validate.check_original_skill(report, folder, {})
+    assert any("sections are not in the standard order" in error for error in report.errors)
+
+
+def test_check_original_skill_needs_h1_title(tmp_path):
+    body = "\n\n".join(f"## {section}\n\nText." for section in validate.REQUIRED_SECTIONS) + "\n"
+    folder = write_skill(tmp_path, body=body)
+    report = validate.Report()
+    validate.check_original_skill(report, folder, {})
+    assert any("body needs an H1 title" in error for error in report.errors)
+
+
+def test_check_original_skill_wrong_license(tmp_path):
+    folder = write_skill(tmp_path, license_value="MIT")
+    report = validate.Report()
+    validate.check_original_skill(report, folder, {})
+    assert len(report.errors) == 1
+    assert "`license` should be CC-BY-4.0" in report.errors[0]
+
+
+def test_check_original_skill_summary_too_long(tmp_path):
+    folder = write_skill(tmp_path, description="a" * 161 + ".")
+    report = validate.Report()
+    validate.check_original_skill(report, folder, {})
+    assert len(report.errors) == 1
+    assert "first sentence of `description` is over 160" in report.errors[0]
+
+
+@pytest.mark.parametrize(
+    ("prompt", "expected"),
+    [
+        ("No heading\n\n```text\nHi\n```\n", "must start with an H1 title"),
+        ("# Prompt\n\nNo fence.\n", "must contain exactly one ```text block"),
+        ("# Prompt\n\n```text\nOne\n```\n\n```text\nTwo\n```\n", "must contain exactly one ```text block"),
+    ],
+)
+def test_check_original_skill_broken_prompt(tmp_path, prompt, expected):
+    folder = write_skill(tmp_path, prompt=prompt)
+    report = validate.Report()
+    validate.check_original_skill(report, folder, {})
+    assert len(report.errors) == 1
+    assert expected in report.errors[0]
+
+
+def test_check_original_skill_supporting_file_needs_h1(tmp_path):
+    folder = write_skill(tmp_path, extra_files={"NOTES.md": "plain text\n"})
+    report = validate.Report()
+    validate.check_original_skill(report, folder, {})
+    assert len(report.errors) == 1
+    assert "supporting files must start with an H1 title" in report.errors[0]
+
+
+def test_check_original_skill_duplicate_name(tmp_path):
+    folder = write_skill(tmp_path)
+    report = validate.Report()
+    names = {"demo-skill": tmp_path / "existing"}
+    validate.check_original_skill(report, folder, names)
+    assert len(report.errors) == 1
+    assert "already used by" in report.errors[0]
+    assert names["demo-skill"] == tmp_path / "existing"
+
+
+def test_check_original_skill_reports_style_problems(tmp_path):
+    body = valid_body() + "\nHas an \u2014 mark.\n"
+    folder = write_skill(tmp_path, body=body)
+    report = validate.Report()
+    validate.check_original_skill(report, folder, {})
+    assert len(report.errors) == 1
+    assert "em dash" in report.errors[0]
+
+
+def scan(tmp_path, monkeypatch, files, terms=()):
+    for name, text in files.items():
+        (tmp_path / name).write_text(text, encoding="utf-8")
+    monkeypatch.setattr(validate, "ROOT", tmp_path)
+    monkeypatch.setattr(validate, "tracked_files", lambda: list(files))
+    report = validate.Report()
+    validate.check_tracked_files(report, list(terms))
+    return report.errors
+
+
+@pytest.mark.parametrize("code", [0x200B, 0x202E, 0x2066, 0xFEFF, 0xE0041])
+def test_hidden_characters_are_errors(tmp_path, monkeypatch, code):
+    errors = scan(tmp_path, monkeypatch, {"a.md": f"safe {chr(code)} text\n"})
+    assert errors == [f"a.md:1: contains hidden characters (U+{code:04X}) that can disguise text from reviewers"]
+
+
+def test_leading_byte_order_mark_is_allowed(tmp_path, monkeypatch):
+    assert scan(tmp_path, monkeypatch, {"a.md": chr(0xFEFF) + "# Title\n"}) == []
+
+
+# Joined at runtime so this file does not trip the home path check itself.
+@pytest.mark.parametrize(
+    "line",
+    ["\\".join(["C:", "Users", "jane", "notes.md"]), "/".join(["C:", "Users", "jane", "notes.md"]),
+     "/".join(["", "home", "jane", "notes.md"]), "/".join(["", "Users", "Jane", "notes.md"])],
+)
+def test_real_home_paths_are_errors(tmp_path, monkeypatch, line):
+    errors = scan(tmp_path, monkeypatch, {"a.md": line + "\n"})
+    assert len(errors) == 1 and "personal home folder path" in errors[0]
+
+
+@pytest.mark.parametrize(
+    "line",
+    [r"C:\Users\<name>\notes.md", "/home/user/app", "/Users/you/app", "GET /users/1", "/home/$USER/x"],
+)
+def test_placeholder_paths_and_routes_are_allowed(tmp_path, monkeypatch, line):
+    assert scan(tmp_path, monkeypatch, {"a.md": line + "\n"}) == []
+
+
+def test_blocked_terms_never_appear_in_output(tmp_path, monkeypatch):
+    files = {"a.md": "fine\nWorked at Acmecorp\n", "acmecorp.md": "x\nAcmecorp again\n"}
+    errors = scan(tmp_path, monkeypatch, files, ["acmecorp"])
+    assert errors == [
+        "a.md:2: contains a blocked term (see .blocked-terms or the BLOCKED_TERMS secret)",
+        "tracked file #2 (see `git ls-files`): file path contains a blocked term",
+        "tracked file #2 (see `git ls-files`):2: contains a blocked term (see .blocked-terms or the BLOCKED_TERMS secret)",
+    ]
+    assert "acmecorp" not in "\n".join(errors).lower()
+
+
+@pytest.mark.parametrize(
+    "line",
+    ["https://a.com/home/Page", "/usr/home/bob", "\\".join(["C:", "Users", "...", "x"]), "/Users/1/orders"],
+)
+def test_urls_routes_and_non_names_are_not_home_paths(tmp_path, monkeypatch, line):
+    assert scan(tmp_path, monkeypatch, {"a.md": line + "\n"}) == []
+
+
+def test_emoji_selector_allowed_after_symbol_but_not_after_text(tmp_path, monkeypatch):
+    warning_sign = chr(0x26A0) + chr(0xFE0F)
+    assert scan(tmp_path, monkeypatch, {"a.md": f"{warning_sign} Careful\n"}) == []
+    errors = scan(tmp_path, monkeypatch, {"b.md": f"plain{chr(0xFE0F)}text\n"})
+    assert errors == ["b.md:1: contains hidden characters (U+FE0F) that can disguise text from reviewers"]
+
+
+def test_line_separator_is_flagged_and_line_numbers_match_editors(tmp_path, monkeypatch):
+    errors = scan(tmp_path, monkeypatch, {"a.md": f"one{chr(0x2028)}two\nthree {chr(0x200B)}\n"})
+    assert [e.split(": ", 1)[0] for e in errors] == ["a.md:1", "a.md:2"]
+
+
+def test_blocked_terms_file_with_bom_and_comment_commas(tmp_path, monkeypatch):
+    (tmp_path / validate.BLOCKED_TERMS_FILE).write_text("# not, terms\nAcme\n", encoding="utf-8-sig")
+    monkeypatch.setattr(validate, "ROOT", tmp_path)
+    monkeypatch.delenv("BLOCKED_TERMS", raising=False)
+    assert validate.blocked_terms() == ["acme"]
+
+
+def test_blocked_terms_come_from_env_and_local_file(tmp_path, monkeypatch):
+    (tmp_path / validate.BLOCKED_TERMS_FILE).write_text("# comment\nBeta\n\n", encoding="utf-8")
+    monkeypatch.setattr(validate, "ROOT", tmp_path)
+    monkeypatch.setenv("BLOCKED_TERMS", " Alpha , gamma")
+    assert validate.blocked_terms() == ["alpha", "beta", "gamma"]
+
+
+def test_blocked_terms_empty_without_sources(tmp_path, monkeypatch):
+    monkeypatch.setattr(validate, "ROOT", tmp_path)
+    monkeypatch.delenv("BLOCKED_TERMS", raising=False)
+    assert validate.blocked_terms() == []
+
+
+def test_main_on_real_repo_returns_zero(capsys, monkeypatch):
+    # A developer's private term list must not make the suite fail; CI runs the real check separately.
+    monkeypatch.setattr(validate, "blocked_terms", lambda: [])
+    assert validate.main() == 0
+    out = capsys.readouterr().out
+    assert "0 errors" in out
+    assert "0 warnings" in out
