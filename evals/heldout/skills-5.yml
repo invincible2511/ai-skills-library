@@ -1,0 +1,68 @@
+- prompt: "Help me write my analysis plan."
+  expect: planning-data-analysis
+- prompt: "I'm putting in a pre-registration for a three group trial and I want to nail down now which tests I'll run, how I'll handle the 10% of participants who always drop out, and what result would actually change my mind. I'd rather settle it before the data is unblinded."
+  expect: planning-data-analysis
+- prompt: "Reviewers came back with nine comments and I can't tell which ones I can push back on."
+  expect: responding-to-peer-review
+- prompt: "Two of the three reviewers want experiments I simply can't do with the data I already have. Draft a reply that declines the ones we can't do, agrees to the rest, and gives me a list of every figure or paragraph that has to change."
+  expect: responding-to-peer-review
+- prompt: "I've got 60 papers saved in a folder and no idea how to turn them into a chapter."
+  expect: structuring-literature-reviews
+- prompt: "Before I write a single sentence, help me decide what belongs in scope for my review, what to throw out, and give me a search string I can paste into the databases next week."
+  expect: structuring-literature-reviews
+- prompt: "Frontend and backend disagree about signup fields."
+  expect: api-and-interface-design
+- prompt: "The mobile team wants to start building against our endpoints next sprint and nothing is written down yet. Can you pin down the request and response shapes so we're not renaming fields halfway through?"
+  expect: api-and-interface-design
+- prompt: "One giant app, nobody willing to touch it. I need a way to break it apart without starting over."
+  expect: architecture-designer
+- prompt: "We have to pick how to handle expected traffic growth over the next two years, and there are two very different options on the table. Talk me through the tradeoffs and then write the decision down properly so we don't relitigate it every quarter."
+  expect: architecture-designer
+- prompt: "Releases are still manual. Fix that."
+  expect: ci-cd-and-automation
+- prompt: "Our checks run but nobody trusts them, because things still break in production after a green build. Rework the pipeline so a failing test or a lint error actually stops the merge, and so the same steps run for every branch."
+  expect: ci-cd-and-automation
+- prompt: "We're leaving our own racks for a cloud provider and I need the shape of the new setup, plus what happens when an entire region disappears."
+  expect: cloud-architect
+- prompt: "The monthly bill has doubled since spring and I'm fairly sure we're paying for capacity nobody uses. Show me where the spend is concentrated and what you'd shrink first, without risking an outage."
+  expect: cloud-architect
+- prompt: "Checkout query got suddenly slow."
+  expect: database-optimizer
+- prompt: "The order history page takes twenty seconds now, and the plan I ran says it's reading the entire table every time someone opens it. Which change would you make first, and how do I confirm it actually helped?"
+  expect: database-optimizer
+- prompt: "Site went down and I'm lost. Help."
+  expect: debugging-and-error-recovery
+- prompt: "A job that has run fine for months started throwing a timeout on Tuesday, and the stack trace points at a line that hasn't changed in a year. Walk me through how you'd find the real cause instead of just bumping the timeout."
+  expect: debugging-and-error-recovery
+- prompt: "We need to retire the old upload format, but customers still have files from last year sitting in it."
+  expect: deprecation-and-migration
+- prompt: "We renamed a few columns during a cleanup and now half the internal reports throw errors. I don't want to roll the change back or take the app offline. Give me a staged way to finish the job."
+  expect: deprecation-and-migration
+- prompt: "Want this thing running the same way on my laptop and in production."
+  expect: devops-engineer
+- prompt: "Setting up a new environment currently means someone digging through old chat messages for ports and passwords. Turn that into repeatable config so a fresh environment is an hour of work, and write down what we do when production is on fire at 2am."
+  expect: devops-engineer
+- prompt: "We changed how refunds work weeks ago and the docs still describe the old flow."
+  expect: documentation-and-adrs
+- prompt: "Before we ship the new sign-in scheme I want the reasoning captured, because two engineers already suggested going back to the previous approach. Write it up so the next person understands what we rejected and why."
+  expect: documentation-and-adrs
+- prompt: "Building a Python service that has to answer thousands of requests at once without everything queueing up."
+  expect: fastapi-expert
+- prompt: "I need endpoints that validate the incoming data properly, talk to the database without blocking the event loop, and publish up-to-date API docs automatically. What's the right structure to start from?"
+  expect: fastapi-expert
+- prompt: "Our homepage looks like a template."
+  expect: frontend-design
+- prompt: "The product screens work fine but they feel like five different apps stitched together, and the fonts change from page to page. Give me a visual direction with a type scale and spacing rules I can actually apply."
+  expect: frontend-design
+- prompt: "The phone app needs a lot of nested data in one round trip and our REST endpoints are getting clumsy."
+  expect: graphql-architect
+- prompt: "A couple of our heaviest queries take seconds and I think the resolver layer is fetching the same records over and over for each item. How would you restructure the schema and data loading so it scales?"
+  expect: graphql-architect
+- prompt: "Our Spring service takes two minutes to start and the main service class has grown past two thousand lines."
+  expect: java-architect
+- prompt: "Four teams are all about to wire up token based login and I don't want each one inventing something slightly different. Sketch how we should share it, and cover the async endpoints too, because half the service is reactive."
+  expect: java-architect
+- prompt: "Pods in staging keep dying and the dashboard doesn't tell me what's killing them."
+  expect: kubernetes-specialist
+- prompt: "When we push a new version, a handful of requests fail while the old containers shut down, and we're also paying for a full set of nodes overnight when traffic is near zero. Sort out both for me."
+  expect: kubernetes-specialist

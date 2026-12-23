@@ -1,0 +1,68 @@
+- prompt: "Recursion baffles me. Explain it simply."
+  expect: understanding-difficult-concepts
+- prompt: "My tutor went over integration by parts twice and I still can't explain it back to anyone. Walk me through it slowly."
+  expect: understanding-difficult-concepts
+- prompt: "Phone screen tomorrow. What should I expect?"
+  expect: preparing-for-interviews
+- prompt: "First interview for a data analyst job on Tuesday and I have no idea what they'll ask. Can you run me through the likely questions?"
+  expect: preparing-for-interviews
+- prompt: "They offered me a role but the salary is less than what I earn now. How do I push back without wrecking it?"
+  expect: negotiating-job-offers
+- prompt: "I got an offer this morning with a 48 hour deadline. I want more remote days and a bit more money. Help me reply to the recruiter."
+  expect: negotiating-job-offers
+- prompt: "Here's my CV and the job ad. My bullets are all generic and I think the screening software is quietly dumping me."
+  expect: tailoring-resume-bullets
+- prompt: "Rewrite the work history part of my resume so it lines up with this posting. Everything in it has to be something I actually did."
+  expect: tailoring-resume-bullets
+- prompt: "Cover letter needed. I've never written one."
+  expect: writing-cover-letters
+- prompt: "My letters all sound like everybody else's. Make this one for a small physio clinic feel like it came from me."
+  expect: writing-cover-letters
+- prompt: "Invoice's a month late. Help me chase it."
+  expect: chasing-overdue-invoices
+- prompt: "Client hasn't paid for six weeks. I've already sent two friendly 'just checking in' notes. What do I put in the next one?"
+  expect: chasing-overdue-invoices
+- prompt: "Someone left a one star review saying they'd never even been to us. Do I still reply, and if so what do I say?"
+  expect: replying-to-negative-reviews
+- prompt: "Two star review on our map listing saying the food arrived cold and the waiter was rude. We were absolutely slammed that night but I still need to answer it properly."
+  expect: replying-to-negative-reviews
+- prompt: "We take deposits for hair appointments and keep taking a hit when people don't turn up. I need something written for the website."
+  expect: writing-customer-policies
+- prompt: "I run an online shop and people are sending worn clothes back after six weeks. Write me a returns policy that's clear and that I can actually enforce."
+  expect: writing-customer-policies
+- prompt: "Nobody closes up properly, the alarm keeps getting set wrong. I want a checklist the part-timers can follow."
+  expect: writing-standard-operating-procedures
+- prompt: "I need to write down how the end of day cash up works, because right now I'm the only one who knows and I'm away in June."
+  expect: writing-standard-operating-procedures
+- prompt: "Be the awkward prospect. I'll pitch, you object."
+  expect: handling-sales-objections
+- prompt: "Prospect liked the demo but says we're too expensive compared to what they already use. I don't want to just cave on price. Give me a way to handle that."
+  expect: handling-sales-objections
+- prompt: "First call with a potential client on Thursday. All I know is they run three bakery shops. What should I be asking?"
+  expect: preparing-discovery-calls
+- prompt: "A twenty minute intro meeting is booked with someone who filled in our website form. Help me plan it so it isn't just me rambling for twenty minutes."
+  expect: preparing-discovery-calls
+- prompt: "Need five Facebook headlines about our dog grooming service, thirty characters each so they don't get cut off."
+  expect: writing-ad-copy-variants
+- prompt: "Give me a few genuinely different angles to test for a search ad pushing our online cooking course."
+  expect: writing-ad-copy-variants
+- prompt: "Cold email to independent cafe owners about our card machine. Please skip the fake 'loved your website' opener."
+  expect: writing-cold-outreach
+- prompt: "Write me a short LinkedIn note to a marketing manager I've never met, then a follow up for a week later if they ignore it."
+  expect: writing-cold-outreach
+- prompt: "Customer is shouting down the phone because their delivery is two days late and I started last week. What do I say?"
+  expect: de-escalating-upset-customers
+- prompt: "This person has emailed four times now and is threatening to post about us publicly. I need to calm it down without promising anything I can't actually deliver."
+  expect: de-escalating-upset-customers
+- prompt: "Ticket says the app logged them out three times today. I've checked and we did have a short outage. Draft the reply."
+  expect: drafting-support-replies
+- prompt: "Someone wants a refund for something outside our usual window but they're clearly upset and it's their third contact. What do I write back?"
+  expect: drafting-support-replies
+- prompt: "Forty messages back and forth about a broken export. Engineering won't read all that. Boil it down for them."
+  expect: summarising-tickets-for-escalation
+- prompt: "Handing this account over to the next shift and I need a short summary so they don't have to reread the whole thread."
+  expect: summarising-tickets-for-escalation
+- prompt: "We keep answering the same 'how do I reset my password' email. Turn it into a help page."
+  expect: writing-help-centre-articles
+- prompt: "The new feature went out this week and support is drowning in the same how-to questions. Write the article for it."
+  expect: writing-help-centre-articles

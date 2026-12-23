@@ -1,0 +1,68 @@
+- prompt: "I asked a chatbot how much a small wedding costs and it gave me a whole list of numbers. How do I know which of that is real?"
+  expect: checking-ai-output
+- prompt: "My uncle forwarded me an AI-written piece about a new diet and it references studies. Can you go through it and tell me what I should double check before I believe any of it?"
+  expect: checking-ai-output
+- prompt: "I have to tell a freelancer we're not going to keep working together and I don't want to sound harsh. Can you write the email?"
+  expect: drafting-difficult-emails
+- prompt: "Our supplier shipped the wrong order for the third time. I want to write to them without sounding angry but I need it fixed by Friday."
+  expect: drafting-difficult-emails
+- prompt: "Should I take the contract role that pays more but has no sick leave, or stay where I am? I keep going back and forth."
+  expect: making-decisions-with-tradeoffs
+- prompt: "I'm choosing between three laptops for work and I have no idea how to compare them fairly. Can you help me lay out the trade-offs?"
+  expect: making-decisions-with-tradeoffs
+- prompt: "Here's everything I need to do next week plus my daughter's appointments and two training days. It's far more than fits. Help me plan it."
+  expect: planning-a-realistic-week
+- prompt: "I've got 12 things on my list and only three free days. What should I actually focus on?"
+  expect: planning-a-realistic-week
+- prompt: "This planning application notice runs to 40 pages and I only need the key points before I object. Can you break it down?"
+  expect: summarising-long-documents
+- prompt: "I have to read this entire policy document before a meeting tomorrow morning and there's no way I'll manage it. Give me the short version with what I'm supposed to do."
+  expect: summarising-long-documents
+- prompt: "My script works fine on my laptop but crashes on the server with a segmentation fault. Where do I even start?"
+  expect: debugging-systematically
+- prompt: "We bumped the library version yesterday and now the app throws a null pointer error on the login screen. It worked the day before."
+  expect: debugging-systematically
+- prompt: "I've just joined a new team and nobody's back until next week. What does this file actually do?"
+  expect: explaining-unfamiliar-code
+- prompt: "I inherited this module and I have to change it without breaking anything. Walk me through how it works and what's risky."
+  expect: explaining-unfamiliar-code
+- prompt: "Here's the diff for my pull request, can you look it over before I ask a teammate?"
+  expect: reviewing-code-changes
+- prompt: "My colleague is away and I'm the only one who can approve this change. Give it a proper once-over."
+  expect: reviewing-code-changes
+- prompt: "We had the site down for 40 minutes last night. I've got the alert times and the chat log, help me write it up for tomorrow's review."
+  expect: writing-incident-postmortems
+- prompt: "I need to put together the write-up of yesterday's payment outage. I don't want it to sound like we're blaming anyone."
+  expect: writing-incident-postmortems
+- prompt: "I want to write up a proposal for adding a caching layer before I start coding. Can you help me structure it?"
+  expect: writing-technical-design-docs
+- prompt: "The team asked me for a short design doc on how we'd move file uploads to a separate service. I don't know what sections they expect."
+  expect: writing-technical-design-docs
+- prompt: "We've got a new settings page with no test cases for it. I'd rather just poke around for an hour, but I want it to be structured."
+  expect: planning-exploratory-testing-sessions
+- prompt: "I'm running a bug bash with three testers on Friday. Can you help me plan how we'll use the time and what we'll look for?"
+  expect: planning-exploratory-testing-sessions
+- prompt: "The checkout button sometimes does nothing on mobile. I have a screen recording but no idea how to write this up properly."
+  expect: writing-bug-reports
+- prompt: "Here are my messy notes from testing this morning, can you turn them into a ticket the developers won't just send back to me?"
+  expect: writing-bug-reports
+- prompt: "This user story only says that a user can reset their password, with almost no acceptance criteria. What should we actually test?"
+  expect: writing-test-cases-from-user-stories
+- prompt: "I need a checklist of test scenarios for the new invoice upload feature before sprint review."
+  expect: writing-test-cases-from-user-stories
+- prompt: "I'm meeting five customers next week about their billing problems and I don't want to waste their time. How should I prepare?"
+  expect: planning-user-interviews
+- prompt: "Can you look at these interview questions I wrote and tell me if they're nudging people toward the answer I already want?"
+  expect: planning-user-interviews
+- prompt: "We've got about 60 tickets and ideas piled up and room for only 8 this sprint. How do we choose?"
+  expect: prioritising-the-backlog
+- prompt: "I need to explain to the founders why half the feature requests aren't getting built this quarter. Can you help me sort the list?"
+  expect: prioritising-the-backlog
+- prompt: "I've exported 400 app reviews and support chats into a spreadsheet. What are people actually complaining about?"
+  expect: synthesising-customer-feedback
+- prompt: "We ran a survey and got pages of comments. I need the main themes with a few real quotes I can drop into a deck."
+  expect: synthesising-customer-feedback
+- prompt: "The boss just says we need a referral feature and nothing else. I have to turn that into something the team can build."
+  expect: writing-product-requirements
+- prompt: "I need a one-page spec for the new notification settings screen so design and engineering stop asking me clarifying questions."
+  expect: writing-product-requirements

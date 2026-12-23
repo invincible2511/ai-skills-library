@@ -1,0 +1,68 @@
+- prompt: "Expose our tools to my AI assistant."
+  expect: mcp-builder
+- prompt: "We want other teams to plug our billing API into their own assistants without every team writing a custom integration. I've heard there is a standard way to wrap an API so any compatible client can discover and call it. Build that wrapper for me in Python and tell me how to run it on my machine to try it out."
+  expect: mcp-builder
+- prompt: "Nobody wants to touch the giant app anymore. Where do we even start cutting it up?"
+  expect: microservices-architect
+- prompt: "Six teams deploy one Java application together and every release seems to break something nobody touched. We are not rewriting it from scratch. Help me decide which pieces come out first, what data each one ends up owning, and how they keep working when a neighbour is down."
+  expect: microservices-architect
+- prompt: "We can't tell what broke last night."
+  expect: observability-and-instrumentation
+- prompt: "A background job failed overnight and by the time anyone noticed the logs had already rotated away. Right now the only thing we chart is CPU usage. I want enough logging, counters and request tracing added that next time we can follow one request end to end and see exactly which step died."
+  expect: observability-and-instrumentation
+- prompt: "Checkout is painfully slow on phones."
+  expect: performance-optimization
+- prompt: "Since the last release people say the order screen takes six or seven seconds to appear on mid-range phones, and the same code felt instant before. The code looks completely ordinary to me. Find where the time is going, then give me the fixes in the order you would do them and a way to check each one actually helped."
+  expect: performance-optimization
+- prompt: "Cut this work into small steps."
+  expect: planning-and-task-breakdown
+- prompt: "We have a rough wish list for saved views in the app: filters, sharing with teammates, permissions, and somewhere to store them. I'm the only person starting on it next Monday and honestly I don't know where to begin. Break it into pieces small enough to finish in a day, in an order where I can ship something each week."
+  expect: planning-and-task-breakdown
+- prompt: "Postgres is crawling every Monday morning."
+  expect: postgres-pro
+- prompt: "Our main Postgres box holds about 800GB, one weekly report brings the whole server to a standstill, and the tables get so bloated that someone has to run maintenance by hand each weekend. Look at how the database is configured and what that report is doing, and tell me the changes that stop the Mondays from hurting."
+  expect: postgres-pro
+- prompt: "Tidy up my messy Python script."
+  expect: python-pro
+- prompt: "I inherited a 900 line Python script that pulls data, transforms it and writes reports. It works, but nobody will touch it: no type hints, errors swallowed with bare except clauses, and the test suite is three print statements. Rebuild it the way a careful Python team would, with real typing, proper error handling and tests I can run in CI."
+  expect: python-pro
+- prompt: "Our new endpoint stores user data and I'm nervous about shipping it as is."
+  expect: security-and-hardening
+- prompt: "Before we go live, one new endpoint accepts a JSON blob from the browser, stores personal details, and hands back another user's record if you guess the ID right. Sessions come from cookies we set ourselves. Walk through what an attacker would try first and list what we must change before launch."
+  expect: security-and-hardening
+- prompt: "I keep pasting the same instructions."
+  expect: skill-creator
+- prompt: "Every session I paste a long block telling the assistant how we want our code documented and reviewed, and I'm tired of it. I'd like to turn those instructions into something the assistant can load automatically when the work matches, and I'd also like a way to tell whether a revised version of it behaves better than the one it replaced."
+  expect: skill-creator
+- prompt: "Write the spec before we code."
+  expect: spec-driven-development
+- prompt: "The request we got is basically 'let customers pause their subscription'. Sales, support and two engineers each describe it differently. Turn that fuzzy ask into a written plan with clear scope, an explicit list of what is not in scope for the first version, and the edge cases we are going to argue about later."
+  expect: spec-driven-development
+- prompt: "Set up a new Spring Boot service."
+  expect: spring-boot-engineer
+- prompt: "We're starting an internal service in Java that has to expose REST endpoints, sign people in through the company token provider, read and write through a repository layer on Postgres, and make a couple of long running calls that shouldn't block everything else. Get the project structure and configuration in place so the team can add features tomorrow."
+  expect: spring-boot-engineer
+- prompt: "One report query got slow after we added a few million rows."
+  expect: sql-pro
+- prompt: "Our sales dashboard query joins four tables, groups by month, and has got slower every quarter as the data grows. Hand rewriting hasn't helped and we run it on Postgres in one place and MySQL in another. Show me how to find where the time goes, then give me a version that finishes in under a second on both."
+  expect: sql-pro
+- prompt: "We page people for CPU spikes but nobody gets warned when the queue stops draining."
+  expect: sre-engineer
+- prompt: "We page someone whenever CPU crosses eighty percent, half those pages are noise, and the real outages still slip past us. I want written goals for how reliable this service should be, alerts that actually match those goals, and a plain plan the on-call person can follow when something breaks at 3am."
+  expect: sre-engineer
+- prompt: "Put our cloud resources into Terraform."
+  expect: terraform-engineer
+- prompt: "Everything in our cloud account was clicked together in the console by people who have since left, and the two environments that are supposed to be identical drift apart every week. Start converting it to infrastructure as code, and include how we store state so two engineers can work at the same time without overwriting each other."
+  expect: terraform-engineer
+- prompt: "Prove the bug, then fix it."
+  expect: test-driven-development
+- prompt: "A bug report says the discount calculator charges tax on items that were already discounted once the order goes over two hundred. The fix looks like a one liner. Take it the way you would want it done: write the failing test first, watch it fail, then make the smallest change that makes it pass."
+  expect: test-driven-development
+- prompt: "Make this quarterly deck look presentable."
+  expect: theme-factory
+- prompt: "I have a quarterly update deck and a one page HTML summary, and both currently look like somebody typed into a plain white box. Give them a coherent look with a proper color palette and type choices, apply it to both, and make them consistent enough that they read as one family of documents."
+  expect: theme-factory
+- prompt: "Check my local app in a browser."
+  expect: webapp-testing
+- prompt: "I've got the front end running on localhost:5173 and the signup form does not match what I expected when I click through it. Open it, walk every step the way a user would, capture screenshots as you go, and save the console errors so I know exactly what to fix first."
+  expect: webapp-testing

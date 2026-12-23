@@ -1,0 +1,120 @@
+- prompt: "What is photosynthesis?"
+  expect: none
+- prompt: "How do I say \"where is the bathroom\" in Spanish?"
+  expect: none
+- prompt: "What's 15 percent of 47.50?"
+  expect: none
+- prompt: "Tell me a joke about a bad chef."
+  expect: none
+- prompt: "How do you make simple pancake batter at home?"
+  expect: none
+- prompt: "My coffee went cold again. How do I keep it hot longer?"
+  expect: none
+- prompt: "What's the capital of Portugal?"
+  expect: none
+- prompt: "What does the word \"ubiquitous\" mean?"
+  expect: none
+- prompt: "How many minutes are there in two and a half hours?"
+  expect: none
+- prompt: "How do you say thank you in Japanese?"
+  expect: none
+- prompt: "Why is the sky blue? My daughter asked and I had no idea."
+  expect: none
+- prompt: "Quick one: is a tomato a fruit or a vegetable?"
+  expect: none
+- prompt: "Can you give me a dad joke about bicycles?"
+  expect: none
+- prompt: "I've only got eggs, flour and milk in the house. What simple dinner can I make?"
+  expect: none
+- prompt: "How do I get a coffee stain out of a white shirt?"
+  expect: none
+- prompt: "What is a mortgage, in plain words?"
+  expect: none
+- prompt: "How long do penguins live in the wild?"
+  expect: none
+- prompt: "Dinner came to 60 dollars and we're splitting three ways. How much is each of us paying?"
+  expect: none
+- prompt: "How do you say goodbye in French?"
+  expect: none
+- prompt: "What does \"irony\" actually mean? I keep using it in the wrong place."
+  expect: none
+- prompt: "Morning! Nothing much happening here, just finishing my tea. How are you today?"
+  expect: none
+- prompt: "What's the largest planet in our solar system?"
+  expect: none
+- prompt: "My cat slept on my keyboard all night, so I'm starting late. Anyway, how do I make scrambled eggs that aren't rubbery?"
+  expect: none
+- prompt: "How do I convert 5 kilometres into miles?"
+  expect: none
+- prompt: "How do you say \"excuse me\" in Italian?"
+  expect: none
+- prompt: "What is inflation?"
+  expect: none
+- prompt: "Give me a short joke about a dentist."
+  expect: none
+- prompt: "What's the longest river in the world?"
+  expect: none
+- prompt: "How do I make overnight oats?"
+  expect: none
+- prompt: "How do I tie a tie properly?"
+  expect: none
+- prompt: "What is 7 times 8?"
+  expect: none
+- prompt: "How do you say bread in German?"
+  expect: none
+- prompt: "What is democracy?"
+  expect: none
+- prompt: "How many seconds are there in a whole day?"
+  expect: none
+- prompt: "Tell me something funny, I've had a really long day."
+  expect: none
+- prompt: "How do I boil an egg so the yolk stays soft in the middle?"
+  expect: none
+- prompt: "First proper snow of the year here. Does cold weather actually make people sick, or is that a myth?"
+  expect: none
+- prompt: "What's the difference between weather and climate?"
+  expect: none
+- prompt: "How do you say \"how much does this cost\" in Thai?"
+  expect: none
+- prompt: "Can you give me a pun about coffee?"
+  expect: none
+- prompt: "How do I get grass stains out of kids' clothes?"
+  expect: none
+- prompt: "What is a tariff?"
+  expect: none
+- prompt: "How many continents are there?"
+  expect: none
+- prompt: "I can't sleep. Tell me something calm to think about."
+  expect: none
+- prompt: "What's the area of a circle with a radius of 5 cm?"
+  expect: none
+- prompt: "I've got a lot on at work this week and everything feels equally urgent. There's a stack of messages I've been ignoring, two people waiting on me for something, and I can't tell what actually matters first. Can you help me get on top of it?"
+  expect: none
+- prompt: "Help me get better at my job."
+  expect: none
+- prompt: "My team seems off lately. Any ideas what might be going on?"
+  expect: none
+- prompt: "I need to write something for work but I'm not sure what shape it should take yet. My manager just said to put together a few notes on where we stand, which could be a paragraph or could be five pages. I don't want to send the wrong thing and waste everyone's time."
+  expect: none
+- prompt: "Can you help me plan my work? It's all a bit of a mess at the moment."
+  expect: none
+- prompt: "I feel stuck in my career. Any thoughts on what I should do next?"
+  expect: none
+- prompt: "We should really tidy up how we do things around here at some point."
+  expect: none
+- prompt: "I have a project starting next month and I want it to go better than the last one did. Where would you even begin?"
+  expect: none
+- prompt: "Something awkward came up with my team this week and I'm not sure how to handle it."
+  expect: none
+- prompt: "What should I be focusing on at work this quarter?"
+  expect: none
+- prompt: "I need to get more organised at work. Where would you start?"
+  expect: none
+- prompt: "Things at work could be running better but I can't put my finger on what's off. Deadlines slip a little every month and everyone is busy, yet nothing ever seems to land on time. I suspect it's partly how we do things, but I couldn't explain it to anyone if they asked."
+  expect: none
+- prompt: "Can you look at how we do things here and tell us what to improve?"
+  expect: none
+- prompt: "I've got way too much on my plate and no idea how to trim it down."
+  expect: none
+- prompt: "I started a new job recently and I'm still finding my feet. Any general advice?"
+  expect: none
