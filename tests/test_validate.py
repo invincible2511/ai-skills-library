@@ -369,3 +369,31 @@ def test_malformed_trigger_cases_are_errors(tmp_path, monkeypatch, text, message
 def test_trigger_cases_for_unknown_skill_are_errors(tmp_path, monkeypatch):
     errors = trigger_report(tmp_path, monkeypatch, {"alpha": cases(), "ghost": cases(skill="ghost")})
     assert len(errors) == 1 and "skill that does not exist" in errors[0]
+
+
+def heldout_report(tmp_path, monkeypatch, text, names=("alpha",)):
+    folder = tmp_path / "evals" / "heldout"
+    folder.mkdir(parents=True)
+    (folder / "set.yml").write_text(text, encoding="utf-8")
+    monkeypatch.setattr(validate, "HELDOUT_DIR", folder)
+    report = validate.Report()
+    count = validate.check_heldout(report, {n: tmp_path / n for n in names})
+    return count, report.errors
+
+
+def test_heldout_entries_name_a_skill_or_none(tmp_path, monkeypatch):
+    text = '- prompt: "help me with alpha"\n  expect: alpha\n- prompt: "hello"\n  expect: none\n'
+    assert heldout_report(tmp_path, monkeypatch, text) == (2, [])
+
+
+@pytest.mark.parametrize(
+    ("text", "message"),
+    [
+        ('- prompt: "x"\n  expect: ghost\n', "not a skill or `none`"),
+        ('- prompt: ""\n  expect: alpha\n', "non-empty `prompt`"),
+        ("prompt: x\n", "must be a list"),
+    ],
+)
+def test_malformed_heldout_entries_are_errors(tmp_path, monkeypatch, text, message):
+    _, errors = heldout_report(tmp_path, monkeypatch, text)
+    assert len(errors) == 1 and message in errors[0]

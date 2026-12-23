@@ -101,6 +101,17 @@ should_not_trigger:      # at least 4: requests for a related skill, or for no s
   - "Summarise this email thread into action items"
 ```
 
+### Held-out requests
+
+`evals/heldout/` holds requests written independently of the trigger cases, each naming the skill it needs or `none`. They measure how well a tool picks skills for wording it has never seen, so they must never be used to tune one: no copying them into trigger cases or routing examples. New held-out requests should come from someone who has not read the trigger cases.
+
+```yaml
+- prompt: "Our supplier shipped the wrong order again and I need to write to them firmly"
+  expect: drafting-difficult-emails
+- prompt: "What is the capital of Peru?"
+  expect: none
+```
+
 ## Curated skills
 
 To propose a third-party skill for `curated/`, confirm that its upstream licence is MIT, Apache-2.0, BSD, ISC, CC BY 4.0 or CC0, verified in the upstream repository. Copy the folder unmodified, add the attribution note at the top of the `SKILL.md` body, add the upstream `LICENSE` (and `NOTICE` for Apache-2.0 when present), and add an entry to `curated/sources.yml`. Skills under other licences can be added to `curated/further-reading.yml` as links only.

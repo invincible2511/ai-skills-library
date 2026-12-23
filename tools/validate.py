@@ -68,6 +68,7 @@ INLINE_CODE_RE = re.compile(r"`[^`\n]+`")
 SKIP_DIRS = {".git", "docs", "site", "site-pages", "node_modules", ".venv", "venv", "__pycache__"}
 BLOCKED_TERMS_FILE = ".blocked-terms"
 TRIGGERS_DIR = ROOT / "evals" / "triggers"
+HELDOUT_DIR = ROOT / "evals" / "heldout"
 MIN_SHOULD, MIN_SHOULD_NOT = 6, 4
 
 # Invisible characters that can hide or reorder text an agent will read: soft hyphen, Arabic letter mark,
@@ -442,6 +443,28 @@ def check_trigger_cases(report: Report, names: dict[str, Path]) -> int:
     return len(found)
 
 
+def check_heldout(report: Report, names: dict[str, Path]) -> int:
+    """Held-out requests, never used to tune a router: each names the skill it needs, or `none`."""
+    count = 0
+    for path in sorted(HELDOUT_DIR.glob("*.yml")) if HELDOUT_DIR.is_dir() else []:
+        try:
+            data = yaml.safe_load(read_text(path))
+        except yaml.YAMLError as exc:
+            report.error(path, f"not valid YAML: {exc}")
+            continue
+        if not isinstance(data, list):
+            report.error(path, "must be a list of {prompt, expect} entries")
+            continue
+        for i, entry in enumerate(data, 1):
+            if not (isinstance(entry, dict) and isinstance(entry.get("prompt"), str) and entry["prompt"].strip()):
+                report.error(path, f"entry {i} needs a non-empty `prompt`")
+            elif entry.get("expect") != "none" and entry.get("expect") not in names:
+                report.error(path, f"entry {i} expects `{entry.get('expect')}`, which is not a skill or `none`")
+            else:
+                count += 1
+    return count
+
+
 def main() -> int:
     report = Report()
     names: dict[str, Path] = {}
@@ -450,6 +473,7 @@ def main() -> int:
     links = check_links(report)
     check_indexes(report)
     triggers = check_trigger_cases(report, names)
+    heldout = check_heldout(report, names)
     files = check_tracked_files(report, blocked_terms())
 
     for w in report.warnings:
@@ -458,7 +482,8 @@ def main() -> int:
         print(f"error: {e}")
     print(
         f"\nChecked {original} original skills, {curated} curated skills, {triggers} trigger case files, "
-        f"{links} relative links and {files} tracked files: {len(report.errors)} errors, {len(report.warnings)} warnings."
+        f"{heldout} held-out requests, {links} relative links and {files} tracked files: "
+        f"{len(report.errors)} errors, {len(report.warnings)} warnings."
     )
     return 1 if report.errors else 0
 

@@ -8,6 +8,7 @@ Notable changes to this library. The format follows [Keep a Changelog](https://k
 
 - Trigger cases for all 102 skills in `evals/triggers/`: six requests that should load each skill and four near misses that should not, so tools that pick skills automatically can be measured.
 - The validator requires trigger cases for every skill and checks their shape.
+- A held-out set in `evals/heldout/`: 264 requests written independently of the trigger cases, two per skill plus 60 that need no skill, for measuring skill pickers on wording they have never seen. The validator checks every entry names a real skill or `none`.
 
 ### Changed
 
