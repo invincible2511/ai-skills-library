@@ -4,6 +4,8 @@ Notable changes to this library. The format follows [Keep a Changelog](https://k
 
 ## [Unreleased]
 
+## [0.4.0] - 2026-12-24
+
 ### Added
 
 - A "Pick your skills" page on the website, for people who do not use a terminal: steps for Claude.ai and for ChatGPT, Gemini or other assistants, then every skill by role with a download link.
@@ -62,7 +64,8 @@ Notable changes to this library. The format follows [Keep a Changelog](https://k
 - 31 curated third-party skills, pinned to upstream commits, with licences and attribution.
 - Validator, index and website builders, and CI that checks every skill on each push.
 
-[Unreleased]: https://github.com/invincible2511/ai-skills-library/compare/v0.3.0...HEAD
+[Unreleased]: https://github.com/invincible2511/ai-skills-library/compare/v0.4.0...HEAD
+[0.4.0]: https://github.com/invincible2511/ai-skills-library/compare/v0.3.0...v0.4.0
 [0.3.0]: https://github.com/invincible2511/ai-skills-library/compare/v0.2.0...v0.3.0
 [0.2.0]: https://github.com/invincible2511/ai-skills-library/compare/v0.1.0...v0.2.0
 [0.1.0]: https://github.com/invincible2511/ai-skills-library/releases/tag/v0.1.0
