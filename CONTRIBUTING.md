@@ -145,3 +145,5 @@ mkdocs build --strict -f mkdocs.site.yml
 ```
 
 The same checks run in CI on every pull request, plus a secret scan. Pull requests from forks do not receive the maintainer's private blocked-terms list, so that one check runs after merge. To block names of your own (an employer, a client), list them one per line in a `.blocked-terms` file at the repository root; it is gitignored. Content contributions are accepted under CC BY 4.0, and code contributions under MIT.
+
+Commit messages follow [Conventional Commits](https://www.conventionalcommits.org/): a first line such as `feat(teacher): add a skill for parent emails`, at most 72 characters, then a blank line and any detail. To have git check each message as you commit, opt in once per clone with `git config core.hooksPath .githooks`.
