@@ -9,14 +9,18 @@ Hand-written site pages live in site-pages/.
 
 from __future__ import annotations
 
+import io
 import re
 import shutil
+import zipfile
 from pathlib import Path
 
 import yaml
 
 from library import (
+    CURATED_DIR,
     ROOT,
+    SKILLS_DIR,
     load_curated_sources,
     load_further_reading,
     load_original_skills,
@@ -30,6 +34,9 @@ from library import (
 
 DOCS = ROOT / "docs"
 PAGES = ROOT / "site-pages"
+DOWNLOADS = DOCS / "downloads"
+SKILLS_HELP = "https://support.claude.com/en/articles/12512198-how-to-create-custom-skills"
+ZIP_JUNK = {"__pycache__", "node_modules", ".venv", ".git", ".DS_Store", "Thumbs.db"}
 LINK_RE = re.compile(r"(!?)\[([^\]]*)\]\(([^)\s]+)((?:\s+\"[^\"]*\")?)\)")
 FENCE_RE = re.compile(r"^(`{3,}|~{3,}).*?^\1\s*$", re.DOTALL | re.MULTILINE)
 CATEGORY_TITLES = {
@@ -108,6 +115,13 @@ def rewrite_repo_links(text: str, source_dir: Path) -> str:
     return outside_fences(text, fix_part)
 
 
+def claude_line(name: str) -> str:
+    return (
+        f"**Use it in Claude.ai:** download [{name}.zip](../../downloads/{name}.zip), then in Claude open Customize, "
+        "then Skills, then Add, then Upload skill. See the [step-by-step upload instructions](../../pick.md#claude-ai)."
+    )
+
+
 def prompt_section(prompt_path: Path) -> str:
     _, body = strip_h1(read_text(prompt_path))
     return "## Copy-paste prompt\n\n" + body.strip()
@@ -145,7 +159,10 @@ def build_original(roles: list[dict], grouped: dict) -> list:
                 f"    **In any chat assistant:** use the [copy-paste prompt](#copy-paste-prompt) at the end of this page.\n\n"
                 f"    Role: [{role['title']}](../index.md). Licence: CC BY 4.0."
             )
-            body = f"# {title}\n\n{info}\n\n{rest.strip()}\n\n{prompt_section(s.path / 'PROMPT.md')}"
+            body = (
+                f"# {title}\n\n{claude_line(s.folder)}\n\n{info}\n\n{rest.strip()}\n\n"
+                f"{prompt_section(s.path / 'PROMPT.md')}"
+            )
             write(target / "index.md", page(
                 {
                     "title": f"{title}: AI skill and prompt for {role['audience']}",
@@ -211,7 +228,7 @@ def build_curated() -> list:
                 f"    Install it by copying that folder into your skills directory, as with any Agent Skill."
             )
             desc = str(meta.get("description", s["summary"]))
-            out = f"# {s['name']}\n\n{note}\n\n**Description:** {desc}\n\n{body.strip()}"
+            out = f"# {s['name']}\n\n{claude_line(folder.name)}\n\n{note}\n\n**Description:** {desc}\n\n{body.strip()}"
             write(DOCS / "curated" / s["name"] / "index.md", page(
                 {
                     "title": f"{s['name']} (curated Agent Skill)",
@@ -246,6 +263,143 @@ def build_curated() -> list:
     return nav
 
 
+def skill_files(folder: Path, base: Path) -> dict[str, bytes]:
+    """Zip entries for one skill: its folder name at the top, so Claude.ai recognises the upload."""
+    root = folder.resolve()
+    if not root.is_relative_to(base.resolve()):
+        raise SystemExit(f"Skill folder {folder} is outside {base}.")
+    files = {}
+    for p in sorted(folder.rglob("*")):
+        rel = p.relative_to(folder)
+        if rel.as_posix() == "PROMPT.md" or ZIP_JUNK.intersection(rel.parts) or not p.is_file():
+            continue
+        # Resolving catches symlinks, at any depth, that point outside the skill folder.
+        if not p.resolve().is_relative_to(root):
+            continue
+        files[f"{folder.name}/{rel.as_posix()}"] = p.read_bytes()
+    return files
+
+
+def zip_bytes(entries: dict[str, bytes]) -> bytes:
+    buf = io.BytesIO()
+    with zipfile.ZipFile(buf, "w") as zf:
+        for name in sorted(entries):
+            # Fixed date, system and permissions so builds with the same Python and zlib give identical zips.
+            info = zipfile.ZipInfo(name, (1980, 1, 1, 0, 0, 0))
+            info.compress_type = zipfile.ZIP_DEFLATED
+            info.create_system = 3
+            info.external_attr = 0o100644 << 16
+            zf.writestr(info, entries[name])
+    return buf.getvalue()
+
+
+def write_download(name: str, entries: dict[str, bytes]) -> bytes:
+    path = DOWNLOADS / name
+    if path.exists():
+        raise SystemExit(f"Two downloads would be named {name}.")
+    data = zip_bytes(entries)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_bytes(data)
+    return data
+
+
+def build_downloads(grouped: dict, sources: list[dict]) -> None:
+    for role_id, skills in grouped.items():
+        role_zip = {
+            f"{s.folder}.zip": write_download(f"{s.folder}.zip", skill_files(s.path, SKILLS_DIR / role_id))
+            for s in skills
+        }
+        write_download(f"{role_id}-skills.zip", role_zip)
+    for s in sources:
+        folder = ROOT / s["path"]
+        write_download(f"{folder.name}.zip", skill_files(folder, CURATED_DIR))
+
+
+def build_pick(roles: list[dict], grouped: dict, sources: list[dict]) -> None:
+    header = ["| Skill | What it does | Download |", "|-------|--------------|----------|"]
+    lines = [
+        "# Pick your skills",
+        "",
+        "Choose the skills that fit your work, download them and add them to your AI assistant. "
+        "All you need is a web browser.",
+        "",
+        "## In Claude.ai or Claude Desktop {#claude-ai}",
+        "",
+        f"1. Check that code execution is turned on in Claude's settings; skills need it. "
+        f"See [Anthropic's guide to custom skills]({SKILLS_HELP}).",
+        "2. Download a skill's zip file from the tables below and keep it zipped. "
+        "To get all the skills for a role at once, use its \"Download all\" link, then unzip that file: "
+        "inside is one zip per skill.",
+        "",
+        "    If your browser unzipped the download (Safari does this), use the zip from the Bin, "
+        "or zip the folder again: right-click it and choose Compress.",
+        "",
+        "3. In Claude.ai, open Customize, then Skills. In Claude Desktop, select Customize in the sidebar, "
+        "then Skills (or Plugins, if the sidebar shows that).",
+        "4. Select Add, then Upload skill (if the menu shows Upload plugin instead, use that), and choose one "
+        "skill zip. Repeat for each skill.",
+        "5. Switch the skill on in your skills list.",
+        "6. Start a new chat and ask for the task in your own words. Claude uses the skill when your request matches.",
+        "",
+        "Uploading skills works on Claude plans where Skills are available. On Team and Enterprise plans, "
+        "skills must be turned on for the organisation and user-created skills allowed; "
+        "if you do not see Upload skill, ask an Owner.",
+        "",
+        "## In ChatGPT, Gemini or another assistant {#other-assistants}",
+        "",
+        "1. Open the skill's page from the tables below.",
+        "2. Go to \"Copy-paste prompt\" at the end of the page, select the prompt and copy it "
+        "(or use the copy button).",
+        "3. Replace each `[BRACKETED]` part with your own details, delete lines that do not apply, "
+        "and paste it into a new chat.",
+        "",
+    ]
+    for role in roles:
+        skills = grouped.get(role["id"], [])
+        if not skills:
+            continue
+        first = role["title"].split()[0]
+        label = role["title"] if first.isupper() else role["title"][0].lower() + role["title"][1:]
+        lines += [
+            f"## {role['title']}",
+            "",
+            role["intro"],
+            "",
+            f"[Download all {len(skills)} {label} skills](downloads/{role['id']}-skills.zip)",
+            "",
+            *header,
+        ]
+        for s in skills:
+            lines.append(
+                f"| [{md_escape_cell(s.title)}]({role['id']}/{s.folder}/index.md) | {md_escape_cell(s.summary)} "
+                f"| [Download {s.folder}.zip](downloads/{s.folder}.zip) |"
+            )
+        lines.append("")
+    if sources:
+        lines += [
+            "## Curated skills",
+            "",
+            "Skills by other authors, redistributed under their original licences. "
+            "Each skill page shows its author and licence.",
+            "",
+            *header,
+        ]
+        for s in sorted(sources, key=lambda x: x["name"]):
+            name = Path(s["path"]).name
+            lines.append(
+                f"| [{s['name']}](curated/{s['name']}/index.md) | {md_escape_cell(s['summary'])} "
+                f"| [Download {name}.zip](downloads/{name}.zip) |"
+            )
+    write(DOCS / "pick.md", page(
+        {
+            "title": "Pick your AI skills and add them to Claude, ChatGPT or Gemini",
+            "description": "Download skills for Claude.ai, or copy the prompt for ChatGPT, Gemini "
+            "or any other assistant. No terminal needed.",
+        },
+        "\n".join(lines),
+    ))
+
+
 def copy_site_pages(roles: list[dict], grouped: dict) -> None:
     role_list = "\n".join(
         f"- [{r['title']}]({r['id']}/index.md): {len(grouped.get(r['id'], []))} skills. {r['intro']}" for r in roles
@@ -271,9 +425,13 @@ def main() -> None:
     copy_site_pages(roles, grouped)
     role_nav = build_original(roles, grouped)
     curated_nav = build_curated()
+    sources = load_curated_sources()
+    build_downloads(grouped, sources)
+    build_pick(roles, grouped, sources)
 
     nav = [
         {"Home": "index.md"},
+        {"Pick your skills": "pick.md"},
         {"How to use": "how-to-use.md"},
         {"Skills by role": role_nav},
         {"Curated skills": curated_nav},
@@ -291,7 +449,7 @@ def main() -> None:
     )
     write(ROOT / "mkdocs.site.yml", config)
     count = sum(len(v) for v in grouped.values())
-    print(f"Built docs/ with {len(roles)} roles, {count} skills and {len(load_curated_sources())} curated skills.")
+    print(f"Built docs/ with {len(roles)} roles, {count} skills and {len(sources)} curated skills, with downloads.")
 
 
 if __name__ == "__main__":

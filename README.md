@@ -69,7 +69,7 @@ mkdir -p ~/.claude/skills
 cp -r ai-skills-library/skills/qa-tester/writing-test-cases-from-user-stories ~/.claude/skills/
 ```
 
-**claude.ai and the Claude apps.** On plans where Skills are available, zip a skill folder (the folder itself at the top of the archive) and upload it in the Skills section of settings.
+**claude.ai and the Claude apps.** On plans where Skills are available, download a ready-made zip from the website's [Pick your skills](https://invincible2511.github.io/ai-skills-library/pick/) page, or zip a skill folder yourself (the folder itself at the top of the archive), then in Claude open Customize, then Skills, then Add, then Upload skill, and switch the skill on. Skills need code execution turned on.
 
 ```bash
 cd ai-skills-library/skills/teacher
@@ -171,7 +171,7 @@ curated/                       third-party skills with their licences
 tools/
   validate.py                  checks format, house rules, licences and links
   build_index.py               regenerates the README and role indexes
-  build_docs.py                assembles the website source in docs/
+  build_docs.py                assembles the website source and skill zips in docs/
 site-pages/                    hand-written website pages
 ```
 

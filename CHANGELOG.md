@@ -4,6 +4,12 @@ Notable changes to this library. The format follows [Keep a Changelog](https://k
 
 ## [Unreleased]
 
+### Added
+
+- A "Pick your skills" page on the website, for people who do not use a terminal: steps for Claude.ai and for ChatGPT, Gemini or other assistants, then every skill by role with a download link.
+- A ready-to-upload zip for every skill, original and curated, for Claude.ai and Claude Desktop (open Customize, then Skills, then Add, then Upload skill), plus one zip per role holding that role's skill zips. Each skill page links to its zip. The website build writes them to `docs/downloads/`, identical on every build with the same Python and zlib.
+- An opt-in commit message check for contributors: `git config core.hooksPath .githooks` makes git check each message for a Conventional Commits first line of at most 72 characters and for hidden characters.
+
 ## [0.3.0] - 2026-12-23
 
 ### Added

@@ -32,7 +32,7 @@ Then ask for the task in your own words ("review this diff before I merge it").
 
 ### claude.ai and the Claude apps
 
-Skills can be added in the settings of claude.ai on plans where Skills are available. Zip the skill folder so that the folder itself is at the top of the archive, then upload it:
+Skills can be added on plans where Skills are available, with code execution turned on: in Claude, open Customize, then Skills, then Add, then Upload skill, and switch the skill on. Every skill page has a ready-made zip to download; see [pick your skills](pick.md#claude-ai) for the steps. To make the zip yourself, zip the skill folder so that the folder itself is at the top of the archive:
 
 ```bash
 cd ai-skills-library/skills/teacher

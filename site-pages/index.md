@@ -12,7 +12,8 @@ Practical, ready-to-use AI skills for {{ skill_count }} everyday tasks across {{
 
 Every skill says what to give the assistant, the steps it should follow, the output to expect, a short worked example, and where its limits are. They are written to help you do the work well, not to do it for you: the assistant asks for missing facts, flags uncertainty, and stops at points where a qualified person should take over.
 
-[How to use these skills](how-to-use.md){ .md-button .md-button--primary }
+[Pick your skills](pick.md){ .md-button .md-button--primary }
+[How to use these skills](how-to-use.md){ .md-button }
 [Contribute a skill](contributing.md){ .md-button }
 
 ## Skills by role
