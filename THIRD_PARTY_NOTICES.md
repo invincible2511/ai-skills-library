@@ -2,24 +2,30 @@
 
 # Third-party notices
 
-The skills in `curated/` were written by other people and are redistributed here, unmodified apart from
-an attribution note at the top of each `SKILL.md` body, under their original licences. Each folder
-contains the upstream licence text. Original content in `skills/` is not covered by this file.
+The skills in `curated/` were written by other people and are redistributed here under their original
+licences, unmodified apart from an attribution note at the top of each `SKILL.md` body, which also lists
+any corrections made. Each folder contains the upstream licence text. Original content in `skills/` is
+not covered by this file.
 
 | Skill | Source | Commit | Author | Licence |
 |-------|--------|--------|--------|---------|
+| [accessibility](curated/accessibility) | https://github.com/affaan-m/ECC/tree/88e768f5966094ce7ee163d205ce61c0a566ae31/skills/accessibility | `88e768f59660` | Affaan Mustafa | MIT |
 | [api-and-interface-design](curated/api-and-interface-design) | https://github.com/addyosmani/agent-skills/tree/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/api-and-interface-design | `57d90c8b288b` | Addy Osmani | MIT |
 | [architecture-designer](curated/architecture-designer) | https://github.com/Jeffallan/claude-skills/tree/781572d084b03fdd9f048af030d1dd7c841a6e4b/plugin/skills/architecture-designer | `781572d084b0` | Jeffallan | MIT |
 | [ci-cd-and-automation](curated/ci-cd-and-automation) | https://github.com/addyosmani/agent-skills/tree/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/ci-cd-and-automation | `57d90c8b288b` | Addy Osmani | MIT |
 | [cloud-architect](curated/cloud-architect) | https://github.com/Jeffallan/claude-skills/tree/781572d084b03fdd9f048af030d1dd7c841a6e4b/plugin/skills/cloud-architect | `781572d084b0` | Jeffallan | MIT |
+| [database-migrations](curated/database-migrations) | https://github.com/affaan-m/ECC/tree/88e768f5966094ce7ee163d205ce61c0a566ae31/skills/database-migrations | `88e768f59660` | Affaan Mustafa | MIT |
 | [database-optimizer](curated/database-optimizer) | https://github.com/Jeffallan/claude-skills/tree/781572d084b03fdd9f048af030d1dd7c841a6e4b/plugin/skills/database-optimizer | `781572d084b0` | Jeffallan | MIT |
 | [debugging-and-error-recovery](curated/debugging-and-error-recovery) | https://github.com/addyosmani/agent-skills/tree/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/debugging-and-error-recovery | `57d90c8b288b` | Addy Osmani | MIT |
 | [deprecation-and-migration](curated/deprecation-and-migration) | https://github.com/addyosmani/agent-skills/tree/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/deprecation-and-migration | `57d90c8b288b` | Addy Osmani | MIT |
 | [devops-engineer](curated/devops-engineer) | https://github.com/Jeffallan/claude-skills/tree/781572d084b03fdd9f048af030d1dd7c841a6e4b/plugin/skills/devops-engineer | `781572d084b0` | Jeffallan | MIT |
 | [documentation-and-adrs](curated/documentation-and-adrs) | https://github.com/addyosmani/agent-skills/tree/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/documentation-and-adrs | `57d90c8b288b` | Addy Osmani | MIT |
+| [error-handling](curated/error-handling) | https://github.com/affaan-m/ECC/tree/88e768f5966094ce7ee163d205ce61c0a566ae31/skills/error-handling | `88e768f59660` | Affaan Mustafa | MIT |
 | [fastapi-expert](curated/fastapi-expert) | https://github.com/Jeffallan/claude-skills/tree/781572d084b03fdd9f048af030d1dd7c841a6e4b/plugin/skills/fastapi-expert | `781572d084b0` | Jeffallan | MIT |
 | [frontend-design](curated/frontend-design) | https://github.com/anthropics/skills/tree/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/frontend-design | `c82f95bc9d46` | Anthropic, PBC | Apache-2.0 |
+| [golang-patterns](curated/golang-patterns) | https://github.com/affaan-m/ECC/tree/88e768f5966094ce7ee163d205ce61c0a566ae31/skills/golang-patterns | `88e768f59660` | Affaan Mustafa | MIT |
 | [graphql-architect](curated/graphql-architect) | https://github.com/Jeffallan/claude-skills/tree/781572d084b03fdd9f048af030d1dd7c841a6e4b/plugin/skills/graphql-architect | `781572d084b0` | Jeffallan | MIT |
+| [inventory-demand-planning](curated/inventory-demand-planning) | https://github.com/affaan-m/ECC/tree/88e768f5966094ce7ee163d205ce61c0a566ae31/skills/inventory-demand-planning | `88e768f59660` | evos | Apache-2.0 |
 | [kubernetes-specialist](curated/kubernetes-specialist) | https://github.com/Jeffallan/claude-skills/tree/781572d084b03fdd9f048af030d1dd7c841a6e4b/plugin/skills/kubernetes-specialist | `781572d084b0` | Jeffallan | MIT |
 | [mcp-builder](curated/mcp-builder) | https://github.com/anthropics/skills/tree/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/mcp-builder | `c82f95bc9d46` | Anthropic, PBC | Apache-2.0 |
 | [microservices-architect](curated/microservices-architect) | https://github.com/Jeffallan/claude-skills/tree/781572d084b03fdd9f048af030d1dd7c841a6e4b/plugin/skills/microservices-architect | `781572d084b0` | Jeffallan | MIT |
@@ -28,7 +34,10 @@ contains the upstream licence text. Original content in `skills/` is not covered
 | [planning-and-task-breakdown](curated/planning-and-task-breakdown) | https://github.com/addyosmani/agent-skills/tree/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/planning-and-task-breakdown | `57d90c8b288b` | Addy Osmani | MIT |
 | [postgres-pro](curated/postgres-pro) | https://github.com/Jeffallan/claude-skills/tree/781572d084b03fdd9f048af030d1dd7c841a6e4b/plugin/skills/postgres-pro | `781572d084b0` | Jeffallan | MIT |
 | [python-pro](curated/python-pro) | https://github.com/Jeffallan/claude-skills/tree/781572d084b03fdd9f048af030d1dd7c841a6e4b/plugin/skills/python-pro | `781572d084b0` | Jeffallan | MIT |
+| [quality-nonconformance](curated/quality-nonconformance) | https://github.com/affaan-m/ECC/tree/88e768f5966094ce7ee163d205ce61c0a566ae31/skills/quality-nonconformance | `88e768f59660` | evos | Apache-2.0 |
+| [rust-patterns](curated/rust-patterns) | https://github.com/affaan-m/ECC/tree/88e768f5966094ce7ee163d205ce61c0a566ae31/skills/rust-patterns | `88e768f59660` | Affaan Mustafa | MIT |
 | [security-and-hardening](curated/security-and-hardening) | https://github.com/addyosmani/agent-skills/tree/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/security-and-hardening | `57d90c8b288b` | Addy Osmani | MIT |
+| [seo](curated/seo) | https://github.com/affaan-m/ECC/tree/88e768f5966094ce7ee163d205ce61c0a566ae31/skills/seo | `88e768f59660` | Affaan Mustafa | MIT |
 | [skill-creator](curated/skill-creator) | https://github.com/anthropics/skills/tree/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/skill-creator | `c82f95bc9d46` | Anthropic, PBC | Apache-2.0 |
 | [spec-driven-development](curated/spec-driven-development) | https://github.com/addyosmani/agent-skills/tree/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/spec-driven-development | `57d90c8b288b` | Addy Osmani | MIT |
 | [spring-boot-engineer](curated/spring-boot-engineer) | https://github.com/Jeffallan/claude-skills/tree/781572d084b03fdd9f048af030d1dd7c841a6e4b/plugin/skills/spring-boot-engineer | `781572d084b0` | Jeffallan | MIT |
@@ -36,4 +45,5 @@ contains the upstream licence text. Original content in `skills/` is not covered
 | [terraform-engineer](curated/terraform-engineer) | https://github.com/Jeffallan/claude-skills/tree/781572d084b03fdd9f048af030d1dd7c841a6e4b/plugin/skills/terraform-engineer | `781572d084b0` | Jeffallan | MIT |
 | [test-driven-development](curated/test-driven-development) | https://github.com/addyosmani/agent-skills/tree/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/test-driven-development | `57d90c8b288b` | Addy Osmani | MIT |
 | [theme-factory](curated/theme-factory) | https://github.com/anthropics/skills/tree/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/theme-factory | `c82f95bc9d46` | Anthropic, PBC | Apache-2.0 |
+| [typescript-patterns](curated/typescript-patterns) | https://github.com/affaan-m/ECC/tree/88e768f5966094ce7ee163d205ce61c0a566ae31/skills/typescript-patterns | `88e768f59660` | Affaan Mustafa | MIT |
 | [webapp-testing](curated/webapp-testing) | https://github.com/anthropics/skills/tree/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/webapp-testing | `c82f95bc9d46` | Anthropic, PBC | Apache-2.0 |

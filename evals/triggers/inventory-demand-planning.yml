@@ -1,0 +1,21 @@
+skill: inventory-demand-planning
+should_trigger:
+  - "How much safety stock do we need?"
+  - "Forecast demand for this new store"
+  - "Classify these products by ABC XYZ"
+  - "Plan replenishment for the holiday rush"
+  - "When should we start marking down stock?"
+  - "Estimate the promo lift and dip"
+  - "Our reorder points were set last year; recalculate them using recent demand variability and lead times."
+  - "We have twelve stores and inconsistent sales; choose a forecasting approach for slow movers versus fast movers."
+  - "A buy-one-get-one promotion is next month; estimate the lift and the post-promotion dip for each location."
+  - "The season is changing and winter coats are sitting; plan the markdown timing and transfer stock between stores."
+  - "Which segmentation method should we use for thousands of items across six warehouses?"
+  - "Lead times jumped from two weeks to six; show how safety stock and service level targets should change."
+should_not_trigger:
+  - "Build a sales dashboard showing revenue by region."
+  - "Write a spreadsheet formula for the rolling average."
+  - "Forecast next year's ad spend from past campaign results."
+  - "Make the SQL query joining orders and stock faster."
+  - "Design a schema for the warehouse bin locations."
+  - "Write a blog outline on retail trends."

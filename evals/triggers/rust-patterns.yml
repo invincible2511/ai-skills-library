@@ -1,0 +1,21 @@
+skill: rust-patterns
+should_trigger:
+  - "Why does the borrow checker reject this?"
+  - "Convert this panic to a proper Rust error"
+  - "Review my Rust trait bounds"
+  - "Make this Rust struct own its strings"
+  - "Choose Arc or Rc for this cache"
+  - "Fix this Send bound on my future"
+  - "I hold a mutable reference while iterating the vector; restructure this Rust loop safely."
+  - "Design an error enum for a Rust CLI that keeps library errors distinct from user messages."
+  - "Share a connection pool between async tasks; decide between Arc, Mutex, and channels."
+  - "Implement a trait for both owned and borrowed values without duplicating the parser."
+  - "Our Rust worker spawns threads inside a loop and clones everything; improve ownership and performance."
+  - "Review this crate's public API for unnecessary clones, lifetime noise, and fragile error types."
+should_not_trigger:
+  - "How do I organize packages in this Go service?"
+  - "Refactor this Python generator to stream rows."
+  - "Where does this TypeScript discriminated union fail?"
+  - "Make this C++ template compile faster."
+  - "Configure the CI workflow to cache build artifacts."
+  - "Write property tests for the numeric parser."

@@ -1,0 +1,21 @@
+skill: error-handling
+should_trigger:
+  - "Design a typed error hierarchy for Go"
+  - "Should this retry use exponential backoff?"
+  - "Add a circuit breaker around the client"
+  - "Rewrite these confusing error messages"
+  - "Catch errors at the React boundary properly"
+  - "Return typed errors from this Python client"
+  - "Our payment call retries four times even on validation failures; decide which errors are retryable and add jitter."
+  - "Design error types for a TypeScript SDK so callers can tell a temporary outage from a bad request."
+  - "The downstream service is slow and our threads pile up waiting; add a circuit breaker and a clear fallback."
+  - "Users see raw stack traces in the page; write friendly messages and log the technical details safely."
+  - "We wrap every Python exception with raise Exception; introduce a small typed hierarchy and preserve causes."
+  - "Decide where to catch errors in the Go service so every HTTP response has the right status and message."
+should_not_trigger:
+  - "Why is my Rust result type failing to compile?"
+  - "Add structured logging and tracing to every handler."
+  - "Our Go code is unidiomatic; review the package structure."
+  - "Write a PostgreSQL savepoint block for the batch insert."
+  - "Write a test that forces the HTTP client to time out."
+  - "Tune the server socket timeout for idle connections."

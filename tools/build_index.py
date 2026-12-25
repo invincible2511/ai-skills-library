@@ -116,9 +116,10 @@ def third_party_notices(sources: list[dict]) -> str:
         "",
         "# Third-party notices",
         "",
-        "The skills in `curated/` were written by other people and are redistributed here, unmodified apart from",
-        "an attribution note at the top of each `SKILL.md` body, under their original licences. Each folder",
-        "contains the upstream licence text. Original content in `skills/` is not covered by this file.",
+        "The skills in `curated/` were written by other people and are redistributed here under their original",
+        "licences, unmodified apart from an attribution note at the top of each `SKILL.md` body, which also lists",
+        "any corrections made. Each folder contains the upstream licence text. Original content in `skills/` is",
+        "not covered by this file.",
         "",
     ]
     if not sources:

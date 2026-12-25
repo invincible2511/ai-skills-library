@@ -49,6 +49,7 @@ CATEGORY_TITLES = {
     "frontend-and-ui": "Frontend and UI",
     "documents-and-writing": "Documents and writing",
     "ai-and-agents": "AI and agents",
+    "operations-and-supply-chain": "Operations and supply chain",
     "general": "General",
 }
 
@@ -209,6 +210,8 @@ def build_curated() -> list:
             lines.append(f"| [{s['name']}]({s['name']}/index.md) | {md_escape_cell(s['summary'])} | {s['licence']} |")
             folder = ROOT / s["path"]
             meta, body = split_front_matter(read_text(folder / "SKILL.md"))
+            quote = re.match(r"\A\s*>(.*?)(\n\s*\n|\Z)", body, flags=re.DOTALL)
+            fixed = quote and re.search(r"Changes: this note, and (corrections to .*?)\.\s*\Z", quote.group(1), re.DOTALL)
             # The attribution note is shown as an admonition instead of the raw quote.
             body = re.sub(r"\A\s*>.*?(\n\s*\n|\Z)", "", body, count=1, flags=re.DOTALL)
             body = rewrite_repo_links(body, folder)
@@ -223,7 +226,9 @@ def build_curated() -> list:
                 f"    Written by {s['author']}. Source: [{repo_name}]({source}) at commit `{str(s['commit'])[:7]}`. "
                 f"Licence: {s['licence']}"
                 + (", and these files remain under CC BY-SA 4.0" if share_alike else "")
-                + f". Redistributed unmodified under that licence; see the [folder in this repository]({repo_tree(s['path'])}) "
+                + (f". Redistributed under that licence with {fixed.group(1)}" if fixed
+                   else ". Redistributed unmodified under that licence")
+                + f"; see the [folder in this repository]({repo_tree(s['path'])}) "
                 f"for the full files and licence text.\n\n"
                 f"    Install it by copying that folder into your skills directory, as with any Agent Skill."
             )

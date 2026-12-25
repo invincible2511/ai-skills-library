@@ -260,3 +260,84 @@
   author: Anthropic, PBC
   category: testing-and-quality
   summary: 'Tests local web applications with Playwright scripts: checking behaviour, capturing screenshots and reading browser logs.'
+- name: database-migrations
+  path: curated/database-migrations
+  repo: https://github.com/affaan-m/ECC
+  upstream_path: skills/database-migrations
+  commit: 88e768f5966094ce7ee163d205ce61c0a566ae31
+  licence: MIT
+  author: Affaan Mustafa
+  category: data-and-databases
+  summary: 'Plans safe, reversible database migrations: expand and contract renames, concurrent indexes, batched backfills and lock-aware changes.'
+- name: typescript-patterns
+  path: curated/typescript-patterns
+  repo: https://github.com/affaan-m/ECC
+  upstream_path: skills/typescript-patterns
+  commit: 88e768f5966094ce7ee163d205ce61c0a566ae31
+  licence: MIT
+  author: Affaan Mustafa
+  category: software-development
+  summary: 'Writes strict, type-safe TypeScript: compiler settings, narrowing, unknown over any, and async patterns that fail safely.'
+- name: golang-patterns
+  path: curated/golang-patterns
+  repo: https://github.com/affaan-m/ECC
+  upstream_path: skills/golang-patterns
+  commit: 88e768f5966094ce7ee163d205ce61c0a566ae31
+  licence: MIT
+  author: Affaan Mustafa
+  category: software-development
+  summary: 'Writes and reviews idiomatic Go: error wrapping, interfaces, goroutines without leaks, errgroup and linting.'
+- name: rust-patterns
+  path: curated/rust-patterns
+  repo: https://github.com/affaan-m/ECC
+  upstream_path: skills/rust-patterns
+  commit: 88e768f5966094ce7ee163d205ce61c0a566ae31
+  licence: MIT
+  author: Affaan Mustafa
+  category: software-development
+  summary: 'Writes and reviews idiomatic Rust: ownership and borrowing, error types, traits, and safe concurrency and async.'
+- name: error-handling
+  path: curated/error-handling
+  repo: https://github.com/affaan-m/ECC
+  upstream_path: skills/error-handling
+  commit: 88e768f5966094ce7ee163d205ce61c0a566ae31
+  licence: MIT
+  author: Affaan Mustafa
+  category: software-development
+  summary: 'Designs error handling across TypeScript, Python and Go: typed errors, retries with jitter, circuit breakers and clear messages.'
+- name: accessibility
+  path: curated/accessibility
+  repo: https://github.com/affaan-m/ECC
+  upstream_path: skills/accessibility
+  commit: 88e768f5966094ce7ee163d205ce61c0a566ae31
+  licence: MIT
+  author: Affaan Mustafa
+  category: frontend-and-ui
+  summary: 'Designs, builds and audits accessible interfaces to WCAG 2.2 AA on the web, iOS and Android.'
+- name: seo
+  path: curated/seo
+  repo: https://github.com/affaan-m/ECC
+  upstream_path: skills/seo
+  commit: 88e768f5966094ce7ee163d205ce61c0a566ae31
+  licence: MIT
+  author: Affaan Mustafa
+  category: frontend-and-ui
+  summary: 'Audits and improves search visibility: technical SEO, on-page content, structured data and Core Web Vitals.'
+- name: quality-nonconformance
+  path: curated/quality-nonconformance
+  repo: https://github.com/affaan-m/ECC
+  upstream_path: skills/quality-nonconformance
+  commit: 88e768f5966094ce7ee163d205ce61c0a566ae31
+  licence: Apache-2.0
+  author: evos
+  category: operations-and-supply-chain
+  summary: 'Manages non-conformances in manufacturing: NCR disposition, root cause, CAPA, 8D and statistical process control.'
+- name: inventory-demand-planning
+  path: curated/inventory-demand-planning
+  repo: https://github.com/affaan-m/ECC
+  upstream_path: skills/inventory-demand-planning
+  commit: 88e768f5966094ce7ee163d205ce61c0a566ae31
+  licence: Apache-2.0
+  author: evos
+  category: operations-and-supply-chain
+  summary: 'Plans retail demand and stock: forecasting method choice, ABC and XYZ segments, safety stock and reorder points.'

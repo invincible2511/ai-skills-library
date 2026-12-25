@@ -1,0 +1,21 @@
+skill: quality-nonconformance
+should_trigger:
+  - "Start a non-conformance report for the cracked housing"
+  - "Run a 5-Why on this line failure"
+  - "Our SPC chart shows a shift"
+  - "Write an 8D for the rejected lot"
+  - "What AQL should we sample?"
+  - "Open a CAPA for the supplier issue"
+  - "Three batches failed incoming inspection; decide the disposition and whether a corrective action is needed."
+  - "The press keeps producing out of tolerance holes; build an Ishikawa diagram and trace the root cause."
+  - "Our audit found missing calibration records; write the non-conformance, containment, and follow-up plan."
+  - "Interpret these control chart points and explain whether the process is stable before we ship."
+  - "A supplier shipped parts without certificates; plan the supplier quality audit and required corrective actions."
+  - "We need a fault tree analysis for the valve leak and a CAPA that closes the finding cleanly."
+should_not_trigger:
+  - "Plan how to move our quality database to a new schema."
+  - "Write a Python script to summarize inspection CSV files."
+  - "Draft a standard operating procedure for machine startup."
+  - "Write an incident postmortem for yesterday's outage."
+  - "Analyze sales trends and forecast next quarter."
+  - "Speed up the query that pulls defect counts from PostgreSQL."

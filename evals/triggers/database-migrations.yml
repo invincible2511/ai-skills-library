@@ -1,0 +1,21 @@
+skill: database-migrations
+should_trigger:
+  - "Rename a column without taking the service offline"
+  - "Add a nullable column to the users table"
+  - "How do I undo a bad schema change?"
+  - "Backfill the new column in batches"
+  - "Create an index without locking the table"
+  - "Write a migration to split the name column"
+  - "We need to change a popular table during business hours and keep the site responsive."
+  - "Draft an expand and contract plan to rename a column still read by three services."
+  - "A process dies halfway through rewriting a million rows; make the job restartable and idempotent."
+  - "Show the Prisma workflow for adding a composite index to a large table."
+  - "Write the up and down migration scripts and the order to run them in production."
+  - "The ORM wants one big alter statement; split it into steps we can pause between."
+should_not_trigger:
+  - "Design a normalized schema for multi-tenant billing."
+  - "Our query on the orders table is slow; optimize it."
+  - "Set up PostgreSQL logical replication for a read replica."
+  - "Plan how to retire the legacy billing service."
+  - "Configure VACUUM thresholds on the database cluster."
+  - "Rank invoices per customer with a window function."

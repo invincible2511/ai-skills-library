@@ -1,0 +1,21 @@
+skill: typescript-patterns
+should_trigger:
+  - "How do I narrow this union properly?"
+  - "Turn on strict mode without breaking builds"
+  - "Replace any with a generic here"
+  - "Review this TypeScript pull request"
+  - "Why does my type guard not narrow?"
+  - "Split these modules to avoid cycles"
+  - "We keep casting through unknown; design a generic helper that preserves the input type."
+  - "Strict compiler flags trigger dozens of implicit any errors; fix them without weakening the settings."
+  - "Write a type-level test proving this mapped type rejects an extra key."
+  - "Model loading, success, and failure as a discriminated union in the fetch wrapper."
+  - "This utility converts callback-style functions to promises; make every overload infer its arguments."
+  - "A file reaches into a sibling package's internals; draw cleaner boundaries and trim the dependency list."
+should_not_trigger:
+  - "Explain Rust lifetimes in this borrow error."
+  - "How should I structure error handling for a Go HTTP service?"
+  - "Our Python API returns untyped dictionaries; add annotations."
+  - "Write tests for the sorting helper using example inputs."
+  - "The page layout breaks on narrow screens."
+  - "Find the race condition in this concurrent Go worker."

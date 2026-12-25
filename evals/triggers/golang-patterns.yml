@@ -1,0 +1,21 @@
+skill: golang-patterns
+should_trigger:
+  - "Is this Go struct idiomatic?"
+  - "Review my Go error wrapping"
+  - "How should I organize this Go package?"
+  - "Best way to build a worker pool?"
+  - "Why does this goroutine leak?"
+  - "Simplify this verbose Go interface"
+  - "My Go service has one giant package; split it into sensible internal boundaries."
+  - "Review this Go handler for naming, error returns, and context handling conventions."
+  - "I keep reaching for Java patterns in Go; rewrite this constructor and config plainly."
+  - "This Go repository passes config through every constructor; propose a cleaner driver with functional options or one struct."
+  - "Two goroutines write to the same map under load; make this idiomatic and race free."
+  - "Our Go code returns concrete types everywhere; review whether interfaces belong at the consumer side."
+should_not_trigger:
+  - "Diagnose this deadlock in our PostgreSQL transaction."
+  - "Explain ownership and borrowing in this Rust module."
+  - "Add retries and a circuit breaker to our TypeScript client."
+  - "Write a Python script to parse the logs."
+  - "Set up a Dockerfile and CI workflow for the service."
+  - "Why does this TypeScript generic fail to infer?"

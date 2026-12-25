@@ -1,0 +1,21 @@
+skill: accessibility
+should_trigger:
+  - "Audit this form for WCAG compliance"
+  - "Screen reader ignores my toggle button"
+  - "Focus gets trapped in this dialog"
+  - "Fix low contrast on disabled buttons"
+  - "Make this custom dropdown keyboard accessible"
+  - "Add proper labels to the icon buttons"
+  - "Our mobile app's swipe action has no hint for screen reader users; add traits and labels."
+  - "A modal opens but focus stays behind it; move focus in, keep it there, and restore it on close."
+  - "Check this checkout flow against WCAG 2.2 AA and list every failure with a concrete fix."
+  - "Small tap targets in the mobile toolbar make controls hard to hit; increase size and spacing."
+  - "Our custom tabs use click handlers on divs; give them correct roles, states, and arrow key support."
+  - "Review the whole page for color contrast, heading order, and announcements after submit."
+should_not_trigger:
+  - "Improve the page layout and visual hierarchy for the landing screen."
+  - "Why is the mobile menu animation janky?"
+  - "Test the signup form in a headless browser."
+  - "Speed up the largest contentful paint metric."
+  - "Add a dark mode palette with better brand colors."
+  - "Check this mobile app for memory leaks."

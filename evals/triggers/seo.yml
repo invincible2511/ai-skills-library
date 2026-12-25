@@ -1,0 +1,21 @@
+skill: seo
+should_trigger:
+  - "Why are our product pages not ranking?"
+  - "Write JSON-LD for these recipes"
+  - "Generate a sitemap for the new blog"
+  - "Map keywords to these landing pages"
+  - "Our robots.txt blocks the wrong paths"
+  - "Audit technical SEO on the storefront"
+  - "We have duplicate title tags and thin category pages; plan an on-page cleanup that improves organic search visibility."
+  - "Add schema markup for events and validate it before shipping."
+  - "Our posts repeat the same keyword everywhere; build a content brief and internal linking plan."
+  - "The site is slow on mobile and Core Web Vitals fail; find the causes and write an action plan."
+  - "Traffic dropped after a redesign; audit crawlability, redirects, canonical tags, and server errors."
+  - "Create a keyword map for a ten page site and show which existing pages need new or merged content."
+should_not_trigger:
+  - "Make the hero section more visually striking."
+  - "Improve the checkout form's keyboard navigation."
+  - "Write the landing page copy for a launch."
+  - "Make our SQL reports run faster."
+  - "Set up analytics events for signups."
+  - "Write a blog post outlining the benefits of solar panels."
