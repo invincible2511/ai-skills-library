@@ -9,8 +9,10 @@ Each folder is an Agent Skill (`SKILL.md`) with a copy-paste version for any ass
 | Skill | What it does | Prompt |
 |-------|--------------|--------|
 | [Debugging systematically](debugging-systematically/SKILL.md) | Guides a reproduce, hypothesise, test and narrow loop from an error message, stack trace or odd behaviour to a confirmed root cause. | [PROMPT.md](debugging-systematically/PROMPT.md) |
+| [Delivering a change](delivering-a-change/SKILL.md) | Takes a ticket, bug report or feature request from understanding and root cause to tested, reviewed code ready to commit. | [PROMPT.md](delivering-a-change/PROMPT.md) |
 | [Explaining unfamiliar code](explaining-unfamiliar-code/SKILL.md) | Explains an unfamiliar file or function to a newcomer, covering purpose, inputs and outputs, control flow, side effects, assumptions and risky areas. | [PROMPT.md](explaining-unfamiliar-code/PROMPT.md) |
 | [Reviewing code changes](reviewing-code-changes/SKILL.md) | Reviews a code diff or pull request for correctness, edge cases, security, error handling, tests and readability, with findings ranked by severity. | [PROMPT.md](reviewing-code-changes/PROMPT.md) |
+| [Shipping a pull request](shipping-a-pull-request/SKILL.md) | Turns a finished, tested change into a pull request when asked, with focused commits, a pushed branch and a clear description. | [PROMPT.md](shipping-a-pull-request/PROMPT.md) |
 | [Writing incident postmortems](writing-incident-postmortems/SKILL.md) | Turns an incident timeline and notes into a blameless postmortem with impact, root cause, contributing factors and action items with owners and dates. | [PROMPT.md](writing-incident-postmortems/PROMPT.md) |
 | [Writing technical design docs](writing-technical-design-docs/SKILL.md) | Turns a feature idea or problem statement into a technical design document with goals, options and trade-offs, a chosen approach, rollout plan and risks. | [PROMPT.md](writing-technical-design-docs/PROMPT.md) |
 

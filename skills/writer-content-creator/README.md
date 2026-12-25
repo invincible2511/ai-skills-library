@@ -9,6 +9,7 @@ Each folder is an Agent Skill (`SKILL.md`) with a copy-paste version for any ass
 | Skill | What it does | Prompt |
 |-------|--------------|--------|
 | [Editing for clarity](editing-for-clarity/SKILL.md) | Line edits a draft for clarity and concision while keeping the author's voice, showing each change with a reason and flagging unsupported claims. | [PROMPT.md](editing-for-clarity/PROMPT.md) |
+| [Editing out AI writing patterns](editing-out-ai-writing-patterns/SKILL.md) | Gives text an AI helped write a final pass so it reads like the person wrote it, cutting filler, hedging, inflated words and repetitive structure. | [PROMPT.md](editing-out-ai-writing-patterns/PROMPT.md) |
 | [Outlining articles](outlining-articles/SKILL.md) | Plans an article from a topic and audience with angle options, a working headline, a reader promise, a section outline and the evidence each section needs. | [PROMPT.md](outlining-articles/PROMPT.md) |
 | [Repurposing content across channels](repurposing-content-across-channels/SKILL.md) | Adapts one source piece into versions for a newsletter, LinkedIn post, short video script and thread, keeping every claim faithful to the source. | [PROMPT.md](repurposing-content-across-channels/PROMPT.md) |
 

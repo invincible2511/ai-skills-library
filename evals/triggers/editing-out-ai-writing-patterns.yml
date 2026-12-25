@@ -1,0 +1,21 @@
+skill: editing-out-ai-writing-patterns
+should_trigger:
+  - "Make this sound less like AI"
+  - "Humanize this AI text"
+  - "Remove the AI tone from my email"
+  - "This reads like a chatbot wrote it"
+  - "Make my AI draft sound like me"
+  - "Cut the AI fluff from this post"
+  - "I drafted this post with an AI assistant and it sounds generic. Rewrite it so it sounds like me, without adding anything new."
+  - "My manager says this announcement sounds AI-generated. Reword the stiff parts so it sounds like me, leaving every number and name alone."
+  - "This AI draft leans on words like leverage, seamless and in today's fast-paced world. Replace them with plain speech and keep every figure and name."
+  - "Give this AI-assisted article a last pass: trim the empty intro, the soft qualifiers and the forced three-item lists, but keep my dry humour."
+  - "Before I send this AI-drafted newsletter, even out the identical sentence openings, padded triples and stiff transitions without adding anything."
+  - "An AI tool wrote most of this cover letter and it sounds robotic. Make it read naturally and keep my real experience accurate."
+should_not_trigger:
+  - "Tighten this report for clarity and cut it to one page."
+  - "Check the facts and add a source for each statistic in my article."
+  - "Write a new blog post about our product launch from these bullet points."
+  - "Review this code diff for edge cases and missing tests."
+  - "Outline a technical design document for our billing migration."
+  - "Translate this paragraph into French and keep the formal tone."

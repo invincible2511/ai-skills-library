@@ -1,0 +1,21 @@
+skill: delivering-a-change
+should_trigger:
+  - "Fix this bug end to end"
+  - "Implement this ticket for me"
+  - "Take ticket ABC-12 to done, tested"
+  - "Implement this issue end to end with tests"
+  - "Implement the feature in this ticket"
+  - "Take this story from plan to tested code"
+  - "Here is a bug report from support: the export button does nothing in one browser. Find the cause, fix it and add a test, but do not commit anything."
+  - "Implement the story below: users can save a search and see it on their dashboard. Plan it first, check the plan with me, then write the code and the tests."
+  - "Fix this bug end to end: the checkout total is wrong when a discount and free delivery both apply. Reproduce it, fix the cause and run the tests before handing it back."
+  - "Take this feature request from rough notes to working, tested code, and stop before committing so I can look at the diff."
+  - "Take this bug to done: our signup form accepts duplicate email addresses. Work out why, propose a fix, implement it once I agree and show me what changed."
+  - "I have a ticket to add CSV export to the reports page. Ask me anything unclear, write a short plan, then build it with tests and leave it uncommitted."
+should_not_trigger:
+  - "Review this pull request diff for bugs before I merge it."
+  - "Commit these changes, push the branch and open a pull request against main."
+  - "Write a technical design document for the new notification service before we start coding."
+  - "Walk me through the staging logs and narrow down why production slowed down last night."
+  - "Tighten this paragraph for clarity and shorten the sentences."
+  - "Explain what this function does, line by line, with no edits."

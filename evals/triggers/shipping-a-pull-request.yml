@@ -1,0 +1,21 @@
+skill: shipping-a-pull-request
+should_trigger:
+  - "Send my local work upstream for review"
+  - "Put this work on the remote"
+  - "Get the team to inspect my work"
+  - "Create a merge candidate for review"
+  - "Upload my work for review"
+  - "Get this work reviewed by the team"
+  - "Everything is green on my machine and the tasks are complete. Put the work on the remote, group the edits sensibly with descriptive messages, and get a colleague looking at it."
+  - "Can you turn my local edits into a clean submission for the team, with a short write-up covering the goal, the reason, the verification I ran and anything that could break?"
+  - "The patch is complete and all validation passes. Please save the two files as separate logical entries with useful messages, upload them, and ask the maintainers to look."
+  - "There is an unrelated debug file in my checkout that should stay behind. Prepare the submission, upload only the fix, and draft the accompanying write-up."
+  - "The reviewer wanted two adjustments and both are done. Put them on the remote as a draft for the maintainers, reference case 317 in the summary, and list the verification outcomes."
+  - "Please get this ready for the maintainers: start from the latest main line, group the edits into tidy logical units, send them upstream, and tell me whether the diff should be broken into smaller submissions."
+should_not_trigger:
+  - "Review my diff for bugs and missing tests before I share it."
+  - "Implement the ticket pasted below and stop when the change is ready to look over."
+  - "Why is the payment webhook failing with a timeout? Walk through the logs and find the cause."
+  - "Explain the difference between rebase and merge in git."
+  - "Write release notes for versions 2.0 and 2.1 from these commit titles."
+  - "Tighten this paragraph so it is shorter and clearer."
