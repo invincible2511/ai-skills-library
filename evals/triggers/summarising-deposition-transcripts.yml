@@ -1,0 +1,21 @@
+skill: summarising-deposition-transcripts
+should_trigger:
+  - "Digest this evidence record before Tuesday"
+  - "Brief me on what the claimant said under oath"
+  - "Pull out contradictions in this Q&A record"
+  - "Digest this deponent's answers by issue"
+  - "Any questions counsel should ask next?"
+  - "Summarise the testimony by subject, with cites"
+  - "I have a 200-page sworn evidence record from last week and need a topic-by-topic digest with exact quotes and page references."
+  - "Before the mediation I need to know what the other side's expert said about the delivery dates, with page and line references."
+  - "Here is the record of answers given at the tribunal. Go through it and flag where the accounts do not match."
+  - "Our supervising solicitor wants a breakdown by issue, plus admissions and anything marked unclear."
+  - "The bundle has line numbers. Produce a neutral summary of each subject and propose questions counsel could put to the claimant."
+  - "We have two days of examination record here. Give me the key points by subject, exact quotations, conflicts between passages and areas where the claimant avoided answering."
+should_not_trigger:
+  - "Build a dated timeline of these emails and letters for the case file."
+  - "Put this bundle of case documents into an index with exhibit numbers."
+  - "Draft a letter to the client explaining where things stand."
+  - "Summarise this 60-page annual report into five bullet points."
+  - "Write a polite chaser for an invoice that is three weeks late."
+  - "What is the capital of Peru?"

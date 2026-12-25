@@ -90,3 +90,13 @@
   title: Researcher
   audience: researchers
   intro: Literature reviews, survey design, analysis plans and responses to peer review.
+
+- id: legal-assistant
+  title: Paralegal and legal assistant
+  audience: paralegals and legal assistants
+  intro: Deposition digests, case chronologies, document indexes and client status letters, always for the supervising lawyer to review.
+
+- id: hr-recruiter
+  title: HR and recruiting
+  audience: HR and recruiting teams
+  intro: Fair job descriptions, structured interview guides, onboarding plans and policy answers drawn only from your own policies.

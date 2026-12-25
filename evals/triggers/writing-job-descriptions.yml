@@ -1,0 +1,21 @@
+skill: writing-job-descriptions
+should_trigger:
+  - "Write an ad for a weekend shop assistant"
+  - "Help me tidy up this vacancy text"
+  - "Check this listing for sexist language"
+  - "We need to advertise a new driver"
+  - "Turn these manager notes into a vacancy"
+  - "Shorten this role ad for the website"
+  - "Here are the duties and the salary band for our new office coordinator. Write the advert and flag anything that might put off older applicants."
+  - "Can you rewrite our warehouse vacancy so it does not ask for a degree that the job does not need?"
+  - "My boss gave me rough notes for an accounts assistant vacancy, including hours and pay. Put them into something we can publish."
+  - "We are hiring a team leader. Please separate what someone truly needs on day one from what would just be nice, and draft the text."
+  - "Take this draft advert and point out any language that could discourage women or disabled people from applying, then give me a cleaner version."
+  - "Our charity is recruiting a part-time bookkeeper. Produce a short advert and a longer document for the intranet, keeping every fact the same."
+should_not_trigger:
+  - "Write a structured interview guide for a junior analyst."
+  - "Draft a performance improvement plan for an underperforming team member."
+  - "Write a standard procedure for closing the till at night."
+  - "Write a customer-facing refund policy."
+  - "Draft a difficult email telling a candidate they were unsuccessful."
+  - "What is the capital of Portugal?"

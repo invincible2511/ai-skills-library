@@ -192,7 +192,7 @@
   terse: "Writes personalised, honest cold outreach emails and messages with a short follow-up sequence, a true reason for relevance, one clear ask and an easy opt-out."
   use: plain
 - skill: de-escalating-upset-customers
-  source: "f25ae789376f"
+  source: "393c5d4e7809"
   terse: "Plans the approach and wording for calming an upset customer by chat, email or phone, offering options within policy and clear points to escalate."
   use: plain
 - skill: drafting-support-replies

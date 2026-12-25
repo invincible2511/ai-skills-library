@@ -1,0 +1,21 @@
+skill: indexing-case-documents
+should_trigger:
+  - "List these documents with dates and authors"
+  - "Number this bundle for the hearing"
+  - "Make an exhibit list from these files"
+  - "Any duplicates or missing attachments here?"
+  - "Create a document index for these records"
+  - "Flag anything here that might be privileged"
+  - "We have a bundle of about 40 letters, emails and invoices and need a numbered table describing each one neutrally for the barrister."
+  - "Go through this set of disclosures and tell me if any pages look like copies of the same document."
+  - "Please check the bundle for documents that mention an enclosure we do not appear to have."
+  - "Assemble the exhibit schedule for next week's hearing, with number, date, type, sender and recipient."
+  - "Some of these scans have no date and one has a page missing. Note those for checking and keep the entries in date order."
+  - "Mark any correspondence with our lawyers as something the partner needs to look at, and do not decide whether it stays in the bundle."
+should_not_trigger:
+  - "Summarise this deposition transcript by topic with page and line references."
+  - "Build a dated timeline of events from these emails."
+  - "Draft a client update letter from the lawyer's notes."
+  - "Decide whether these documents are legally privileged and remove them."
+  - "Summarise this 80-page report into ten bullet points."
+  - "Write a firm email to a supplier about late delivery."

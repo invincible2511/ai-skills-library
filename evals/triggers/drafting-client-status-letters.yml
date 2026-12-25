@@ -1,0 +1,21 @@
+skill: drafting-client-status-letters
+should_trigger:
+  - "Write a client update from these notes"
+  - "Tell the client what happens next"
+  - "Chase the client for the missing documents"
+  - "Plain-English letter update for our client"
+  - "Draft an email confirming the next steps"
+  - "Client asking where things are, please reply"
+  - "The partner gave me notes about a phone call and wants a short letter to the client explaining what was said and what they need to send us."
+  - "We have a call booked and need to confirm the time, who will ring and what the client should prepare beforehand."
+  - "Please turn these file notes into a calm email to the client covering what has happened and what comes next."
+  - "A client keeps ringing for updates. Write a short reply with the current position, the next steps and any dates they should note."
+  - "Draft a follow-up to the client asking for the signed form and explaining why it is needed by the date in the notes."
+  - "Take the lawyer's summary and produce a friendly, jargon-free letter the partner can check and send to the client this afternoon."
+should_not_trigger:
+  - "Summarise the other side's deposition transcript by topic."
+  - "Put this bundle into an exhibit list with dates and authors."
+  - "Build a dated timeline of the events in these emails."
+  - "Write a firm letter to the other side demanding payment within seven days."
+  - "Explain the new sickness absence rules to staff in a short guide."
+  - "What is the capital of Norway?"

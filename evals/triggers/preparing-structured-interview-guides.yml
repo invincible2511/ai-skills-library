@@ -1,0 +1,21 @@
+skill: preparing-structured-interview-guides
+should_trigger:
+  - "Make a question pack for our panel"
+  - "I need a scorecard for next week's interviews"
+  - "Give me good interview questions for a nurse"
+  - "How do I ask about teamwork fairly?"
+  - "Create questions for a sales role"
+  - "Build a scoring sheet for hiring a courier"
+  - "We have four people interviewing for the same admin job and want to ask everyone the same core questions and compare them on the same scale."
+  - "Here is the vacancy and the duties. Turn them into questions about past behaviour and hypothetical situations, with what a strong answer looks like."
+  - "Our panel keeps judging candidates on gut feel. Give us a script and a simple 1 to 5 rating sheet tied to what the job actually needs."
+  - "I am running first-round chats for a graduate trainee. Suggest lawful prompts and warn me which personal topics to stay away from."
+  - "The last interview loop was inconsistent. Please design a short guide with prompts, probes and evidence notes for each panel member."
+  - "Can you convert the key skills in this role profile into interview tasks and a marking guide that we can use for every applicant?"
+should_not_trigger:
+  - "Help me prepare for an interview tomorrow as a candidate."
+  - "Write the advert for a new receptionist."
+  - "Draft the onboarding schedule for a new starter."
+  - "Give feedback to a colleague who keeps missing deadlines."
+  - "What should I wear to an interview?"
+  - "Summarise this forty page report into five bullets."

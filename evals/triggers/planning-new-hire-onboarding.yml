@@ -1,0 +1,21 @@
+skill: planning-new-hire-onboarding
+should_trigger:
+  - "Plan my new joiner's first week"
+  - "Make a day one checklist for a new starter"
+  - "Who should set up the laptop?"
+  - "Create a 30-60-90 day schedule"
+  - "Help me welcome a new team member"
+  - "Outline the first month for our hire"
+  - "A graduate begins on the fourteenth. List everything that must happen before she arrives, who orders the kit and who books her accounts."
+  - "I manage a small depot and need a simple timetable for a new driver's induction, including safety training and meetings with the team."
+  - "Our last recruit felt lost for weeks. Build a plan with clear milestones at one month, two months and three months and regular review chats."
+  - "Please set out the pre-start paperwork, the welcome schedule for the first morning and the training sessions for the opening fortnight, each with a named owner."
+  - "We have a remote contractor joining the finance team. Map out how to get them set up, introduced and up to speed without anyone forgetting anything."
+  - "Create an induction tracker for a new supervisor that covers equipment, logins, mandatory courses, shadow shifts and probation review dates."
+should_not_trigger:
+  - "Write the job advert for a new driver."
+  - "Make an interview guide with scoring for a supervisor."
+  - "How many days of parental leave do I get?"
+  - "Write a mid-year performance review."
+  - "Draft a standard procedure for opening the warehouse."
+  - "Rewrite this welcome email in a friendlier tone."

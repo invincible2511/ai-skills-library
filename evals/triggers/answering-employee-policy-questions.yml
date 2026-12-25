@@ -1,0 +1,21 @@
+skill: answering-employee-policy-questions
+should_trigger:
+  - "Can I carry over unused holiday?"
+  - "Does the handbook cover sick pay?"
+  - "How do I claim a train ticket?"
+  - "What is our dress code?"
+  - "Is working from home allowed on Fridays?"
+  - "How much notice for annual leave?"
+  - "I have pasted the section on parental leave from our staff guide. How many weeks are paid, and what do I need to submit?"
+  - "My manager said I can buy extra days off. Please check the document below and show me the exact clause that confirms or denies it."
+  - "Read this expenses chapter and tell me whether a client dinner for two colleagues needs prior approval and what receipts are required."
+  - "I am asking about bereavement time. Use only the attached wording to tell me what applies to grandparents and what to do if it is silent."
+  - "Here is our code of conduct. Can I accept a modest gift from a supplier at Christmas, and which paragraph says so?"
+  - "I need a quick answer about study leave: is there paid time for exams, who approves it and what does the policy quote say?"
+should_not_trigger:
+  - "Write a new hybrid working policy for the whole organisation."
+  - "Draft a job description for a payroll assistant."
+  - "Create interview questions for a finance officer."
+  - "Plan the first month for a new receptionist."
+  - "Write a performance review for a team member who is often late."
+  - "Summarise this twenty-five page staff handbook into a one page digest."

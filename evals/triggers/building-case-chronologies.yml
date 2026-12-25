@@ -1,0 +1,21 @@
+skill: building-case-chronologies
+should_trigger:
+  - "Put these events in date order"
+  - "Make a timeline from this case bundle"
+  - "Spot any dates that disagree in these records"
+  - "What happened when, from these letters?"
+  - "Draft a dated list of facts from these files"
+  - "Sort these notes and emails into a sequence"
+  - "I have a box of emails, invoices and letters for the dispute and need every event set out in order with the source shown."
+  - "Our barrister wants a neutral list of what happened and when before the hearing next month."
+  - "Go through these documents and point out where two of them give different dates for the same meeting."
+  - "Which parts of this timeline are missing or undated, and which items point to documents we do not have?"
+  - "We are putting together the factual background for a conference. Build a dated table with a citation for every entry and keep opinions out."
+  - "Here is a new batch of correspondence. Add it to the existing sequence, flag any contradictions and list anything we still need to chase."
+should_not_trigger:
+  - "Summarise this witness transcript by topic with page and line references."
+  - "Create an exhibit index for this bundle with document types and authors."
+  - "Write a plain update to the client about next steps and key dates."
+  - "Turn these meeting notes into actions with owners and deadlines."
+  - "Write a firm email to the other side asking for an overdue payment."
+  - "What is the capital of Canada?"
