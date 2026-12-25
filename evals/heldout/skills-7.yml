@@ -1,0 +1,82 @@
+- prompt: "We need a posting for a junior analyst role. Here are the hiring manager's notes, can you turn them into something we can publish?"
+  expect: writing-job-descriptions
+- prompt: "Draft a job advert for a remote support role based on my notes. Two years of ticket experience is essential, familiarity with any help desk tool is a bonus. Sort what's genuinely required from what's just a perk, cut anything that would put off good applicants, and show the salary band and hybrid days up front."
+  expect: writing-job-descriptions
+- prompt: "Draft a status email to my client"
+  expect: drafting-client-status-letters
+- prompt: "Our client keeps asking where things stand on their house purchase. Write a short update from these notes."
+  expect: drafting-client-status-letters
+- prompt: "Write a status letter for a buyer in a conveyancing matter. The searches came back clean, we are waiting on the seller's fixtures list, and we need proof of funds from them by Friday. Plain language, no predictions about the outcome, no legal advice, formatted so the lawyer can check it and sign the same day."
+  expect: drafting-client-status-letters
+- prompt: "I have around 120 scanned pages for a personal injury bundle. Build me an index with dates, who sent what, and a short description of each."
+  expect: indexing-case-documents
+- prompt: "Put together a document index for our discovery production. Number every item in order and capture the date, document type, sender, recipient, and a one line factual description. Call out anything that might be privileged so the lawyer can rule on it, and spot duplicate scans or emails that are missing their attachments."
+  expect: indexing-case-documents
+- prompt: "I need a digest of yesterday's testimony, the main concessions the witness made and anything that contradicts earlier answers."
+  expect: summarising-deposition-transcripts
+- prompt: "Turn this four hour transcript into a topic by topic summary for the lawyer. For every point give the page and line reference, keep any quoted words exactly as spoken, and pull out concessions, contradictions, and questions worth putting to the witness next. Do not bring in anything that isn't in the transcript."
+  expect: summarising-deposition-transcripts
+- prompt: "Someone in ops wants to know if they can expense a desk chair. Answer using only the policy text below."
+  expect: answering-employee-policy-questions
+- prompt: "An employee asked whether unused annual leave rolls into next year. Reply strictly from the handbook I've pasted, cite the exact section you are relying on, and tell them outright when the handbook says nothing about it. For anything touching law, health, discipline or a complaint, just point them to the right person instead of answering."
+  expect: answering-employee-policy-questions
+- prompt: "A field engineer starts in three weeks. Put together an induction plan covering kit, accounts, training and check-ins."
+  expect: planning-new-hire-onboarding
+- prompt: "Build an induction plan for a support rep starting on the 6th. Lay out what happens before day one, the first day, week one, then milestones at 30, 60 and 90 days. Include equipment ordering, access requests, the training schedule, intro meetings, and a named owner for every step."
+  expect: planning-new-hire-onboarding
+- prompt: "Every interviewer asks something different and scores are all over the place. Give us a consistent structure with a rubric."
+  expect: preparing-structured-interview-guides
+- prompt: "Design an interview pack for a shift supervisor role covering teamwork, judgement under pressure, and handling conflict. Every candidate gets the same behavioural and situational questions, with score anchors for each level and a place to jot evidence as they answer. Also list the questions we must never ask because they touch protected characteristics."
+  expect: preparing-structured-interview-guides
+- prompt: "We need to rename a column on a live table without dropping connections. What does the rollout look like?"
+  expect: database-migrations
+- prompt: "We want to add a status column to an orders table holding roughly 80 million rows and deploy with no downtime. Give me the forward change, a batched backfill that won't lock the table, and the rollback if it goes wrong. We are on PostgreSQL, so keep the steps clear whichever migration tool the repo uses."
+  expect: database-migrations
+- prompt: "Our API responses come back as a mess of unions and casts. Help me design proper narrowing."
+  expect: typescript-patterns
+- prompt: "I am writing a layer that takes untrusted JSON and turns it into typed config. Show me the strict compiler setup, patterns for narrowing input as we validate it, and typed errors for rejected values. Also cover keeping module boundaries clean so internal types don't leak into the public surface."
+  expect: typescript-patterns
+- prompt: "Idiomatic error handling for this Go function"
+  expect: golang-patterns
+- prompt: "Write a worker pool in Go that follows the usual conventions for the language."
+  expect: golang-patterns
+- prompt: "I am building a background job runner in Go and want the package layout and failure handling to feel native to the language. Cover context cancellation, wrapping errors with useful context, and when returning nil is right versus a sentinel value. Keep it close to how the standard library does things, nothing clever."
+  expect: golang-patterns
+- prompt: "Fix the borrow checker error in this code"
+  expect: rust-patterns
+- prompt: "How should error types be organised across a few crates in my Rust project?"
+  expect: rust-patterns
+- prompt: "My Rust service runs concurrent tasks that read from a shared cache. Show me the ownership and locking approach that keeps data races impossible, plus error handling built on traits rather than panics. Prefer small composable types over heavy abstractions."
+  expect: rust-patterns
+- prompt: "Design a retry strategy for our flaky API"
+  expect: error-handling
+- prompt: "We need consistent typed errors and clear user facing failure messages across our TypeScript, Python and Go services."
+  expect: error-handling
+- prompt: "Our checkout flow behaves badly when the payment provider times out. Design typed errors for each failure case, retries with backoff, and a circuit breaker so we stop hammering a dead dependency. Then write the messages the customer actually sees, plain and actionable rather than a raw exception."
+  expect: error-handling
+- prompt: "Our dialog box traps keyboard focus and screen readers skip its title. Bring it up to WCAG AA."
+  expect: accessibility
+- prompt: "Our booking form needs to pass a WCAG 2.2 AA review before launch. Check contrast, keyboard navigation, focus order, label associations and touch target sizes, and tell me exactly what to change in the markup. Include ARIA where native HTML elements won't do the job."
+  expect: accessibility
+- prompt: "Why isn't our site showing in search?"
+  expect: seo
+- prompt: "Audit our technical SEO and hand me a prioritised list of fixes."
+  expect: seo
+- prompt: "Our articles barely earn any organic visits. Audit crawlability, load speed, structured data and the sitemap, then map sensible search terms onto the pages we already have. Give me an ordered plan, starting with the schema markup worth adding first."
+  expect: seo
+- prompt: "Write an NCR for this defective batch"
+  expect: quality-nonconformance
+- prompt: "Run a 5-Why on the paint defects from line two and draft the CAPA."
+  expect: quality-nonconformance
+- prompt: "Line two produced a batch of housings with out of tolerance bores and final inspection rejected them. Open the nonconformance record, work through root cause with a fishbone and fault tree, and propose corrective actions with owners and dates. This feeds our IATF 16949 system, so keep the paperwork audit ready."
+  expect: quality-nonconformance
+- prompt: "Set safety stock for our top sellers"
+  expect: inventory-demand-planning
+- prompt: "Forecast demand for next quarter across our apparel lines and suggest reorder points for each."
+  expect: inventory-demand-planning
+- prompt: "We run eight stores and need a replenishment plan for the holiday season. Segment the range by value and volatility, set safety stock and reorder points per segment, and estimate the sales lift from a two week promotion including the drop afterwards. Also flag when we should start marking down leftover summer stock."
+  expect: inventory-demand-planning
+- prompt: "Put these emails and letters in date order with a source for each entry, for the lawyer to review."
+  expect: building-case-chronologies
+- prompt: "Create a dated chronology for a contract dispute from the emails, letters and meeting notes in this folder. Each row needs the date, a short factual line, and the document it came from. Mark conflicting dates, anything undated, and gaps in the record, and keep opinions and argument out of it."
+  expect: building-case-chronologies

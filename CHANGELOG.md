@@ -7,8 +7,15 @@ Notable changes to this library. The format follows [Keep a Changelog](https://k
 ### Added
 
 - 21 agents in `agents/` for AI coding tools that support subagents, such as a code reviewer, a codebase scout, a debugger and a load tester. Each works in its own context, returns a short report and lists only the tools it needs. Every agent has trigger cases in `evals/agents/`, and the validator checks their format, tools, sections, style, risky text and names. See [agents/README.md](agents/README.md).
-- Three skills: `delivering-a-change` and `shipping-a-pull-request` for software developers, and `editing-out-ai-writing-patterns` for writers. 103 skills in all.
-- Nine held-out requests for the three new skills, written by a different model from their descriptions alone.
+- Three skills: `delivering-a-change` and `shipping-a-pull-request` for software developers, and `editing-out-ai-writing-patterns` for writers.
+- Two new roles with four skills each, built from the O*NET task lists for those jobs. Paralegal and legal assistant: summarising deposition transcripts, building case chronologies, drafting client status letters and indexing case documents, always for the supervising lawyer to review and decide. HR and recruiting: writing job descriptions, preparing structured interview guides, planning new-hire onboarding and answering employee policy questions strictly from the policy text supplied.
+- Nine curated skills from [affaan-m/ECC](https://github.com/affaan-m/ECC): `database-migrations`, `typescript-patterns`, `golang-patterns`, `rust-patterns`, `error-handling`, `accessibility` and `seo` (MIT), and `quality-nonconformance` and `inventory-demand-planning` (Apache-2.0), in a new operations and supply chain category. 120 skills in all.
+- Nine held-out requests for the first three new skills, and for the other 17: trigger cases, 50 dev and 41 held-out requests, each set written by a different model from the descriptions alone. Held-out requests too close to an existing request were dropped, never rewritten.
+
+### Changed
+
+- Curated skills may now carry corrections when a review finds a factual or code error. Each correction is listed in the skill's attribution note, and the website says so. Two are in this release: a Go example in `error-handling` that did not compile, and the success criterion `accessibility` cited for a visible focus indicator (2.4.7, not 2.4.11).
+- `de-escalating-upset-customers` names the words upset customers' messages carry (furious, refund, shouting, swearing), so it is found for them.
 
 ## [0.4.0] - 2026-12-24
 
