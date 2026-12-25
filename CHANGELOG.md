@@ -4,6 +4,12 @@ Notable changes to this library. The format follows [Keep a Changelog](https://k
 
 ## [Unreleased]
 
+### Added
+
+- 21 agents in `agents/` for AI coding tools that support subagents, such as a code reviewer, a codebase scout, a debugger and a load tester. Each works in its own context, returns a short report and lists only the tools it needs. Every agent has trigger cases in `evals/agents/`, and the validator checks their format, tools, sections, style, risky text and names. See [agents/README.md](agents/README.md).
+- Three skills: `delivering-a-change` and `shipping-a-pull-request` for software developers, and `editing-out-ai-writing-patterns` for writers. 103 skills in all.
+- Nine held-out requests for the three new skills, written by a different model from their descriptions alone.
+
 ## [0.4.0] - 2026-12-24
 
 ### Added
