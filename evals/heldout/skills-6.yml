@@ -1,0 +1,18 @@
+- prompt: "Fix the login crash"
+  expect: delivering-a-change
+- prompt: "The export button downloads an empty file when I filter by date first. Can you look into what is going on and get it working properly?"
+  expect: delivering-a-change
+- prompt: "We are getting a report that the daily summary email sometimes goes out twice to the same recipient, but only on weekdays. Nobody has been able to reproduce it locally. Please figure out what is causing it, fix it, and add a test so it does not come back. Leave the changes uncommitted for me to look at first."
+  expect: delivering-a-change
+- prompt: "Push my branch and open a PR"
+  expect: shipping-a-pull-request
+- prompt: "I am done with the settings page work. Can you commit it cleanly and raise a PR with a decent description of what changed and why?"
+  expect: shipping-a-pull-request
+- prompt: "Everything on my feature branch is tested and passing now, three commits that each do one thing. Please split them up if needed, write proper commit messages, push the branch, and open a pull request summarizing what the change does, why we need it, how it was tested, and anything risky about it."
+  expect: shipping-a-pull-request
+- prompt: "Make this email sound human"
+  expect: editing-out-ai-writing-patterns
+- prompt: "This intro paragraph I drafted reads stiff and full of buzzwords. Can you give it a pass so it sounds like I wrote it, without changing what it actually says?"
+  expect: editing-out-ai-writing-patterns
+- prompt: "I had a tool rough out a note for our team about the upcoming maintenance window, and it comes across as canned and repetitive, with a lot of unnecessary padding. Please tighten it up so it reads naturally in my voice, keep all the times and facts exactly as they are, and cut anything that sounds like filler."
+  expect: editing-out-ai-writing-patterns
