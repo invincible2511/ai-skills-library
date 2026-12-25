@@ -1,0 +1,21 @@
+agent: comment-cleaner
+should_trigger:
+  - "Tidy the comments in my branch"
+  - "Remove the noisy comments I added"
+  - "My diff has too many comments"
+  - "Trim the narration from my new code"
+  - "Which of my comments should go?"
+  - "Clean up comment clutter before review"
+  - "Go through the comments my last change introduced and delete anything that restates the code"
+  - "Rewrite the long comment explaining the cache warmup so it keeps only the reason"
+  - "Remove ticket ids, change notes and leftover debug comments from the commits on this branch"
+  - "Check the new files for section banners and commented-out code, then clean them up"
+  - "Keep the public API docs but strip private docstrings that only repeat the method name"
+  - "Clean the comments in this branch without touching any existing ones or changing code"
+should_not_trigger:
+  - "Simplify the duplicated logic in this module"
+  - "Review this diff for correctness bugs"
+  - "Add a comment explaining the cache warmup reason"
+  - "Write documentation for the new public API"
+  - "Remove the unused imports from this file"
+  - "Why does this test fail?"

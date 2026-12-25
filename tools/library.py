@@ -11,6 +11,8 @@ import yaml
 ROOT = Path(__file__).resolve().parent.parent
 SKILLS_DIR = ROOT / "skills"
 CURATED_DIR = ROOT / "curated"
+AGENTS_DIR = ROOT / "agents"
+AGENT_TOOLS = ("read", "search", "edit", "shell", "web", "mcp")
 REPO_URL = "https://github.com/invincible2511/ai-skills-library"
 SITE_URL = "https://invincible2511.github.io/ai-skills-library/"
 
@@ -81,6 +83,16 @@ def load_skill(path: Path, role: str = "") -> Skill:
         if p.is_file() and p.suffix == ".md" and p.name not in {"SKILL.md", "PROMPT.md"}
     )
     return Skill(path=path, folder=path.name, meta=meta, body=body, role=role, extra_files=extras)
+
+
+def load_agents() -> list[Skill]:
+    """Every agent in agents/, by name. An agent is one Markdown file with front matter, so it reuses Skill."""
+    agents = []
+    for path in sorted(AGENTS_DIR.glob("*.md")) if AGENTS_DIR.is_dir() else []:
+        if path.name != "README.md":
+            meta, body = split_front_matter(read_text(path))
+            agents.append(Skill(path=path, folder=path.stem, meta=meta, body=body))
+    return agents
 
 
 def skill_dirs(role_dir: Path) -> list[Path]:

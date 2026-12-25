@@ -1,0 +1,21 @@
+agent: diagram-builder
+should_trigger:
+  - "Draw the payment service architecture"
+  - "Make a sequence chart for login"
+  - "Visualize how requests flow through the system"
+  - "Sketch the order state machine"
+  - "Turn this text flow into a diagram"
+  - "Draw our data pipeline"
+  - "Create a click-through diagram of the checkout flow with payload details and a dark mode"
+  - "Build an interactive architecture page showing how the API, queue and worker connect"
+  - "Make a sequence diagram of the login handshake based on the actual handler code"
+  - "Draw a state diagram for the subscription lifecycle with all transitions labeled"
+  - "Visualize the data lineage from source tables to the reporting dashboard as HTML"
+  - "Convert this flow description into a standalone diagram I can open in a browser"
+should_not_trigger:
+  - "Implement the API flow described in the diagram"
+  - "Design the system architecture and capacity plan"
+  - "Review the HTML for layout bugs"
+  - "What is a sequence diagram?"
+  - "Where is the queue worker implemented?"
+  - "Fix the broken image path in the README"

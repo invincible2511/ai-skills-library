@@ -16,6 +16,7 @@ Browse the website: **https://invincible2511.github.io/ai-skills-library/**
 - [How to use with Claude](#how-to-use-with-claude)
 - [How to use with ChatGPT, Gemini or other assistants](#how-to-use-with-chatgpt-gemini-or-other-assistants)
 - [Curated skills](#curated-skills)
+- [Agents](#agents)
 - [Repository layout](#repository-layout)
 - [Contributing](#contributing)
 - [Safety](#safety)
@@ -157,6 +158,10 @@ Further reading (linked only, not redistributed here because of their licence):
 | [xlsx](https://github.com/anthropics/skills/tree/main/skills/xlsx) | Creates and analyses Excel spreadsheets. | Proprietary (source-available) |
 <!-- curated-index:end -->
 
+## Agents
+
+[agents/](agents/README.md) holds 21 specialists for AI coding tools that support subagents, such as a code reviewer, a codebase scout, a debugger and a load tester. Each works in its own context and returns a short report, so noisy output stays out of the main conversation. `titrate install --agents` adds them to Claude Code and OpenCode; any other tool can read the Markdown files.
+
 ## Repository layout
 
 ```text
@@ -168,6 +173,7 @@ skills/
     PROMPT.md                  copy-paste prompt version
     *.md                       optional templates and checklists
 curated/                       third-party skills with their licences
+agents/<name>.md               an agent: YAML front matter and instructions
 tools/
   validate.py                  checks format, house rules, licences and links
   build_index.py               regenerates the README and role indexes
@@ -194,6 +200,6 @@ These skills are aids, not professional advice. Nothing here is legal, medical, 
 
 ## Licence
 
-- Original skill content in `skills/` and the website text: [CC BY 4.0](LICENSE-CONTENT), by Ajinkya Ashokrao Pawar. Reuse and adapt it freely with credit.
+- Original skill content in `skills/`, the agents in `agents/` and the website text: [CC BY 4.0](LICENSE-CONTENT), by Ajinkya Ashokrao Pawar. Reuse and adapt it freely with credit.
 - Scripts, workflows and configuration: [MIT](LICENSE).
 - Curated content in `curated/` keeps its original licences, as recorded in each folder and in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

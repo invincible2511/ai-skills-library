@@ -1,0 +1,21 @@
+agent: mcp-developer
+should_trigger:
+  - "Build an MCP server for our ticket system"
+  - "Add a new tool to our MCP server"
+  - "The MCP client disconnects during initialization"
+  - "Define input and output schemas for this MCP tool"
+  - "Why does my MCP tool reject valid arguments?"
+  - "Add authentication to our MCP server"
+  - "Create a Python MCP server with a tool that lists open issues, with typed arguments and results."
+  - "Fix our TypeScript MCP server so the client can connect over stdio and list its tools."
+  - "Design MCP tools around what users want to do, not one tool per REST endpoint, and test them."
+  - "Validate inputs in our MCP tool handlers and return error messages the model can act on, without leaking secrets."
+  - "Add a resource to our MCP server that exposes the project's configuration, following its existing conventions."
+  - "Write an MCP server from scratch in Python with two tools, typed contracts and clear errors."
+should_not_trigger:
+  - "Design the REST API contract for the tool backend"
+  - "Review the MCP server code for security bugs"
+  - "Write tests for the existing MCP helper functions"
+  - "Explain what the Model Context Protocol is"
+  - "Debug a crash in the MCP server process"
+  - "Build a CLI wrapper around our internal API"

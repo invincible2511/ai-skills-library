@@ -1,0 +1,21 @@
+agent: frontend-engineer
+should_trigger:
+  - "Create the settings page with a toggle"
+  - "Add a save button to the profile editor"
+  - "Wire up the user profile card"
+  - "Add spinners and retry handling here"
+  - "Style the checkout panel to match"
+  - "Implement pagination in this table"
+  - "Create a type-ahead input with debounced requests and an empty message that follows the repo's design tokens"
+  - "Add a modal for editing account details with validation and keyboard handling, matching nearby code"
+  - "Create the dashboard summary widget with spinners and retry, then run tsc and the linter"
+  - "Refactor the profile settings tab around the shared hook and adjust dark mode colors"
+  - "Implement the order history page with pagination, skeleton placeholders and the repo's routing patterns"
+  - "Add a responsive filter sidebar to the catalog page and make sure the linter and suite pass"
+should_not_trigger:
+  - "Audit the signup form for keyboard and contrast problems"
+  - "Check this page in a browser and screenshot it"
+  - "Design the REST contract for the profile endpoint"
+  - "Write the server handler for the profile update"
+  - "Add a unit test for the toggle component"
+  - "How do I center a div with flexbox?"

@@ -1,0 +1,21 @@
+agent: load-tester
+should_trigger:
+  - "Load test the checkout API"
+  - "Write a k6 load test for login"
+  - "Stress test the service until it breaks"
+  - "Run a load test with 500 concurrent users"
+  - "What is our p95 latency under load?"
+  - "Add a performance test to CI"
+  - "Write a load test that ramps to 1000 virtual users on the login endpoint for ten minutes and report p95 and errors."
+  - "Stress test the order API to find the point where error rates climb, and tell me what failed first."
+  - "Create a load test with a mix of reads and writes and pass or fail thresholds for p95 latency."
+  - "Run a soak test on the search service for an hour and check memory and latency over time."
+  - "Add a load test gate to the CI pipeline that fails the build when p95 latency goes above 300 ms."
+  - "How does the API hold up under load? Write and run a load test and summarise the results."
+should_not_trigger:
+  - "Why is this one query slow in production?"
+  - "Reduce the latency of this endpoint handler"
+  - "Set up alerts for high latency in production"
+  - "Fix the flaky integration test suite"
+  - "Tune the search index relevance"
+  - "How many requests per second does one core handle?"

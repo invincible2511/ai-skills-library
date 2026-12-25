@@ -568,3 +568,58 @@ def test_heldout_request_also_in_the_dev_set_is_an_error(tmp_path, monkeypatch):
     monkeypatch.setattr(validate, "TRIGGERS_DIR", tmp_path / "none")
     count, errors = heldout_report(tmp_path, monkeypatch, '- prompt: "help me with alpha!"\n  expect: alpha\n')
     assert count == 0 and len(errors) == 1 and "dev request" in errors[0]
+
+
+AGENT_DESCRIPTION = "Reviews a diff for correctness, edge cases and missing tests in its own context; returns ranked findings with file and line references."
+
+
+def agent_report(tmp_path, monkeypatch, files, triggers=None, skills=()):
+    agents = tmp_path / "agents"
+    agents.mkdir()
+    for name, text in files.items():
+        (agents / f"{name}.md").write_text(text, encoding="utf-8")
+    folder = tmp_path / "evals" / "agents"
+    folder.mkdir(parents=True)
+    for name in files if triggers is None else triggers:
+        (folder / f"{name}.yml").write_text(cases(name).replace("skill:", "agent:"), encoding="utf-8")
+    monkeypatch.setattr(validate, "AGENTS_DIR", agents)
+    monkeypatch.setattr(validate, "AGENT_TRIGGERS_DIR", folder)
+    report = validate.Report()
+    validate.check_agents(report, {n: tmp_path / n for n in skills})
+    return report.errors
+
+
+def agent(name="reviewer", tools="[read, search]", description=AGENT_DESCRIPTION, sections=("How", "Return", "Limits"),
+          license_value="CC-BY-4.0"):
+    body = "".join(f"\n## {s}\n\nText.\n" for s in sections)
+    return f"---\nname: {name}\ndescription: {description}\ntools: {tools}\nlicense: {license_value}\n---\n\nRole.\n{body}"
+
+
+def test_a_complete_agent_passes(tmp_path, monkeypatch):
+    assert agent_report(tmp_path, monkeypatch, {"reviewer": agent()}) == []
+
+
+@pytest.mark.parametrize("text, message", [
+    (agent(name="other"), "match the file name"),
+    (agent(tools="[read, write]"), "`tools` must list"),
+    (agent(tools="[read, read]"), "`tools` must list"),
+    (agent(tools="[[read]]"), "`tools` must list"),
+    (agent(tools="read"), "`tools` must list"),
+    (agent(description="[1, 2]"), "120 to 400 characters"),
+    (agent().replace("## How", "```\n## Inside a fence\n```\n\n## How"), None),
+    (agent(description="Too short."), "120 to 400 characters"),
+    (agent(sections=("How", "Limits")), "sections must be"),
+    (agent(license_value="MIT"), "`license` must be"),
+    ("---\nname: reviewer\ntools: [read]\n---\nBody\n", "front matter must hold"),
+])
+def test_agent_problems_are_errors(tmp_path, monkeypatch, text, message):
+    errors = agent_report(tmp_path, monkeypatch, {"reviewer": text})
+    assert (errors == []) if message is None else any(message in e for e in errors), errors
+
+
+def test_an_agent_cannot_take_a_skill_name_and_needs_trigger_cases(tmp_path, monkeypatch):
+    errors = agent_report(tmp_path, monkeypatch, {"reviewer": agent()}, skills=("reviewer",))
+    assert any("already used by the skill" in e for e in errors)
+    (tmp_path / "second").mkdir()
+    errors = agent_report(tmp_path / "second", monkeypatch, {"reviewer": agent()}, triggers=())
+    assert any("missing trigger cases for agent `reviewer`" in e for e in errors)

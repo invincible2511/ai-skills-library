@@ -1,0 +1,21 @@
+agent: codebase-scout
+should_trigger:
+  - "Where is the auth middleware defined?"
+  - "Find all callers of the cache helper"
+  - "Which file handles password resets?"
+  - "How does feature flag loading work in this codebase?"
+  - "What calls the email service?"
+  - "Trace the request flow from route to database"
+  - "Explore the codebase and tell me where a webhook is handled, from the HTTP handler to the database write."
+  - "Which modules touch the session store, and what calls each of them? Give file and line references."
+  - "Before I edit report generation, find the files involved and how they connect."
+  - "Investigate how configuration is loaded at startup in this repo and where each value comes from."
+  - "Search the codebase for every place that reads the user's locale and summarise how it flows."
+  - "I am new to this repo: where is the entry point, and which file decides which handler runs?"
+should_not_trigger:
+  - "Implement the billing change in those files"
+  - "Review this diff for bugs"
+  - "Fix this failing unit test and tell me why it broke"
+  - "Design the API for the new billing endpoint"
+  - "Draw a diagram of the billing flow"
+  - "What does this line of code mean?"

@@ -1,0 +1,21 @@
+agent: deployment-engineer
+should_trigger:
+  - "Containerize the report service"
+  - "Add a Kubernetes deployment for the API"
+  - "Set up CI to run tests on every push"
+  - "Write a Helm chart for the worker"
+  - "Add resource limits to the worker deployment"
+  - "Write Terraform for the staging database"
+  - "Write a multi-stage container build that runs as a non-root user with a pinned base image."
+  - "Create deployment manifests for the web service with least-privilege roles and health probes."
+  - "Set up a CI pipeline that fails fast on lint, tests and security checks before deploy."
+  - "Fix our Terraform modules so staging and production share variables safely."
+  - "Our scheduled job runs on every replica; change the deployment so only one copy runs at a time."
+  - "The container image has secrets baked in; remove them and inject them at runtime instead."
+should_not_trigger:
+  - "Review this manifest for security problems"
+  - "Add a retry to the queue consumer"
+  - "Why is this pod log showing a null pointer?"
+  - "Set up dashboards for the service"
+  - "Draw the deployment architecture"
+  - "What do our build scripts do?"

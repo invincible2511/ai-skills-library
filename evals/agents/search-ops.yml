@@ -1,0 +1,21 @@
+agent: search-ops
+should_trigger:
+  - "Create an OpenSearch index for product search"
+  - "Reindex the catalog without downtime"
+  - "Improve search relevance for the docs site"
+  - "Count errors in our logs with PPL"
+  - "Delete old log indices after ninety days"
+  - "Add hybrid search to our Elasticsearch setup"
+  - "Design the index mapping for a product catalog with filters, facets and a keyword subfield."
+  - "Search results for SKU lookups are poor; tune the analysers and ranking in our search index."
+  - "Move the articles index to a new one with an alias switch and validation, with no downtime."
+  - "Add vector search to our help centre and compare it with BM25 on a sample of queries."
+  - "Write log analytics queries to count errors per service and find the busiest endpoints."
+  - "Set up an index lifecycle policy for retention and cheap access to older logs."
+should_not_trigger:
+  - "Write the Python client that calls the search API"
+  - "Why is this search query slow in the application database?"
+  - "Build a search UI with filters and pagination"
+  - "Set up the cluster nodes and deployment manifests"
+  - "Add tests for the search ranking helper"
+  - "What is the difference between BM25 and TF-IDF?"

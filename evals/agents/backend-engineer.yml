@@ -1,0 +1,21 @@
+agent: backend-engineer
+should_trigger:
+  - "Add a new API endpoint to the backend"
+  - "Implement this server-side feature"
+  - "Build the backend service for exports"
+  - "Add a database repository for invoices"
+  - "Fix the backend handler for refunds"
+  - "Write the worker that processes the queue"
+  - "Implement a backend endpoint that creates a project, saves it to the database and returns 201, with tests."
+  - "Add retries with backoff to the payment worker in our backend and cover the failure path with a test."
+  - "Our API should return 409 when a duplicate email signs up; implement it in the service layer and add tests."
+  - "Build the server-side part of CSV export: a job that reads the orders table and writes the file, then run the tests."
+  - "Add caching to the user repository in the backend service, keep it consistent on updates, and test it."
+  - "Implement the consumer that reads order events from the message queue and updates stock in the database."
+should_not_trigger:
+  - "Design the contract for the new payments endpoint"
+  - "Review this backend diff for bugs"
+  - "Why is this user lookup query slow?"
+  - "Containerize the service and add a CI pipeline"
+  - "Debug why the test suite fails on main"
+  - "What does the billing module do?"

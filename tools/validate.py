@@ -22,6 +22,8 @@ from pathlib import Path
 import yaml
 
 from library import (
+    AGENT_TOOLS,
+    AGENTS_DIR,
     CURATED_DIR,
     ROOT,
     SKILLS_DIR,
@@ -74,6 +76,10 @@ SKIP_DIRS = {".git", "docs", "site", "site-pages", "node_modules", ".venv", "ven
 INSTALLED_DIRS = {".git", "node_modules", ".venv", "venv", "__pycache__"}
 BLOCKED_TERMS_FILE = ".blocked-terms"
 TRIGGERS_DIR = ROOT / "evals" / "triggers"
+AGENT_TRIGGERS_DIR = ROOT / "evals" / "agents"
+AGENT_KEYS = ["name", "description", "tools", "license"]
+AGENT_SECTIONS = ["How", "Return", "Limits"]
+AGENT_BODY_MAX = 60
 HELDOUT_DIR = ROOT / "evals" / "heldout"
 DEV_DIR = ROOT / "evals" / "dev"
 TERSE_FILE = ROOT / "terse" / "descriptions.yml"
@@ -446,40 +452,77 @@ def check_tracked_files(report: Report, terms: list[str]) -> int:
     return checked
 
 
-def check_trigger_cases(report: Report, names: dict[str, Path]) -> int:
-    """Every skill needs trigger cases: requests that should load it and near misses that should not."""
-    folder = TRIGGERS_DIR
+def check_trigger_cases(report: Report, names: dict[str, Path], folder: Path | None = None, key: str = "skill") -> int:
+    """Every skill (or agent) needs trigger cases: requests that should pick it and near misses that should not."""
+    folder = folder or TRIGGERS_DIR
     found = {p.stem: p for p in folder.glob("*.yml")} if folder.is_dir() else {}
     for name in sorted(set(names) - set(found)):
-        report.error(folder / f"{name}.yml", f"missing trigger cases for skill `{name}`")
+        report.error(folder / f"{name}.yml", f"missing trigger cases for {key} `{name}`")
     for stem, path in sorted(found.items()):
         if stem not in names:
-            report.error(path, "trigger cases for a skill that does not exist")
+            report.error(path, f"trigger cases for {'an' if key == 'agent' else 'a'} {key} that does not exist")
             continue
         try:
             data = yaml.safe_load(read_text(path)) or {}
         except yaml.YAMLError as exc:
             report.error(path, f"not valid YAML: {exc}")
             continue
-        if not isinstance(data, dict) or data.get("skill") != stem:
-            report.error(path, "`skill` must match the file name")
+        if not isinstance(data, dict) or data.get(key) != stem:
+            report.error(path, f"`{key}` must match the file name")
             continue
-        for key, minimum in (("should_trigger", MIN_SHOULD), ("should_not_trigger", MIN_SHOULD_NOT)):
-            entries = data.get(key)
+        for field, minimum in (("should_trigger", MIN_SHOULD), ("should_not_trigger", MIN_SHOULD_NOT)):
+            entries = data.get(field)
             if not isinstance(entries, list) or len(entries) < minimum:
-                report.error(path, f"`{key}` needs at least {minimum} requests")
+                report.error(path, f"`{field}` needs at least {minimum} requests")
             elif not all(isinstance(e, str) and e.strip() for e in entries):
-                report.error(path, f"`{key}` entries must be non-empty strings")
+                report.error(path, f"`{field}` entries must be non-empty strings")
     return len(found)
 
 
+def check_agents(report: Report, skill_names: dict[str, Path]) -> int:
+    """agents/<name>.md: front matter, tools, sections and style, a name no skill uses, and trigger cases."""
+    names: dict[str, Path] = {}
+    paths = sorted(p for p in AGENTS_DIR.glob("*.md") if p.name != "README.md") if AGENTS_DIR.is_dir() else []
+    for path in paths:
+        check_style(report, path)
+        try:
+            meta, body = split_front_matter(read_text(path))
+        except ValueError as exc:
+            report.error(path, str(exc))
+            continue
+        if list(meta) != AGENT_KEYS:
+            report.error(path, f"front matter must hold {', '.join(AGENT_KEYS)}, in that order")
+            continue
+        name, description, tools = meta["name"], meta["description"], meta["tools"]
+        names[path.stem] = path   # its trigger cases then report their own problems, not a missing agent
+        if not isinstance(name, str) or name != path.stem or not NAME_RE.match(name):
+            report.error(path, "`name` must be kebab-case and match the file name")
+        elif name in skill_names:
+            report.error(path, f"agent name `{name}` is already used by the skill {rel(skill_names[name])}")
+        if not isinstance(description, str) or not 120 <= len(description) <= 400 or "<" in description or ">" in description:
+            report.error(path, "`description` needs 120 to 400 characters and no angle brackets")
+        if not (isinstance(tools, list) and tools and all(isinstance(t, str) for t in tools)
+                and len(set(tools)) == len(tools) and set(tools) <= set(AGENT_TOOLS)):
+            report.error(path, f"`tools` must list some of {', '.join(AGENT_TOOLS)}, each once")
+        if meta["license"] != "CC-BY-4.0":
+            report.error(path, "`license` must be CC-BY-4.0")
+        found = re.findall(r"^## (.+?)\s*$", strip_fences(body), re.MULTILINE)
+        if found != AGENT_SECTIONS:
+            report.error(path, f"sections must be {', '.join(AGENT_SECTIONS)}, in that order")
+        if len(body.strip().splitlines()) > AGENT_BODY_MAX:
+            report.error(path, f"the body has more than {AGENT_BODY_MAX} lines")
+    if paths or AGENT_TRIGGERS_DIR.is_dir():
+        check_trigger_cases(report, names, AGENT_TRIGGERS_DIR, "agent")
+    return len(paths)
+
+
 def check_risky_text(report: Report) -> int:
-    """Skills must never carry prompt injection, and original skills must not run downloaded code or wipe disks.
+    """Skills and agents must never carry prompt injection, and original ones must not run downloaded code or wipe disks.
 
     Scripts, HTML and other text files in a skill folder are read too, since an agent may run or read any of them.
     """
     checked = 0
-    for base, curated in ((SKILLS_DIR, False), (CURATED_DIR, True)):
+    for base, curated in ((SKILLS_DIR, False), (CURATED_DIR, True), (AGENTS_DIR, False)):
         files = [p for p in base.rglob("*") if p.is_file() and p.suffix.lower() in SCANNED_SUFFIXES
                  and not INSTALLED_DIRS & set(p.relative_to(base).parts)] if base.is_dir() else []
         for md in sorted(files):
@@ -607,6 +650,7 @@ def main() -> int:
     links = check_links(report)
     check_indexes(report)
     triggers = check_trigger_cases(report, names)
+    agents = check_agents(report, names)
     dev = check_dev(report, names)
     heldout = check_heldout(report, names)
     terse = check_terse(report, names)
@@ -618,7 +662,7 @@ def main() -> int:
     for e in report.errors:
         print(f"error: {e}")
     print(
-        f"\nChecked {original} original skills, {curated} curated skills, {triggers} trigger case files, "
+        f"\nChecked {original} original skills, {curated} curated skills, {agents} agents, {triggers} trigger case files, "
         f"{dev} dev requests, {heldout} held-out requests, {terse} terse descriptions, {links} relative links and {files} tracked files: "
         f"{len(report.errors)} errors, {len(report.warnings)} warnings."
     )

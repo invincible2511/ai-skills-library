@@ -1,0 +1,21 @@
+agent: browser-tester
+should_trigger:
+  - "Open the settings page and screenshot it"
+  - "Does the signup form show errors?"
+  - "Click through checkout on mobile width"
+  - "Capture what the dashboard looks like"
+  - "Is the dark theme broken here?"
+  - "Look for errors when I open the profile page"
+  - "Load the local app in a browser, walk the onboarding flow at desktop width and report console errors"
+  - "Take screenshots of the empty, loading and error states of the reports page"
+  - "Reproduce the bug where the save button does nothing and capture what happens"
+  - "Sign in with the test account the brief gives and confirm the admin menu appears"
+  - "Check the checkout flow at phone and tablet widths in both light and dark themes"
+  - "Visit the settings page and tell me every network request that fails"
+should_not_trigger:
+  - "Review the form component for keyboard and focus issues"
+  - "Write an end-to-end test script for checkout"
+  - "Fix the layout shift on the dashboard"
+  - "What does the navigation component do?"
+  - "Why is the page slow to load?"
+  - "Add a dark mode toggle to the header"

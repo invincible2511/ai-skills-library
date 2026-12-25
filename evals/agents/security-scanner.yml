@@ -1,0 +1,21 @@
+agent: security-scanner
+should_trigger:
+  - "Run a security scan on this repo"
+  - "Scan the code for vulnerabilities"
+  - "Audit our dependencies for known CVEs"
+  - "Run semgrep on the project"
+  - "Is this auth code vulnerable?"
+  - "Find other places with this same bug"
+  - "Scan the whole project for security vulnerabilities and rank the findings by severity."
+  - "Run a static analysis security scan and check whether untrusted input reaches a shell command."
+  - "Audit the login and session code for OWASP Top Ten vulnerabilities and report each finding."
+  - "Check whether request parameters flow unchecked into database queries anywhere in the codebase."
+  - "Audit the dependency tree for vulnerable or abandoned packages and say which to upgrade."
+  - "We fixed an injection bug in the upload handler; scan for variants of the same bug elsewhere."
+should_not_trigger:
+  - "Fix the SQL injection in the upload handler"
+  - "Review my pull request for readability"
+  - "Set up secret scanning in the CI pipeline"
+  - "Harden the session cookies in our auth service"
+  - "Find where authentication middleware is defined"
+  - "Explain how SQL injection works"

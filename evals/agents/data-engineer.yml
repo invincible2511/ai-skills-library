@@ -1,0 +1,21 @@
+agent: data-engineer
+should_trigger:
+  - "Add a nightly job to load orders"
+  - "Handle nulls in the events stream"
+  - "Fix duplicate rows in the warehouse"
+  - "Write a new source connector"
+  - "Backfill the missing transactions"
+  - "Validate the load before it lands"
+  - "Add a streaming consumer that reads click events and writes them idempotently"
+  - "Handle schema drift when a new optional column appears in the incoming feed"
+  - "Build an ELT job that loads invoices and checks referential integrity against customers"
+  - "Make the daily import restartable after a partial failure without duplicating rows"
+  - "Add data-quality checks for ranges and nulls to the existing ingestion pipeline"
+  - "Plan a replay of last week's events and tell me what the backfill will touch"
+should_not_trigger:
+  - "Tune the index on the orders table"
+  - "Set up a CI pipeline to deploy the ingestion service"
+  - "Review the ETL code for bugs"
+  - "Where is the event consumer defined?"
+  - "Debug why the nightly job threw a stack trace"
+  - "Write an API contract for the events endpoint"

@@ -132,6 +132,30 @@ If you change a skill's `description`, the validator reports its terse form as o
 
 To propose a third-party skill for `curated/`, confirm that its upstream licence is MIT, Apache-2.0, BSD, ISC, CC BY 4.0 or CC0, verified in the upstream repository. Copy the folder unmodified, add the attribution note at the top of the `SKILL.md` body, add the upstream `LICENSE` (and `NOTICE` for Apache-2.0 when present), and add an entry to `curated/sources.yml`. Skills under other licences can be added to `curated/further-reading.yml` as links only.
 
+## Agents
+
+An agent is one file, `agents/<agent-name>.md`, for AI coding tools that hand a self-contained task to a specialist. Its name follows the skill name rules and must not match any skill.
+
+```markdown
+---
+name: code-reviewer
+description: "Reviews a diff or pull request for correctness, edge cases and missing tests in its own context; returns ranked findings with file and line references."
+tools: [read, search, shell]
+license: CC-BY-4.0
+---
+
+One paragraph: the role, and why it works in its own context.
+
+## How
+## Return
+## Limits
+```
+
+- `description` says what the agent does, when to use it and what it returns, in 120 to 400 characters. Quote it, since it often holds a colon.
+- `tools` lists only what the agent needs, from `read`, `search`, `edit`, `shell`, `web` and `mcp` (any MCP tools the person has, such as a browser automation server). An agent that reviews or investigates never gets `edit`. Titrate turns these into each tool's own names.
+- Keep the body to 60 lines or fewer, and do not name specific models or other skills; an agent may say "if a skill fits the task, follow it".
+- Every agent needs `evals/agents/<agent-name>.yml`, in the same format as skill trigger cases but starting with `agent: <agent-name>`. Its near misses should belong to other agents. Titrate tests that the requests pick the right agent.
+
 ## Checks
 
 ```bash

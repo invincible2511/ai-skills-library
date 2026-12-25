@@ -1,0 +1,21 @@
+agent: system-designer
+should_trigger:
+  - "Design the architecture of the notification system"
+  - "Should this service be split into two?"
+  - "Size the system for ten times the load"
+  - "Write an ADR for the cache choice"
+  - "Compare relational and document databases for this workload"
+  - "Propose an architecture for the new billing subsystem"
+  - "Propose a multi-tenant billing architecture and pick a datastore, with capacity numbers and trade-offs."
+  - "We expect ten times the load next year; estimate compute and storage needs and how the system should grow."
+  - "Compare a single shared database with one database per tenant and record the decision in an ADR."
+  - "Propose two architectures for real-time notifications and explain which wins on latency and cost."
+  - "Write a design document for search covering components, queues, failure modes and growth."
+  - "Record the plan for splitting the monolith into services around orders and payments."
+should_not_trigger:
+  - "Draw an interactive diagram of our request flow"
+  - "Implement the notification service in our backend"
+  - "Create the database tables for billing"
+  - "Plan the migration from the old queue to the new one"
+  - "Why is this query scanning the whole table?"
+  - "Review our architecture doc for missing error handling"

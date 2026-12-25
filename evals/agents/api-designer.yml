@@ -1,0 +1,21 @@
+agent: api-designer
+should_trigger:
+  - "Draft the response schema for signup"
+  - "How should this new route look?"
+  - "Plan the error format for payments"
+  - "Should this field be optional?"
+  - "Check if this handler change breaks clients"
+  - "Sketch the versioning plan for us"
+  - "Design a paginated list endpoint for invoices with a consistent error format and cursor rules"
+  - "Add a GraphQL mutation for updating a profile and check it against existing clients"
+  - "Propose the request and response shapes for a webhook delivery API before we code it"
+  - "We need to rename a field in the user payload; flag any breaking change and an expand-contract path"
+  - "Map out validation rules and a stable error model for the new search endpoint"
+  - "Review this existing API spec for breaking changes before we publish version two"
+should_not_trigger:
+  - "Build the invoice list endpoint in the server code"
+  - "Write the migration to rename the user table column"
+  - "Why is this endpoint query slow under load?"
+  - "Generate interactive HTML for our service architecture"
+  - "Review this diff for security holes"
+  - "Where is the user route defined in this repo?"

@@ -1,0 +1,21 @@
+agent: db-performance
+should_trigger:
+  - "Why is the orders lookup taking seconds?"
+  - "Speed up this join"
+  - "Read this execution plan for me"
+  - "Should this column be indexed?"
+  - "This graph query is timing out"
+  - "Find the missing index on users"
+  - "The invoices query got slower after the last deploy; compare plans and tell me what changed"
+  - "Here is the EXPLAIN output for a report query; find the expensive operator and propose a fix"
+  - "Our graph traversal over relationships is slow; check label anchoring and hop typing"
+  - "Suggest a partition strategy for the events table and show the expected improvement"
+  - "This list query does a sequential scan on a large table; find an index or rewrite that fixes it"
+  - "Explain why this query with a window function spills to disk and how to avoid it"
+should_not_trigger:
+  - "Edit the query in the report endpoint to add a filter"
+  - "Build an ELT pipeline for the events table"
+  - "Create a migration that adds an index to the orders table"
+  - "Review this SQL diff for bugs"
+  - "Where is this query defined?"
+  - "Debug why the deploy fails after the schema change"

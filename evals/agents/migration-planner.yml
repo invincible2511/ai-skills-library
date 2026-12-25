@@ -1,0 +1,21 @@
+agent: migration-planner
+should_trigger:
+  - "How do we safely rename a production table field?"
+  - "How do we retire this legacy attribute?"
+  - "Move the public interface to v2 without outage"
+  - "Shift our primary store to a different engine"
+  - "Outline a safe rollout for the next major release"
+  - "Can we alter this field's type online?"
+  - "We need to split full_name into first and last on a busy table; give me the staged steps and how to undo each"
+  - "Write a staged approach for reshaping the checkout response without breaking clients"
+  - "Outline shifting our primary store to a newer release with no outage and flag locking risks"
+  - "Design a stepwise retirement for the legacy webhook endpoint and its callers"
+  - "How should we roll out a table change affecting ten million rows with safe backfill and an undo path?"
+  - "Create a sunset sequence for the old auth token format, covering client expectations at each step"
+should_not_trigger:
+  - "Write the migration file to add the new column"
+  - "Design the schema for the new billing tables"
+  - "Why is this SELECT on the orders table slow?"
+  - "Implement the dual-write code for the new column"
+  - "Set up the CI pipeline for database migrations"
+  - "What is the difference between expand and contract?"

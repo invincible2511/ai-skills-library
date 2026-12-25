@@ -1,0 +1,21 @@
+agent: test-engineer
+should_trigger:
+  - "Run the test suite and summarise failures"
+  - "Write unit tests for the pricing module"
+  - "Add property-based tests to the parser"
+  - "Improve test coverage for the auth middleware"
+  - "Write tests first for the refactor"
+  - "Add tests for the new refund flow"
+  - "Run all the tests, group the failures by cause and fix the ones in billing."
+  - "Write isolated unit tests for the discount calculator covering edge cases and one error path."
+  - "Add property-based tests for the serializer and shrink the counterexample if one fails."
+  - "Run mutation testing on the validation module and report the surviving mutants that matter."
+  - "Use test-driven development for the new refund flow and show me the tests as you go."
+  - "Raise test coverage around the auth middleware and tell me what is still untested."
+should_not_trigger:
+  - "Find the bug causing this production crash"
+  - "Review this test file for style and readability"
+  - "Load test the checkout endpoint"
+  - "Fix the CI config so tests run on pull requests"
+  - "Where are the integration tests configured?"
+  - "What is the difference between mocking and stubbing?"

@@ -1,0 +1,21 @@
+agent: debugger
+should_trigger:
+  - "Why is this test failing?"
+  - "The build broke after my merge"
+  - "Track down this crash"
+  - "My change broke the login flow"
+  - "Find why the worker exits early"
+  - "Works locally, fails in CI"
+  - "This test passed yesterday and now throws a null pointer; find the root cause and fix it"
+  - "The service crashes on startup with this stack trace; trace it back to the origin"
+  - "Reproduce the intermittent timeout in the payment flow and prove what causes it"
+  - "After the last refactor this endpoint returns wrong totals; find out why and apply the smallest fix"
+  - "Investigate this production incident from the logs and identify what broke"
+  - "This assertion fails only with two items; narrow it down and fix the underlying bug"
+should_not_trigger:
+  - "Review this fix for other bugs"
+  - "Scan the repo for variants of this bug"
+  - "Why is this query slow?"
+  - "Refactor the error handling in this module"
+  - "Add a test that reproduces this bug"
+  - "Where is the failing test defined?"

@@ -1,0 +1,21 @@
+agent: frontend-reviewer
+should_trigger:
+  - "Review this UI component for accessibility"
+  - "Audit the checkout page for a11y issues"
+  - "Check the header buttons for colour contrast and focus"
+  - "Review the signup form for accessibility"
+  - "Does this page work with keyboard only?"
+  - "Review the mobile layout of this page"
+  - "Review this React component for accessibility, keyboard focus and screen reader labels against WCAG."
+  - "Do a UI review of the signup flow: form labels, error messages, focus order and narrow screens."
+  - "Review the settings page for responsive layout problems, overflow and touch targets on mobile."
+  - "Check this component diff for missing empty, loading and error states and dark mode problems."
+  - "Accessibility review of our modal dialog: focus trap, escape key, focus return and aria attributes."
+  - "Review the new dashboard UI for visual polish: spacing, alignment and consistency with our components."
+should_not_trigger:
+  - "Implement the new settings screen component"
+  - "Click through the signup flow in a browser"
+  - "Refactor the shared styling utilities"
+  - "Review this diff for security issues"
+  - "Fix the contrast tokens in the theme file"
+  - "Which WCAG level requires alt text?"

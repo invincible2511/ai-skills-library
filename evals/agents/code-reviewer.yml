@@ -1,0 +1,21 @@
+agent: code-reviewer
+should_trigger:
+  - "Review my changes before I push"
+  - "Code review this diff"
+  - "Review the last commit for bugs"
+  - "Review these staged changes"
+  - "Give this pull request a code review"
+  - "Check this diff for bugs"
+  - "Review this pull request for correctness and rank the findings from most to least severe."
+  - "Do a code review of my branch: bugs, missing tests and anything that could break in production."
+  - "Review the diff for the new cache: could it serve stale data, and which tests are missing?"
+  - "Code review this patch for off-by-one errors and unhandled empty input before I merge."
+  - "Before merging, review the changed files for error handling problems and simpler ways to write them."
+  - "Review my refactor of the order service and tell me whether behaviour changed anywhere."
+should_not_trigger:
+  - "Apply the fixes from this review to the code"
+  - "Scan the repo for dependency vulnerabilities"
+  - "Why is this query slow?"
+  - "Where is this function called from?"
+  - "Format this file with the project linter"
+  - "Refactor this module for clarity"

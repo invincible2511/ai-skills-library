@@ -1,0 +1,21 @@
+agent: observability-engineer
+should_trigger:
+  - "Add tracing to the order service"
+  - "Our checkout alerts fire constantly"
+  - "Define SLOs for the payment API"
+  - "Add metrics and logs to this worker"
+  - "Build a dashboard for queue lag"
+  - "Set an error budget for search"
+  - "Add structured logs and metrics to the subscription renewal job so we can tell what failed."
+  - "Define SLOs for the public API and write alerting rules tied to the error budget."
+  - "Propagate trace context through our async queue consumers and keep metric labels low cardinality."
+  - "Our on-call phone keeps buzzing at night; rewrite the alert rules so only actionable problems page us."
+  - "Instrument checkout end to end and tell me which signals show whether it works and where it fails."
+  - "Create a dashboard and alerting plan for database replica lag and connection pool saturation."
+should_not_trigger:
+  - "Find why production logs show intermittent 500s"
+  - "Load test the payment API at peak traffic"
+  - "Set up log shipping infrastructure in Kubernetes"
+  - "Query our logs with PPL to count errors by endpoint"
+  - "Fix the null pointer in the logging helper"
+  - "What is an error budget?"
