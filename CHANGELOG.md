@@ -4,6 +4,8 @@ Notable changes to this library. The format follows [Keep a Changelog](https://k
 
 ## [Unreleased]
 
+## [0.5.0] - 2026-12-26
+
 ### Added
 
 - 21 agents in `agents/` for AI coding tools that support subagents, such as a code reviewer, a codebase scout, a debugger and a load tester. Each works in its own context, returns a short report and lists only the tools it needs. Every agent has trigger cases in `evals/agents/`, and the validator checks their format, tools, sections, style, risky text and names. See [agents/README.md](agents/README.md).
@@ -77,7 +79,8 @@ Notable changes to this library. The format follows [Keep a Changelog](https://k
 - 31 curated third-party skills, pinned to upstream commits, with licences and attribution.
 - Validator, index and website builders, and CI that checks every skill on each push.
 
-[Unreleased]: https://github.com/invincible2511/ai-skills-library/compare/v0.4.0...HEAD
+[Unreleased]: https://github.com/invincible2511/ai-skills-library/compare/v0.5.0...HEAD
+[0.5.0]: https://github.com/invincible2511/ai-skills-library/compare/v0.4.0...v0.5.0
 [0.4.0]: https://github.com/invincible2511/ai-skills-library/compare/v0.3.0...v0.4.0
 [0.3.0]: https://github.com/invincible2511/ai-skills-library/compare/v0.2.0...v0.3.0
 [0.2.0]: https://github.com/invincible2511/ai-skills-library/compare/v0.1.0...v0.2.0
