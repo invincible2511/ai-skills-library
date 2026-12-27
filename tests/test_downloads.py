@@ -135,3 +135,9 @@ def test_zip_entries_are_reproducible():
     assert all(i.date_time == (1980, 1, 1, 0, 0, 0) for i in infos)
     assert all(i.compress_type == zipfile.ZIP_DEFLATED for i in infos)
     assert all(i.external_attr >> 16 == 0o100644 for i in infos)
+
+
+def test_a_curated_description_never_ends_halfway_through_its_source():
+    assert build_docs.curated_description("Short.", "a/b", "MIT") == "Short. Curated from a/b, MIT."
+    long = "Plans things. " * 10
+    assert build_docs.curated_description(long, "someone/some-repository", "MIT") == long.strip()

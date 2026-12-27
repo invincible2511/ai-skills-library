@@ -62,6 +62,12 @@ def meta_description(text: str, limit: int = 160) -> str:
     return cut + "."
 
 
+def curated_description(summary: str, repo: str, licence: str) -> str:
+    """The summary with its source when both fit; the page itself always names the source."""
+    full = " ".join(f"{summary} Curated from {repo}, {licence}.".split())
+    return full if len(full) <= 160 else meta_description(summary)
+
+
 def page(front: dict, body: str) -> str:
     return "---\n" + yaml.safe_dump(front, sort_keys=False, allow_unicode=True, width=1000) + "---\n\n" + body.strip() + "\n"
 
@@ -237,7 +243,7 @@ def build_curated() -> list:
             write(DOCS / "curated" / s["name"] / "index.md", page(
                 {
                     "title": f"{s['name']} (curated Agent Skill)",
-                    "description": meta_description(f"{s['summary']} Curated from {repo_name}, {s['licence']}."),
+                    "description": curated_description(s["summary"], repo_name, s["licence"]),
                 },
                 out,
             ))

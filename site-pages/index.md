@@ -16,6 +16,10 @@ Every skill says what to give the assistant, the steps it should follow, the out
 [How to use these skills](how-to-use.md){ .md-button }
 [Contribute a skill](contributing.md){ .md-button }
 
+## Use them all in Claude Code, Cursor and other AI tools
+
+[Titrate](https://invincible2511.github.io/titrate/) installs every skill here on your computer and points your AI tool to one only when a task needs it, so the others take up no room in its context. It is free, needs no account and sends nothing anywhere.
+
 ## Skills by role
 
 {{ role_list }}
