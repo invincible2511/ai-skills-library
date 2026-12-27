@@ -412,6 +412,7 @@ def build_pick(roles: list[dict], grouped: dict, sources: list[dict]) -> None:
 
 
 def copy_site_pages(roles: list[dict], grouped: dict) -> None:
+    shutil.copytree(PAGES / "assets", DOCS / "assets")
     role_list = "\n".join(
         f"- [{r['title']}]({r['id']}/index.md): {len(grouped.get(r['id'], []))} skills. {r['intro']}" for r in roles
     )

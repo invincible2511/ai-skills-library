@@ -1,3 +1,5 @@
+<img src="site-pages/assets/logo.svg" width="88" height="88" alt="">
+
 # AI skills for every role: ready-to-use Claude Agent Skills and ChatGPT prompts for developers, teachers, mechanics, managers and more
 
 A free library of practical AI skills organised by job role. Each skill is a concrete, repeatable task (a test plan from a user story, a lesson plan with differentiation, a diagnostic plan from a vehicle symptom, a reply to a negative review) written two ways:
