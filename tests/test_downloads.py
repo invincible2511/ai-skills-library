@@ -141,3 +141,14 @@ def test_a_curated_description_never_ends_halfway_through_its_source():
     assert build_docs.curated_description("Short.", "a/b", "MIT") == "Short. Curated from a/b, MIT."
     long = "Plans things. " * 10
     assert build_docs.curated_description(long, "someone/some-repository", "MIT") == long.strip()
+
+
+def test_the_website_lists_every_skill_with_a_download(docs):
+    import json
+
+    roles, grouped, sources = load_roles(), load_original_skills(), load_curated_sources()
+    listed = build_docs.skill_list(roles, grouped, sources)
+    assert len(listed) == len(all_skill_folders())
+    assert all((docs / "downloads" / s["zip"]).is_file() for s in listed)
+    pages = json.dumps(build_docs.sidebar(roles, grouped, sources))
+    assert [s["page"] for s in listed if f'"slug": "{s["page"].rstrip("/")}"' not in pages] == []

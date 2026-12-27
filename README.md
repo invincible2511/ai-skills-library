@@ -190,17 +190,18 @@ agents/<name>.md               an agent: YAML front matter and instructions
 tools/
   validate.py                  checks format, house rules, licences and links
   build_index.py               regenerates the README and role indexes
-  build_docs.py                assembles the website source and skill zips in docs/
+  build_docs.py                writes the website's pages and skill zips to docs/
 site-pages/                    hand-written website pages
+web/                           the website's look, built with Astro and Starlight
 ```
 
 To check everything and preview the website locally:
 
 ```bash
-pip install -r requirements-docs.txt
+pip install -r requirements-dev.txt
 python tools/validate.py
 python tools/build_docs.py
-mkdocs serve -f mkdocs.site.yml
+cd web && npm ci && npm run dev    # needs Node 22.23.4 or newer
 ```
 
 ## Contributing

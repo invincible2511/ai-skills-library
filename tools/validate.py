@@ -71,7 +71,7 @@ INLINE_CODE_RE = re.compile(r"`[^`\n]+`")
 # Text an agent may read or run. Files without a suffix are scanned when they are text.
 SCANNED_SUFFIXES = {"", ".md", ".txt", ".html", ".xml", ".toml", ".yml", ".yaml", ".json", ".py", ".sh", ".bash", ".zsh",
                     ".ps1", ".psm1", ".bat", ".cmd", ".js", ".mjs", ".cjs", ".ts", ".rb", ".pl"}
-SKIP_DIRS = {".git", "docs", "site", "site-pages", "node_modules", ".venv", "venv", "__pycache__"}
+SKIP_DIRS = {".git", "docs", "dist", "public", ".astro", "site-pages", "node_modules", ".venv", "venv", "__pycache__"}
 # Inside a skill folder only installed packages and caches are skipped: a skill may well have its own docs folder.
 INSTALLED_DIRS = {".git", "node_modules", ".venv", "venv", "__pycache__"}
 BLOCKED_TERMS_FILE = ".blocked-terms"

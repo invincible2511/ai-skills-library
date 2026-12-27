@@ -165,7 +165,7 @@ python tools/validate.py
 python -m pytest -q tests
 ruff check tools tests
 python tools/build_docs.py
-mkdocs build --strict -f mkdocs.site.yml
+cd web && npm ci && npm run build    # needs Node 22.23.4 or newer
 ```
 
 The same checks run in CI on every pull request, plus a secret scan. Pull requests from forks do not receive the maintainer's private blocked-terms list, so that one check runs after merge. To block names of your own (an employer, a client), list them one per line in a `.blocked-terms` file at the repository root; it is gitignored. Content contributions are accepted under CC BY 4.0, and code contributions under MIT.

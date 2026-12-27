@@ -1,15 +1,16 @@
-"""Assemble the MkDocs site source in docs/ from skills/ and curated/.
+"""Write the website's pages, skill zips and lists from skills/ and curated/.
 
     python tools/build_docs.py
-    mkdocs build --strict -f mkdocs.site.yml
+    cd web && npm ci && npm run build
 
-docs/ and mkdocs.site.yml are generated; do not edit them by hand.
-Hand-written site pages live in site-pages/.
+docs/, web/sidebar.json and web/src/home/skills.json are generated; do not edit them by hand.
+Hand-written site pages live in site-pages/, the look of the site in web/.
 """
 
 from __future__ import annotations
 
 import io
+import json
 import re
 import shutil
 import zipfile
@@ -35,6 +36,7 @@ from library import (
 DOCS = ROOT / "docs"
 PAGES = ROOT / "site-pages"
 DOWNLOADS = DOCS / "downloads"
+WEB = ROOT / "web"
 SKILLS_HELP = "https://support.claude.com/en/articles/12512198-how-to-create-custom-skills"
 ZIP_JUNK = {"__pycache__", "node_modules", ".venv", ".git", ".DS_Store", "Thumbs.db"}
 LINK_RE = re.compile(r"(!?)\[([^\]]*)\]\(([^)\s]+)((?:\s+\"[^\"]*\")?)\)")
@@ -134,8 +136,7 @@ def prompt_section(prompt_path: Path) -> str:
     return "## Copy-paste prompt\n\n" + body.strip()
 
 
-def build_original(roles: list[dict], grouped: dict) -> list:
-    nav = []
+def build_original(roles: list[dict], grouped: dict) -> None:
     for role in roles:
         skills = grouped.get(role["id"], [])
         role_dir = DOCS / role["id"]
@@ -155,7 +156,6 @@ def build_original(roles: list[dict], grouped: dict) -> list:
             "\n".join(lines),
         ))
 
-        role_nav: list = [f"{role['id']}/index.md"]
         for s in skills:
             target = role_dir / s.folder
             title, rest = strip_h1(s.body)
@@ -186,12 +186,9 @@ def build_original(roles: list[dict], grouped: dict) -> list:
                     },
                     f"# {extra_title}\n\n{extra_rest.strip()}\n\nPart of the [{title.lower()}](index.md) skill.",
                 ))
-            role_nav.append({title: f"{role['id']}/{s.folder}/index.md"})
-        nav.append({role["title"]: role_nav})
-    return nav
 
 
-def build_curated() -> list:
+def build_curated() -> None:
     sources = load_curated_sources()
     further = load_further_reading()
     lines = [
@@ -203,15 +200,12 @@ def build_curated() -> list:
         f"[third-party notices]({repo_blob('THIRD_PARTY_NOTICES.md')}).",
         "",
     ]
-    nav: list = ["curated/index.md"]
     by_cat: dict[str, list[dict]] = {}
     for s in sorted(sources, key=lambda x: x["name"]):
         by_cat.setdefault(s.get("category", "general"), []).append(s)
 
     for cat in sorted(by_cat, key=lambda c: list(CATEGORY_TITLES).index(c) if c in CATEGORY_TITLES else 99):
-        cat_title = CATEGORY_TITLES.get(cat, cat.replace("-", " ").capitalize())
-        lines += [f"## {cat_title}", "", "| Skill | What it does | Licence |", "|-------|--------------|---------|"]
-        cat_nav = []
+        lines += [f"## {category_title(cat)}", "", "| Skill | What it does | Licence |", "|-------|--------------|---------|"]
         for s in by_cat[cat]:
             lines.append(f"| [{s['name']}]({s['name']}/index.md) | {md_escape_cell(s['summary'])} | {s['licence']} |")
             folder = ROOT / s["path"]
@@ -247,9 +241,7 @@ def build_curated() -> list:
                 },
                 out,
             ))
-            cat_nav.append({s["name"]: f"curated/{s['name']}/index.md"})
         lines.append("")
-        nav.append({cat_title: cat_nav})
 
     if further:
         lines += [
@@ -271,7 +263,6 @@ def build_curated() -> list:
         },
         "\n".join(lines),
     ))
-    return nav
 
 
 def skill_files(folder: Path, base: Path) -> dict[str, bytes]:
@@ -431,37 +422,64 @@ def copy_site_pages(roles: list[dict], grouped: dict) -> None:
     write(DOCS / "contributing.md", page(contributing_front, body))
 
 
+def category_title(category: str) -> str:
+    return CATEGORY_TITLES.get(category, category.replace("-", " ").capitalize())
+
+
+def sidebar(roles: list[dict], grouped: dict, sources: list[dict]) -> list:
+    """The page list. Supporting files are reached from their skill page, so they are left out."""
+    by_role = [
+        {"label": role["title"], "collapsed": True, "items": [
+            {"label": "Overview", "slug": role["id"]},
+            *({"label": s.title, "slug": f"{role['id']}/{s.folder}"} for s in grouped.get(role["id"], [])),
+        ]}
+        for role in roles
+    ]
+    by_category: dict[str, list] = {}
+    for s in sorted(sources, key=lambda x: x["name"]):
+        by_category.setdefault(s.get("category", "general"), []).append({"label": s["name"], "slug": f"curated/{s['name']}"})
+    order = [c for c in CATEGORY_TITLES if c in by_category] + sorted(set(by_category) - set(CATEGORY_TITLES))
+    return [
+        {"label": "Pick your skills", "slug": "pick"},
+        {"label": "How to use", "slug": "how-to-use"},
+        {"label": "Skills by role", "items": by_role},
+        {"label": "Curated skills", "items": [
+            {"label": "Overview", "slug": "curated"},
+            *({"label": category_title(c), "collapsed": True, "items": by_category[c]} for c in order),
+        ]},
+        {"label": "Contributing", "slug": "contributing"},
+        {"label": "Licence", "slug": "licence"},
+    ]
+
+
+def skill_list(roles: list[dict], grouped: dict, sources: list[dict]) -> list[dict]:
+    """What the search on the home page looks through."""
+    own = [
+        {"title": s.title, "about": s.summary, "role": role["title"], "page": f"{role['id']}/{s.folder}/",
+         "zip": f"{s.folder}.zip", "curated": False}
+        for role in roles for s in grouped.get(role["id"], [])
+    ]
+    return own + [
+        {"title": s["name"], "about": s["summary"], "role": "Curated", "page": f"curated/{s['name']}/",
+         "zip": f"{Path(s['path']).name}.zip", "curated": True}
+        for s in sorted(sources, key=lambda x: x["name"])
+    ]
+
+
 def main() -> None:
     if DOCS.exists():
         shutil.rmtree(DOCS)
     roles = load_roles()
     grouped = load_original_skills()
     copy_site_pages(roles, grouped)
-    role_nav = build_original(roles, grouped)
-    curated_nav = build_curated()
+    build_original(roles, grouped)
+    build_curated()
     sources = load_curated_sources()
     build_downloads(grouped, sources)
     build_pick(roles, grouped, sources)
 
-    nav = [
-        {"Home": "index.md"},
-        {"Pick your skills": "pick.md"},
-        {"How to use": "how-to-use.md"},
-        {"Skills by role": role_nav},
-        {"Curated skills": curated_nav},
-        {"Contributing": "contributing.md"},
-        {"Licence": "licence.md"},
-    ]
-    # Supporting files are reached from their skill page, so they are deliberately left out of the nav.
-    supporting = sorted(
-        "/" + p.relative_to(DOCS).as_posix()
-        for p in DOCS.rglob("*.md")
-        if p.name != "index.md" and len(p.relative_to(DOCS).parts) == 3
-    )
-    config = "# Generated by tools/build_docs.py. Edit mkdocs.yml instead.\nINHERIT: mkdocs.yml\n" + yaml.safe_dump(
-        {"not_in_nav": "\n".join(supporting) + "\n", "nav": nav}, sort_keys=False, allow_unicode=True, width=1000
-    )
-    write(ROOT / "mkdocs.site.yml", config)
+    write(WEB / "sidebar.json", json.dumps(sidebar(roles, grouped, sources), ensure_ascii=False, indent=1) + "\n")
+    write(WEB / "src" / "home" / "skills.json", json.dumps(skill_list(roles, grouped, sources), ensure_ascii=False, indent=1) + "\n")
     count = sum(len(v) for v in grouped.values())
     print(f"Built docs/ with {len(roles)} roles, {count} skills and {len(sources)} curated skills, with downloads.")
 

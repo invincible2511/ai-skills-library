@@ -1,0 +1,105 @@
+---
+import site from '../../site.mjs';
+import skills from './skills.json';
+
+const roles = [...new Set(skills.map((s) => s.role))];
+const own = skills.filter((s) => !s.curated).length;
+const FIRST = 6;
+---
+
+<section class="top">
+	<h1 id="_top">AI skills for the work you do</h1>
+	<p>{own} ready-made skills for {roles.length - 1} roles, and {skills.length - own} from other authors. Download one for Claude, or copy its prompt into ChatGPT, Gemini or any other assistant. All free.</p>
+
+	<form class="find" role="search" autocomplete="off">
+		<label>
+			<span>What do you need help with?</span>
+			<input type="search" name="words" placeholder="Try invoice, lesson or bug" />
+		</label>
+		<label>
+			<span>Role</span>
+			<select name="role">
+				<option value="">All roles</option>
+				{roles.map((r) => <option>{r}</option>)}
+			</select>
+		</label>
+	</form>
+	<p class="count" role="status">{skills.length} skills</p>
+
+	<ul class="skills">
+		{skills.map((s, i) => (
+			<li data-role={s.role} data-words={`${s.title} ${s.about} ${s.role}`.toLowerCase()} class:list={{ later: i >= FIRST }}>
+				<div>
+					<h2><a href={`${site.base}/${s.page}`}>{s.title}</a></h2>
+					<p>{s.about}</p>
+					<p class="role">{s.role}</p>
+				</div>
+				<a class="go" href={`${site.base}/downloads/${s.zip}`} download aria-label={`Download ${s.title}`}>Download</a>
+			</li>
+		))}
+	</ul>
+	<p class="none" hidden>No skill has all of these words. Try fewer words, or <a href={`https://github.com/${site.repo}/issues/new/choose`}>suggest a skill</a>.</p>
+	<button class="go all" type="button">Show all {skills.length} skills</button>
+</section>
+
+<script>
+	const form = document.querySelector<HTMLFormElement>('form.find')!;
+	const rows = [...document.querySelectorAll<HTMLElement>('.skills li')];
+	const count = document.querySelector<HTMLElement>('.top .count')!;
+	const none = document.querySelector<HTMLElement>('.none')!;
+	const all = document.querySelector<HTMLButtonElement>('.all')!;
+	const list = document.querySelector<HTMLElement>('.skills')!;
+
+	const show = () => {
+		const data = new FormData(form);
+		const words = String(data.get('words')).toLowerCase().split(/\s+/).filter(Boolean);
+		const role = String(data.get('role'));
+		const asked = words.length > 0 || role !== '';
+		let found = 0;
+		for (const row of rows) {
+			const fits = (!role || row.dataset.role === role) && words.every((w) => row.dataset.words!.includes(w));
+			row.hidden = !fits;
+			if (fits) found++;
+		}
+		list.classList.toggle('open', asked || list.dataset.all === 'yes');
+		all.hidden = asked || list.dataset.all === 'yes';
+		none.hidden = found > 0;
+		count.textContent = found === 1 ? '1 skill' : `${found} skills`;
+	};
+	form.addEventListener('input', show);
+	form.addEventListener('submit', (e) => e.preventDefault());
+	all.addEventListener('click', () => {
+		list.dataset.all = 'yes';
+		show();
+		list.querySelector<HTMLAnchorElement>('li.later a')?.focus();
+	});
+	show();
+</script>
+
+<style>
+	.top { padding-block: 1.5rem 3rem; }
+	h1 { font-size: clamp(2.2rem, 1.2rem + 4vw, 3.7rem); line-height: 1.05; letter-spacing: -0.03em; font-weight: 700; color: var(--sl-color-white); text-wrap: balance; }
+	.top > p:first-of-type { margin-top: 1.1rem; font-size: 1.15rem; max-width: 38em; line-height: 1.6; }
+	.find { display: grid; gap: 0.9rem; margin-top: 2rem; }
+	.find label { display: grid; gap: 0.35rem; min-width: 0; }
+	.find span { font-weight: 600; color: var(--sl-color-white); }
+	.find :is(input, select) { width: 100%; min-height: 3rem; padding: 0.5rem 0.9rem; border: 1px solid var(--sl-color-gray-4); border-radius: 0.5rem; background: var(--panel); color: var(--sl-color-white); font: inherit; }
+	.find input::placeholder { color: var(--sl-color-gray-3); opacity: 1; }
+	.find :is(input, select):focus-visible { outline: 2px solid var(--act); outline-offset: 1px; }
+	.count { margin: 1.1rem 0 0.4rem; color: var(--sl-color-gray-3); font-size: 0.95rem; }
+	.skills { list-style: none; margin: 0; padding: 0; }
+	.skills li { display: flex; align-items: center; justify-content: space-between; gap: 0.8rem 2rem; padding: 1.05rem 0; border-top: 1px solid var(--sl-color-hairline); }
+	.skills li[hidden], .skills:not(.open) .later { display: none; }
+	.skills h2 { font-size: 1.1rem; font-weight: 700; line-height: 1.35; }
+	.skills h2 a { color: var(--sl-color-white); text-decoration: none; }
+	.skills h2 a:hover { color: var(--sl-color-text-accent); text-decoration: underline; text-underline-offset: 0.2em; }
+	.skills p { margin: 0.15rem 0 0; max-width: 46rem; line-height: 1.55; }
+	.skills .role { color: var(--sl-color-gray-3); font-size: 0.9rem; }
+	.skills .go { flex: none; }
+	.none a { color: var(--sl-color-text-accent); }
+	.all { margin-top: 0.75rem; }
+	.all[hidden] { display: none; }
+	@media (min-width: 50rem) { .top { padding-block: 3.5rem 4.5rem; } .find { grid-template-columns: 1fr 18rem; } }
+	@media (max-width: 40rem) { .skills li { flex-direction: column; align-items: flex-start; } }
+</style>
+<noscript><style is:inline>.skills .later { display: flex !important; } .find, .top .all { display: none; }</style></noscript>
