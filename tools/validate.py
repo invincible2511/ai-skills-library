@@ -403,8 +403,8 @@ def check_indexes(report: Report) -> None:
 def blocked_terms() -> list[str]:
     """Names that must never appear in the public repo, e.g. employers or clients.
 
-    The list is private: it comes from the BLOCKED_TERMS environment variable (a CI
-    secret) and the gitignored .blocked-terms file, one term per line or comma.
+    The list is private and never stored on GitHub: it comes from the gitignored
+    .blocked-terms file or a BLOCKED_TERMS environment variable, one term per line or comma.
     Without either, the check is skipped.
     """
     raw = os.environ.get("BLOCKED_TERMS", "")
@@ -448,7 +448,7 @@ def check_tracked_files(report: Report, terms: list[str]) -> int:
                 if user.lower() not in PLACEHOLDER_USERS and user[0].isalnum() and any(c.isalpha() for c in user):
                     report.error(where, "contains a personal home folder path; use a placeholder such as <name>")
             if terms and any(term in line.lower() for term in terms):
-                report.error(where, "contains a blocked term (see .blocked-terms or the BLOCKED_TERMS secret)")
+                report.error(where, "contains a blocked term (see .blocked-terms)")
     return checked
 
 

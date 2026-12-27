@@ -270,9 +270,9 @@ def test_blocked_terms_never_appear_in_output(tmp_path, monkeypatch):
     files = {"a.md": "fine\nWorked at Acmecorp\n", "acmecorp.md": "x\nAcmecorp again\n"}
     errors = scan(tmp_path, monkeypatch, files, ["acmecorp"])
     assert errors == [
-        "a.md:2: contains a blocked term (see .blocked-terms or the BLOCKED_TERMS secret)",
+        "a.md:2: contains a blocked term (see .blocked-terms)",
         "tracked file #2 (see `git ls-files`): file path contains a blocked term",
-        "tracked file #2 (see `git ls-files`):2: contains a blocked term (see .blocked-terms or the BLOCKED_TERMS secret)",
+        "tracked file #2 (see `git ls-files`):2: contains a blocked term (see .blocked-terms)",
     ]
     assert "acmecorp" not in "\n".join(errors).lower()
 

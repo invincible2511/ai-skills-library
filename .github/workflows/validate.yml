@@ -27,9 +27,7 @@ jobs:
       - run: pip install -r requirements-dev.txt
       - name: Lint Python
         run: ruff check tools tests
-      - name: Check skills, licences, links, hidden characters, home paths and blocked terms
-        env:
-          BLOCKED_TERMS: ${{ secrets.BLOCKED_TERMS }}
+      - name: Check skills, licences, links, hidden characters and home paths
         run: python tools/validate.py
       - name: Token cost report
         run: |
