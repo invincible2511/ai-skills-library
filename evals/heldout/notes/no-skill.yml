@@ -1,0 +1,206 @@
+- prompt: "Shorten this: Team sync moved to 3pm Tuesday because the client call overran, so the design review slides need to go out before lunch."
+  expect: none
+- prompt: "translate to French - bought 2 kg rice, a bag of lentils, three limes, dish soap, and that expensive oat milk again. dont forget the bread this time"
+  expect: none
+- prompt: "count the words in this please. Mum's birthday dinner is booked for Saturday at the Italian place near the station, eight people, she wants a window table if possible."
+  expect: none
+- prompt: "What day of the week is 14 March 2031? Standup at 9:30 each day, retro on Fridays, and the release freeze starts the week after the holiday."
+  expect: none
+- prompt: "carry on from here. Patient reports mild headache after the new blood pressure tablets, no rash, no dizziness, next review in six weeks, dose unchanged for now."
+  expect: none
+- prompt: "Spell check this - Client said the logo looks too dark on mobile screens and wants the pale version tested against the new menu colours before Friday."
+  expect: none
+- prompt: "put this in a list. Ran out of coffee filters, need batteries for the smoke alarm, new phone charger, a birthday card for my aunt, bin bags, and fix the leaking tap."
+  expect: none
+- prompt: "Read it back to me, slowly: The contract renewal is due 30 June. Send the signed copy to the office by courier, keep one copy in the shared folder, and tell accounts."
+  expect: none
+- prompt: "which one should i pick? the blue mug, the green one with the chip, or the tall glass one. Mugs are for the office kitchen and the budget is ten pounds each."
+  expect: none
+- prompt: "lowercase this. TICKET 2231 - login page times out after ninety seconds when the user has two tabs open, reproduces on the desktop browser only, not in the mobile app."
+  expect: none
+- prompt: "Expand this into a full sentence. Flight lands 6:40am, taxi booked for the hotel, breakfast included, return ticket on the 9th, passport in the front pocket of the blue bag."
+  expect: none
+- prompt: "Convert 72 degrees Fahrenheit to Celsius - oven instructions from the cookbook say 180 celsius, grease the tin, line the base with baking paper, check after 35 minutes."
+  expect: none
+- prompt: "sum these up for me: 45, 120, 8.50, 63, 17.99. Receipts from the trip, the taxi was paid in cash, the card fee is included in the hotel total, keep the paper copies in the wallet."
+  expect: none
+- prompt: "Give me the Spanish for good morning, see you soon. School newsletter says term starts 6 September, uniform fittings on the 2nd, bring a pencil case to the first assembly."
+  expect: none
+- prompt: "Make a title for this. Lesson 4 notes: photosynthesis needs light, water and carbon dioxide. Students struggled with the diagram labels, so next time use the big poster instead."
+  expect: none
+- prompt: "Fix the typos. Quote from the supplier: we can deliver the 500 units by 12 Feb at 18.20 per unit, excluding delivery, and payment terms are thirty days net from invoice."
+  expect: none
+- prompt: "what day of the week is the 14th of June? Hotel check-in after 3pm, late arrival fee applies after midnight, parking across the road costs 12 euros a day, flight leaves Tuesday morning."
+  expect: none
+- prompt: "Shorter please - Hi all, the printer on floor two is jammed again, the tech has been called, please use the one by the lifts until it is fixed. Thanks."
+  expect: none
+- prompt: "choose one for dinner. Pasta with pesto, lentil soup, or leftover curry. Kids are fussy about onions, the fridge has spinach, and we need to use the cream before Thursday."
+  expect: none
+- prompt: "Which is bigger, 3/8 or 0.4? Fabric cutting note: need 1.5 metres for each curtain, two curtains, hem allowance 5 cm, the blue cotton is 140 cm wide so check the pattern repeat."
+  expect: none
+- prompt: "Read this aloud. Staff reminder: the fire drill is on Wednesday at 11, assembly point is the car park behind the warehouse, do not use the lifts, wardens wear yellow vests."
+  expect: none
+- prompt: "Rewrite as a bullet list. Ideas from the chat: move the launch to May, test the new onboarding with five users, drop the export feature for now, ask finance about the budget cap."
+  expect: none
+- prompt: "thanks, that's all for now. Vet appointment moved to Monday 10:15, cat needs the flea treatment, bring the old carrier, no fasting needed, pay the deposit at the desk on arrival."
+  expect: none
+- prompt: "give me a quick count of the characters Social post draft: our new kettle boils in ninety seconds and switches off on its own, pre-orders open Monday, free delivery for early buyers."
+  expect: none
+- prompt: "Translate into German: the printer on floor three is out of toner again, please order a new cartridge and tell the facilities team before the board pack goes to print."
+  expect: none
+- prompt: "Correct the grammar. i think we should of started the migration last quarter but the team was to small and the database kept falling over at night."
+  expect: none
+- prompt: "how many days until the 5th of November? Gym membership renews on the first, bank says the direct debit failed once, card expires in April so update it soon."
+  expect: none
+- prompt: "Turn this into a table - Product A sold 340 units in Q1, Product B 215, Product C 98, returns were highest for Product B at 12 percent."
+  expect: none
+- prompt: "count how many words. Email from the landlord: boiler service booked for 9 January between 8 and 12, someone needs to be home, bring the keys to the flat upstairs."
+  expect: none
+- prompt: "What is the French word for umbrella? Weather forecast for the weekend says rain on Saturday, sun Sunday, pack the tent in the hallway, check the gazebo poles are still there."
+  expect: none
+- prompt: "put these in alphabetical order: pears, anchovies, cumin, oats, bananas, mustard, cheddar. Shopping list from the corner shop, they had no bread left last time."
+  expect: none
+- prompt: "Please confirm the date format. Invoice 88214 issued 3 March, payment due in 14 days, late fee of two percent after that, bank details are at the bottom of page two."
+  expect: none
+- prompt: "Turn into a short poem. Morning run along the river, cold fingers, the swans were up early, legs felt heavy after the hill but the coffee at the end made it worth it."
+  expect: none
+- prompt: "remove the duplicate lines - Bug note: cart total shows zero when a coupon and a gift card are both applied. Happens only on the older phone system. Workaround is to remove the coupon first."
+  expect: none
+- prompt: "Is this sentence correct? The committee has decided to postpone it's vote until the new members are appointed. Minutes to be circulated by Monday, actions are in bold."
+  expect: none
+- prompt: "quick one - what's the time in Tokyo when it's 9am in London in winter. Flight to Osaka leaves Heathrow at 11:55, arrives next morning, transfer by train to the hotel."
+  expect: none
+- prompt: "Convert these to kilometres: 5 miles, 12 miles, 26.2 miles. Running plan: long run Sunday, easy run Tuesday, rest Wednesday, gel before the hill session."
+  expect: none
+- prompt: "Make a checklist from this: passport, charger, travel insurance, two bottles of sunscreen, the blue adaptor, printouts of the hotel booking, and tell the neighbour about the bins."
+  expect: none
+- prompt: "is 7 times 8 fifty-six? Times tables homework for Year 4, due Thursday, practise the twelves, the class quiz is Friday morning and the sheet is in the green folder."
+  expect: none
+- prompt: "spell check please: Recieve the parcle by friday, the adress is on the lable, if no one is in leave it with the neighbor at number six."
+  expect: none
+- prompt: "Reply with yes or no. Invitation for the offsite on 22 May, includes lunch and a tour of the old factory, dress is casual, RSVP by the end of next week."
+  expect: none
+- prompt: "give the day of the week for 1 January 2027. New year plans: book the cabin for February, renew the car insurance, cancel the streaming trial before it charges, buy birthday candles."
+  expect: none
+- prompt: "Convert to a numbered list - first clean the filter, then check the belt for wear, next refill the coolant, finally run the test cycle and log the readings in the book."
+  expect: none
+- prompt: "undo the caps lock thing: TELL THE CLIENT THE DELIVERY IS DELAYED BY TWO DAYS, WAREHOUSE FLOODED, NEW DATE TBC, APOLOGISE FOR THE INCONVENIENCE."
+  expect: none
+- prompt: "How many cups in a litre? Baking notes: flour 250 g, butter 125 g softened, two eggs at room temperature, sugar 200 g, the cake tin is 20 cm and needs lining."
+  expect: none
+- prompt: "Give me synonyms for quick: Dental appointment moved to Thursday at 4, bring the referral letter, the hygienist is off sick so it may take longer, ring if you are running late."
+  expect: none
+- prompt: "Read it back: nurse's note - patient took the morning dose, no swelling, asked about the diet sheet, follow-up call set for Friday afternoon, weight stable at 71 kg."
+  expect: none
+- prompt: "Capitalise the title. the quiet river crossing - draft short story, chapter three needs a stronger ending, the mother should not know about the letter until page twelve."
+  expect: none
+- prompt: "is it going to rain tomorrow? Garden fence panels arrive Wednesday, the gate needs new hinges, the neighbour asked about sharing the cost of the hedge trimming."
+  expect: none
+- prompt: "Count the lines in this list: apples, rice, eggs, parsley, tinned tomatoes, feta, honey, dishwasher tablets, cling film, two lemons, a lime. Dinner party this weekend, six guests."
+  expect: none
+- prompt: "convert 2 pounds to grams. Bread recipe: 500 g strong flour, 325 ml warm water, 10 g salt, 7 g yeast, rest for an hour, knead for ten minutes, bake at 230 degrees."
+  expect: none
+- prompt: "What's a good name for this? Team offsite brainstorm ended with rough ideas: unblock the release, clearer onboarding, one dashboard for support, cut the backlog by a third before summer."
+  expect: none
+- prompt: "Turn into an email subject line. Note to self: the boiler man came, the part is on order, heating off until Thursday, get the space heater from the shed in case."
+  expect: none
+- prompt: "Spell check: Supplier terms say we recieve the payment within thirty days. Flagging for finance review today, the contract is still in draft."
+  expect: none
+- prompt: "Put these tasks in order by date: send contract Mon, pick up dry cleaning Sat, call the plumber Wed, return library books Fri, renew passport Tue. Week plan from the planner."
+  expect: none
+- prompt: "Turn into bullets. Monthly review: sales up 6 percent, churn flat, support tickets down by a fifth after the new FAQ, two hires pending, the warehouse move slipped to August."
+  expect: none
+- prompt: "give me the square root of 144. Garden notes: tomatoes need staking, basil in the south pot, slugs on the lettuce again, the compost bin is full, buy more mulch before the weekend."
+  expect: none
+- prompt: "Is affect or effect right here? The new policy will effect staff hours from April, the manager said the change would affect rotas first, then shift patterns, then pay."
+  expect: none
+- prompt: "Make a short caption for this photo. Beach walk at dawn, cold water, two dogs, the thermos of tea, the lighthouse is visible from the second cove, sunrise at 6:42."
+  expect: none
+- prompt: "say thank you and goodbye politely. Handover notes: keys in the blue box, wifi password on the fridge label, the boiler resets with the red button, bins go out Tuesdays."
+  expect: none
+- prompt: "find the typo in this sentence: The quaterly report shows revenue growing faster than costs, and the board has asked for a breakdown by region before the next meeting."
+  expect: none
+- prompt: "which is heavier, a kilo of feathers or a kilo of stone? No trick, the kids asked at dinner, the answer became a long argument and nobody was happy."
+  expect: none
+- prompt: "Rename these files with dashes instead of spaces: photo one final, photo two draft, photo three edited copy, report v2 notes. Archive folder for the old event photos."
+  expect: none
+- prompt: "convert 30 degrees celsius into fahrenheit. Weather for the trip: hot afternoons, cool nights, bring light jackets, the hotel pool closes at 8 and the bus leaves from the square at 7."
+  expect: none
+- prompt: "Give three alternative words for big. Client feedback: the report is big and dense, the executive summary is buried on page nine, and they want charts up front."
+  expect: none
+- prompt: "check my maths: 15 percent of 240 is 36. Bill split for the dinner, four people, the wine was 42 pounds, the tip is 10 percent, mum insisted on paying her share in cash."
+  expect: none
+- prompt: "Turn this into a haiku. Autumn leaves on the path, the dog runs ahead barking, the kettle is whistling inside, and I am late for the meeting again."
+  expect: none
+- prompt: "alphabetise these words - cafe, bakery, orchard, anchor, delta, violet. Seating plan for the wedding, the table near the bar is too loud and the speeches start late."
+  expect: none
+- prompt: "What is the plural of cactus? Gardening club meets Thursday, bring cuttings for the swap table, the hall heating is broken so wear layers."
+  expect: none
+- prompt: "Format as a title case headline. the council approves new bike lanes on the high street, construction to begin in spring, two bus stops will move, local shops asked for a loading bay."
+  expect: none
+- prompt: "Count the vowels - Warranty note: the appliance is covered for two years from purchase, the receipt must be kept, damage from misuse is not included, send photos with the claim form."
+  expect: none
+- prompt: "Make it a question: the bus is late again, the timetable says 8:14 but it never comes before 8:30, I might have to walk to the station and miss the training."
+  expect: none
+- prompt: "capitalize the first letter of each sentence. the gate code changed on monday. new code is with the building office. do not share it on the group chat. spare key is in the reception drawer."
+  expect: none
+- prompt: "which day comes after Wednesday Rota for the shop: morning shift covers opening and the first delivery, afternoon covers the till and restock, closing checks the freezer alarm."
+  expect: none
+- prompt: "put this back into a normal sentence: lunch - cancel - moved - new room - 2 pm - bring laptop - no need for slides - just the spreadsheet with numbers."
+  expect: none
+- prompt: "Add a title and a date to this note: Met the supplier about pallet pricing; they can drop to 14 pounds per box if we order 200 a month; I want to see a sample first."
+  expect: none
+- prompt: "is this word spelled right: definately. Sign up sheet for the bake sale, cakes by 10am on Saturday, label allergens clearly, the church hall is booked from nine until two."
+  expect: none
+- prompt: "Compare these two prices and tell me the cheaper: 4 for 9.99 or 2.80 each. Note from the market stall, the cheese is fresh today, the honey jar is nearly empty, bring a bag."
+  expect: none
+- prompt: "list the days of the week backwards. Team holiday calendar: one colleague is away 12-16 July, another is out sick Monday, a third starts parental leave in September, office closed the 25th."
+  expect: none
+- prompt: "Supplier email: we can ship the spare parts Thursday but the price rises by eight percent from April, confirm by Friday if you want the old rate. Make this short."
+  expect: none
+- prompt: "Hotel said the room is ready by two, late checkout costs twenty pounds, the breakfast room closes at ten, the lift near reception is out of order. Turn this into a checklist."
+  expect: none
+- prompt: "Lesson plan: start with a warm-up on fractions, then a worksheet, group work on pizza slices, end with exit tickets. Rough timing ten, twenty, fifteen and five minutes. Give it a title."
+  expect: none
+- prompt: "Diary: long day, train delayed twice, got soaked walking from the station, the dog was happy though, made soup and watched the rain from the sofa. Count the words."
+  expect: none
+- prompt: "The app crashes when a photo over ten megabytes is uploaded on the settings page. Two users reported it and the web version is not affected yet. Summarise in one line."
+  expect: none
+- prompt: "Meeting: the new coffee machine arrives on the 4th, the old one goes to storage, facilities needs a signature, the cups are in the cupboard by the sink. Spell check this."
+  expect: none
+- prompt: "Quote from the builder: skip the second coat, we use the spare tiles, labour is 320 pounds for two days, materials extra, deposit due before Monday. Convert the labour to euros at 1.15."
+  expect: none
+- prompt: "My eldest has a dentist check Wednesday at half three, bring the insurance card, we need to ask about the wobbly tooth, the school bus leaves at 8 so pack the lunch the night before - Make a checklist."
+  expect: none
+- prompt: "Chat message: are we still on for dinner, the table is for 7:30, I can bring the wine if you pick up the bread, let me know by tonight. Make it sound more polite."
+  expect: none
+- prompt: "Tenancy note: the tenant must give 28 days notice before moving out, deposit returned within 10 working days, inventory check on the day, keys handed back at the letting office. Summarise in plain words."
+  expect: none
+- prompt: "Product text: the lamp has three brightness levels, USB-C charging, a timer that switches off after eight hours, and is made from recycled aluminium. Rewrite it in a friendlier tone."
+  expect: none
+- prompt: "Code review remark: the loop refetches the user record on every iteration, should be cached outside the loop, the tests pass but it will be slow on large accounts. Shorten this to one sentence."
+  expect: none
+- prompt: "Bug notes: export button does nothing on the first click, works on the second, console shows a null reference on line 84, only when a filter is set. Count the characters."
+  expect: none
+- prompt: "Trip: flight 06:15 from gate 12, passport in the front pocket, the hotel is 4 km from the airport, taxi is a fixed price, keep receipts for the expense claim. What day falls three weeks after 14 March 2031?"
+  expect: none
+- prompt: "Quote from a florist: peonies 4.50 each, twelve stems minimum, delivery free over 60 pounds, vase rental 10 pounds, deposit 20 percent. Give the total for twelve peonies plus delivery."
+  expect: none
+- prompt: "Invoice 3307: consulting hours 14, rate 85 per hour, travel 42.50, VAT 20 percent, payment due 30 days, bank details in the footer. Add up the lines and tell me the grand total."
+  expect: none
+- prompt: "Diary entry: finally finished the quilt for my sister, took three months, the corners are a bit wonky but she cried when she opened it, we had cake after. Translate into Spanish."
+  expect: none
+- prompt: "Team chat: the Friday release got pushed to Monday, QA needs another day on the payments flow, the client is fine with it, nobody should merge until the freeze lifts. Turn this into one line for the channel."
+  expect: none
+- prompt: "Pet sitter notes: feed at seven and five, the cat hides under the bed at night, the back door sticks, leave the hall light on, water the plants on Wednesday. Make a list from it."
+  expect: none
+- prompt: "Shopping list pasted: milk, oat milk, bananas, two cucumbers, sourdough, cheese, toilet roll, fish fingers, washing tablets, three lemons, dog food, chilli flakes. Sort them by aisle."
+  expect: none
+- prompt: "Lesson notes: Year 9 history on Tuesday, the Industrial Revolution, students finished the timeline, two need extra support with dates, next lesson is the factory source. Put the topics in order."
+  expect: none
+- prompt: "Hiking club note: meet at the car park by eight, bring water and waterproofs, the forest trail is muddy after rain, lunch at the top, back by five. How long to walk 12 km at 4 km per hour?"
+  expect: none
+- prompt: "Cafe menu draft: soup of the day, toasted sandwich, lemon cake, filter coffee, oat latte, the kitchen closes at four. Check the spelling of latte and cappuccino."
+  expect: none
+- prompt: "Parking fine letter: the penalty is 65 pounds if paid in 14 days, 130 if later, appeal window closes on the 20th, photos from my phone attached, I parked in the bay by the bakery. Count the words in the letter."
+  expect: none

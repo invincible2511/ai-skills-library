@@ -7,6 +7,7 @@ Notable changes to this library. The format follows [Keep a Changelog](https://k
 ### Added
 
 - Short, everyday requests in `evals/dev/short/` (233 that need a skill, 292 that need none) and `evals/heldout/short/` (230 and 493), about two per skill. The two sets were written by different models, from the skill descriptions alone; requests too close to an existing one were dropped. The validator checks them like the longer sets.
+- 103 everyday requests in `evals/heldout/notes/` with notes on the same line, such as "Spell check this" followed by a client's feedback, or the notes first. None needs a skill: the set measures how often the notes bring up a wrong one. Written by a different model; 17 that a skill does cover were left out before measuring.
 
 ## [0.5.0] - 2026-12-26
 
