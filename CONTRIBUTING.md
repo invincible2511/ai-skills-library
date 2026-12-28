@@ -107,6 +107,7 @@ Both hold requests that each name the skill they need or `none`, in the same for
 
 - `evals/dev/` may inform decisions, such as which skills need sharper descriptions or more examples. Never copy its requests into trigger cases or routing examples.
 - `evals/heldout/` is only for measuring how well a tool picks skills for wording it has never seen. Never use it to decide anything, and never copy from it. New held-out requests should come from someone who has read only the skill descriptions. The validator rejects a held-out request that is also a `should_trigger` example or a dev request.
+- `short/` inside each of them holds short, everyday requests, two per skill, and messages that need no skill. They are measured on their own, because a short request gives a tool much less to go on.
 
 ```yaml
 - prompt: "Our supplier shipped the wrong order again and I need to write to them firmly"

@@ -570,6 +570,19 @@ def test_heldout_request_also_in_the_dev_set_is_an_error(tmp_path, monkeypatch):
     assert count == 0 and len(errors) == 1 and "dev request" in errors[0]
 
 
+def test_short_requests_in_a_subfolder_are_checked_too(tmp_path, monkeypatch):
+    short = tmp_path / "evals" / "dev" / "short"
+    short.mkdir(parents=True)
+    (short / "set.yml").write_text('- prompt: "fix alpha"\n  expect: alpha\n- prompt: "x"\n  expect: ghost\n', encoding="utf-8")
+    monkeypatch.setattr(validate, "DEV_DIR", tmp_path / "evals" / "dev")
+    monkeypatch.setattr(validate, "TRIGGERS_DIR", tmp_path / "none")
+    report = validate.Report()
+    assert validate.check_dev(report, {"alpha": tmp_path}) == 1
+    assert len(report.errors) == 1 and "not a skill or `none`" in report.errors[0]
+    count, errors = heldout_report(tmp_path, monkeypatch, '- prompt: "Fix alpha!"\n  expect: alpha\n')
+    assert count == 0 and "dev request" in errors[0]
+
+
 AGENT_DESCRIPTION = "Reviews a diff for correctness, edge cases and missing tests in its own context; returns ranked findings with file and line references."
 
 

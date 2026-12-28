@@ -563,7 +563,7 @@ def _trigger_requests() -> set[str]:
 def _check_requests(report: Report, names: dict[str, Path], folder: Path, seen: set[str], what: str) -> tuple[int, set[str]]:
     """Request files: each entry a {prompt, expect} naming a skill or `none`, and none of them in `seen`."""
     count, prompts = 0, set()
-    for path in sorted(folder.glob("*.yml")) if folder.is_dir() else []:
+    for path in sorted(folder.rglob("*.yml")) if folder.is_dir() else []:   # short/ holds the short requests
         try:
             data = yaml.safe_load(read_text(path))
         except yaml.YAMLError as exc:

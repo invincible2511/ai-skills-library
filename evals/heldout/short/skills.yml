@@ -1,0 +1,460 @@
+- prompt: "screen reader labels missing"
+  expect: accessibility
+- prompt: "check my page for keyboard traps"
+  expect: accessibility
+- prompt: "easier version please"
+  expect: adapting-texts-for-reading-levels
+- prompt: "simplify this article for year five"
+  expect: adapting-texts-for-reading-levels
+- prompt: "holiday days in handbook"
+  expect: answering-employee-policy-questions
+- prompt: "what does the handbook say about sick pay"
+  expect: answering-employee-policy-questions
+- prompt: "design a clean orders endpoint"
+  expect: api-and-interface-design
+- prompt: "how should our frontend and backend contract look"
+  expect: api-and-interface-design
+- prompt: "sketch our new system layout"
+  expect: architecture-designer
+- prompt: "help decide between two system designs and record why"
+  expect: architecture-designer
+- prompt: "when did each letter happen"
+  expect: building-case-chronologies
+- prompt: "put these emails in date order with sources"
+  expect: building-case-chronologies
+- prompt: "code these card charges"
+  expect: categorising-transactions
+- prompt: "map bank export to ledger accounts"
+  expect: categorising-transactions
+- prompt: "client still has not paid"
+  expect: chasing-overdue-invoices
+- prompt: "write a firm note about an unpaid invoice"
+  expect: chasing-overdue-invoices
+- prompt: "spot shaky claims and citations in this report"
+  expect: checking-ai-output
+- prompt: "set up auto checks"
+  expect: ci-cd-and-automation
+- prompt: "ship our tests automatically on each push"
+  expect: ci-cd-and-automation
+- prompt: "cut cloud spend"
+  expect: cloud-architect
+- prompt: "move us off our own servers"
+  expect: cloud-architect
+- prompt: "rubric for my essay task"
+  expect: creating-assessment-rubrics
+- prompt: "build a rubric with levels for the final project"
+  expect: creating-assessment-rubrics
+- prompt: "change a column name safely"
+  expect: database-migrations
+- prompt: "rolling out a new column on a big table"
+  expect: database-migrations
+- prompt: "query is crawling"
+  expect: database-optimizer
+- prompt: "why is this report query so slow"
+  expect: database-optimizer
+- prompt: "angry customer wants a refund"
+  expect: de-escalating-upset-customers
+- prompt: "words to use with a yelling customer"
+  expect: de-escalating-upset-customers
+- prompt: "why did build break"
+  expect: debugging-and-error-recovery
+- prompt: "test passed yesterday now fails figure out why"
+  expect: debugging-and-error-recovery
+- prompt: "app hangs find the cause"
+  expect: debugging-systematically
+- prompt: "fix this ticket"
+  expect: delivering-a-change
+- prompt: "take rough feature request to working code"
+  expect: delivering-a-change
+- prompt: "retire old endpoint safely"
+  expect: deprecation-and-migration
+- prompt: "rename database column with zero downtime"
+  expect: deprecation-and-migration
+- prompt: "draft a short poll"
+  expect: designing-survey-questionnaires
+- prompt: "check my rating questions for loaded wording"
+  expect: designing-survey-questionnaires
+- prompt: "write a dockerfile"
+  expect: devops-engineer
+- prompt: "automate build and deploy steps on pushes"
+  expect: devops-engineer
+- prompt: "rattling noise when braking"
+  expect: diagnosing-vehicle-symptoms
+- prompt: "engine struggles on cold mornings where to begin"
+  expect: diagnosing-vehicle-symptoms
+- prompt: "record this design choice"
+  expect: documentation-and-adrs
+- prompt: "which docs no longer match the code"
+  expect: documentation-and-adrs
+- prompt: "status update for client"
+  expect: drafting-client-status-letters
+- prompt: "compose a note for client using my case notes"
+  expect: drafting-client-status-letters
+- prompt: "say no politely"
+  expect: drafting-difficult-emails
+- prompt: "tell supplier their delivery is late kindly"
+  expect: drafting-difficult-emails
+- prompt: "slot reminder message"
+  expect: drafting-patient-communications
+- prompt: "reusable note with blanks for test results"
+  expect: drafting-patient-communications
+- prompt: "reply to this ticket"
+  expect: drafting-support-replies
+- prompt: "answer customer using only our policy notes"
+  expect: drafting-support-replies
+- prompt: "tighten this draft"
+  expect: editing-for-clarity
+- prompt: "cut wordiness in my report without adding facts"
+  expect: editing-for-clarity
+- prompt: "remove stiff robotic filler from my draft"
+  expect: editing-out-ai-writing-patterns
+- prompt: "add retry logic"
+  expect: error-handling
+- prompt: "how should failures surface to callers"
+  expect: error-handling
+- prompt: "explain this hospital bill"
+  expect: explaining-billing-statements
+- prompt: "patient asks why insurer paid less than billed"
+  expect: explaining-billing-statements
+- prompt: "explain car repair estimate"
+  expect: explaining-repairs-to-customers
+- prompt: "how to tell owner about declined brake work"
+  expect: explaining-repairs-to-customers
+- prompt: "new dev needs walkthrough of old payment module"
+  expect: explaining-unfamiliar-code
+- prompt: "create async python endpoints"
+  expect: fastapi-expert
+- prompt: "set up user login and tokens for my api"
+  expect: fastapi-expert
+- prompt: "refresh the homepage design"
+  expect: frontend-design
+- prompt: "suggest fonts for a fresh landing page"
+  expect: frontend-design
+- prompt: "talk to underperforming teammate"
+  expect: giving-difficult-feedback
+- prompt: "need words for a hard performance talk with staff"
+  expect: giving-difficult-feedback
+- prompt: "review my go code style"
+  expect: golang-patterns
+- prompt: "best go way to structure this worker service"
+  expect: golang-patterns
+- prompt: "split our graphql api across several teams"
+  expect: graphql-architect
+- prompt: "answer price objection"
+  expect: handling-sales-objections
+- prompt: "prospect says they want to wait until next year"
+  expect: handling-sales-objections
+- prompt: "make an exhibit list"
+  expect: indexing-case-documents
+- prompt: "number and index these case files for court"
+  expect: indexing-case-documents
+- prompt: "scan tool shows p0300 where do i start testing"
+  expect: interpreting-diagnostic-trouble-codes
+- prompt: "how much stock should each store carry before holidays"
+  expect: inventory-demand-planning
+- prompt: "pod keeps crashing help"
+  expect: kubernetes-specialist
+- prompt: "write deployment and network rules for our cluster"
+  expect: kubernetes-specialist
+- prompt: "compare two suppliers with my own weighted criteria"
+  expect: making-decisions-with-tradeoffs
+- prompt: "map out study days"
+  expect: making-exam-study-plans
+- prompt: "three exams in may and i work full time"
+  expect: making-exam-study-plans
+- prompt: "build a tool bridge"
+  expect: mcp-builder
+- prompt: "let the llm query our internal tickets"
+  expect: mcp-builder
+- prompt: "split up the big app"
+  expect: microservices-architect
+- prompt: "how should these services talk to each other?"
+  expect: microservices-architect
+- prompt: "ask for more money"
+  expect: negotiating-job-offers
+- prompt: "recruiter wants a number today what do i say"
+  expect: negotiating-job-offers
+- prompt: "add logs to checkout"
+  expect: observability-and-instrumentation
+- prompt: "users report failures but our logs show nothing"
+  expect: observability-and-instrumentation
+- prompt: "sketch my blog draft"
+  expect: outlining-articles
+- prompt: "i need a structure for a composting explainer"
+  expect: outlining-articles
+- prompt: "speed up this report"
+  expect: performance-optimization
+- prompt: "dashboard takes ten seconds to load fix it"
+  expect: performance-optimization
+- prompt: "too much on my plate"
+  expect: planning-a-realistic-week
+- prompt: "block out time with meetings and appointments"
+  expect: planning-a-realistic-week
+- prompt: "break this project into steps"
+  expect: planning-and-task-breakdown
+- prompt: "this spec feels huge where do we start"
+  expect: planning-and-task-breakdown
+- prompt: "which test fits my data"
+  expect: planning-data-analysis
+- prompt: "decide our stats method before we collect data"
+  expect: planning-data-analysis
+- prompt: "teach year five fractions tomorrow"
+  expect: planning-differentiated-lessons
+- prompt: "one science lesson for mixed ability groups"
+  expect: planning-differentiated-lessons
+- prompt: "socket is dead where do i test first"
+  expect: planning-electrical-troubleshooting
+- prompt: "test this new feature loosely"
+  expect: planning-exploratory-testing-sessions
+- prompt: "no test cases for this release help us explore"
+  expect: planning-exploratory-testing-sessions
+- prompt: "onboarding checklist for tomorrow"
+  expect: planning-new-hire-onboarding
+- prompt: "new person starts monday what do we prepare"
+  expect: planning-new-hire-onboarding
+- prompt: "questions for customer calls"
+  expect: planning-user-interviews
+- prompt: "draft a screener and non leading questions"
+  expect: planning-user-interviews
+- prompt: "explain this slow query"
+  expect: postgres-pro
+- prompt: "whats the best way to tune vacuum here"
+  expect: postgres-pro
+- prompt: "quiz me off my notes"
+  expect: practising-with-self-test-questions
+- prompt: "ask me hard recall questions from my slides"
+  expect: practising-with-self-test-questions
+- prompt: "prep for my first call"
+  expect: preparing-discovery-calls
+- prompt: "what should I ask a new prospect tomorrow"
+  expect: preparing-discovery-calls
+- prompt: "grill me before Friday's interview"
+  expect: preparing-for-interviews
+- prompt: "help me turn my past jobs into STAR answers"
+  expect: preparing-for-interviews
+- prompt: "parts list for kitchen rewire"
+  expect: preparing-material-takeoffs
+- prompt: "how much cable for the lighting job"
+  expect: preparing-material-takeoffs
+- prompt: "what's due at month end"
+  expect: preparing-month-end-close-checklists
+- prompt: "closing checklist with deadlines and who signs off"
+  expect: preparing-month-end-close-checklists
+- prompt: "agenda for Tuesday's catch up"
+  expect: preparing-one-on-one-meetings
+- prompt: "topics to raise with my new hire next week"
+  expect: preparing-one-on-one-meetings
+- prompt: "funding request for this scan"
+  expect: preparing-prior-authorisation-letters
+- prompt: "check what's missing before we send this referral"
+  expect: preparing-prior-authorisation-letters
+- prompt: "interview rubric for analysts"
+  expect: preparing-structured-interview-guides
+- prompt: "same interview questions and scoring rubric for every candidate"
+  expect: preparing-structured-interview-guides
+- prompt: "pitch my design decisions"
+  expect: presenting-design-rationale
+- prompt: "likely pushback in Thursday's design walkthrough"
+  expect: presenting-design-rationale
+- prompt: "trim the sprint list"
+  expect: prioritising-the-backlog
+- prompt: "how should we rank these ideas for next quarter"
+  expect: prioritising-the-backlog
+- prompt: "fix my async Python code"
+  expect: python-pro
+- prompt: "strict type checks and tests for my Python app"
+  expect: python-pro
+- prompt: "CAPA for a batch defect"
+  expect: quality-nonconformance
+- prompt: "5 why root cause for a failed batch"
+  expect: quality-nonconformance
+- prompt: "books don't match the bank"
+  expect: reconciling-bank-accounts
+- prompt: "find why the ledger and statement balances differ"
+  expect: reconciling-bank-accounts
+- prompt: "answer an angry online review"
+  expect: replying-to-negative-reviews
+- prompt: "public response to a nasty one star review"
+  expect: replying-to-negative-reviews
+- prompt: "newsletter from my article"
+  expect: repurposing-content-across-channels
+- prompt: "turn my podcast into a newsletter and thread"
+  expect: repurposing-content-across-channels
+- prompt: "reply to reviewer notes"
+  expect: responding-to-peer-review
+- prompt: "journal asked for revisions how do I answer"
+  expect: responding-to-peer-review
+- prompt: "eyeball this diff"
+  expect: reviewing-code-changes
+- prompt: "before I merge can you spot issues"
+  expect: reviewing-code-changes
+- prompt: "crit my poster"
+  expect: running-design-critiques
+- prompt: "give kind notes on this layout"
+  expect: running-design-critiques
+- prompt: "fix my rust lifetimes"
+  expect: rust-patterns
+- prompt: "rust borrowing keeps fighting me can you help"
+  expect: rust-patterns
+- prompt: "is this login safe"
+  expect: security-and-hardening
+- prompt: "look over our upload handler for weak spots"
+  expect: security-and-hardening
+- prompt: "boost search rankings"
+  expect: seo
+- prompt: "why is our site not showing up in search"
+  expect: seo
+- prompt: "push my branch up"
+  expect: shipping-a-pull-request
+- prompt: "commit these changes and open a pr"
+  expect: shipping-a-pull-request
+- prompt: "write me a skill"
+  expect: skill-creator
+- prompt: "tune our skill so it picks up more requests"
+  expect: skill-creator
+- prompt: "plan before coding"
+  expect: spec-driven-development
+- prompt: "spell out scope before we start building"
+  expect: spec-driven-development
+- prompt: "add a java endpoint"
+  expect: spring-boot-engineer
+- prompt: "wire up a new java web service for us"
+  expect: spring-boot-engineer
+- prompt: "can you make this slow join run faster"
+  expect: sql-pro
+- prompt: "organize my papers"
+  expect: structuring-literature-reviews
+- prompt: "sort my reading into clear topics"
+  expect: structuring-literature-reviews
+- prompt: "digest this transcript"
+  expect: summarising-deposition-transcripts
+- prompt: "list what the witness conceded with page numbers"
+  expect: summarising-deposition-transcripts
+- prompt: "shorten this memo"
+  expect: summarising-long-documents
+- prompt: "what got decided and who owes what here"
+  expect: summarising-long-documents
+- prompt: "hand off this ticket"
+  expect: summarising-tickets-for-escalation
+- prompt: "brief engineering on this bug without the long chat"
+  expect: summarising-tickets-for-escalation
+- prompt: "group these survey comments"
+  expect: synthesising-customer-feedback
+- prompt: "sort our support tickets into common problems"
+  expect: synthesising-customer-feedback
+- prompt: "sharpen my cv lines"
+  expect: tailoring-resume-bullets
+- prompt: "make my work history fit this job ad"
+  expect: tailoring-resume-bullets
+- prompt: "set up cloud infrastructure code"
+  expect: terraform-engineer
+- prompt: "move our state to a remote backend"
+  expect: terraform-engineer
+- prompt: "tests before the fix"
+  expect: test-driven-development
+- prompt: "fix this crash by adding a failing test"
+  expect: test-driven-development
+- prompt: "make these slides look polished"
+  expect: theme-factory
+- prompt: "give my report a consistent color scheme"
+  expect: theme-factory
+- prompt: "tighten up my typescript types"
+  expect: typescript-patterns
+- prompt: "review this module for strict typing issues"
+  expect: typescript-patterns
+- prompt: "explain recursion simply"
+  expect: understanding-difficult-concepts
+- prompt: "i still dont get how hashing works"
+  expect: understanding-difficult-concepts
+- prompt: "test the page locally"
+  expect: webapp-testing
+- prompt: "click through the signup flow and grab screenshots"
+  expect: webapp-testing
+- prompt: "ad headline ideas"
+  expect: writing-ad-copy-variants
+- prompt: "give me three search ad versions under limits"
+  expect: writing-ad-copy-variants
+- prompt: "write up this defect"
+  expect: writing-bug-reports
+- prompt: "make this messy bug note reproducible for devs"
+  expect: writing-bug-reports
+- prompt: "draft a short prospect email"
+  expect: writing-cold-outreach
+- prompt: "write a friendly first message with a follow up"
+  expect: writing-cold-outreach
+- prompt: "short note for this application"
+  expect: writing-cover-letters
+- prompt: "write a short application letter for this opening"
+  expect: writing-cover-letters
+- prompt: "scope this design job"
+  expect: writing-creative-briefs
+- prompt: "turn a vague client ask into deliverables"
+  expect: writing-creative-briefs
+- prompt: "draft our refund rules"
+  expect: writing-customer-policies
+- prompt: "write clear cancellation terms for my studio"
+  expect: writing-customer-policies
+- prompt: "write up a job quote"
+  expect: writing-customer-quotes
+- prompt: "put my prices and scope into a customer quote"
+  expect: writing-customer-quotes
+- prompt: "reception call routing guide"
+  expect: writing-front-desk-procedures
+- prompt: "write down check in steps for new patients"
+  expect: writing-front-desk-procedures
+- prompt: "explain this fix to customers"
+  expect: writing-help-centre-articles
+- prompt: "write a customer guide for this feature"
+  expect: writing-help-centre-articles
+- prompt: "no blame outage writeup"
+  expect: writing-incident-postmortems
+- prompt: "turn alerts and notes into a review"
+  expect: writing-incident-postmortems
+- prompt: "shorten this popup text"
+  expect: writing-interface-microcopy
+- prompt: "rewrite button text and error wording"
+  expect: writing-interface-microcopy
+- prompt: "advertise this open role"
+  expect: writing-job-descriptions
+- prompt: "list essential skills and pay range clearly"
+  expect: writing-job-descriptions
+- prompt: "safety brief for wiring job"
+  expect: writing-job-safety-briefings
+- prompt: "list hazards and controls before shift starts"
+  expect: writing-job-safety-briefings
+- prompt: "note home about homework"
+  expect: writing-parent-communications
+- prompt: "soften this email to a family"
+  expect: writing-parent-communications
+- prompt: "annual appraisal draft help"
+  expect: writing-performance-reviews
+- prompt: "write balanced feedback from my notes"
+  expect: writing-performance-reviews
+- prompt: "short spec for new idea"
+  expect: writing-product-requirements
+- prompt: "turn a stakeholder ask into clear goals"
+  expect: writing-product-requirements
+- prompt: "quick questions for science class"
+  expect: writing-quiz-questions
+- prompt: "build a short quiz with plausible wrong options"
+  expect: writing-quiz-questions
+- prompt: "write up this workshop job"
+  expect: writing-repair-orders
+- prompt: "turn mechanic shorthand into a clear record"
+  expect: writing-repair-orders
+- prompt: "fix this sheet formula"
+  expect: writing-spreadsheet-formulas
+- prompt: "formula to match transactions and flag duplicates"
+  expect: writing-spreadsheet-formulas
+- prompt: "staff steps for daily routine"
+  expect: writing-standard-operating-procedures
+- prompt: "write down how we take deliveries"
+  expect: writing-standard-operating-procedures
+- prompt: "compare two build approaches first"
+  expect: writing-technical-design-docs
+- prompt: "compare options and migration steps before coding"
+  expect: writing-technical-design-docs
+- prompt: "qa cases for this story"
+  expect: writing-test-cases-from-user-stories
+- prompt: "cover edge cases for this story"
+  expect: writing-test-cases-from-user-stories

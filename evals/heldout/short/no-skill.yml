@@ -1,0 +1,112 @@
+- prompt: "appreciate it that worked"
+  expect: none
+- prompt: "carry on please"
+  expect: none
+- prompt: "yeah go ahead with it"
+  expect: none
+- prompt: "that seems fine to me"
+  expect: none
+- prompt: "how much is 15 percent of 80"
+  expect: none
+- prompt: "what day was june 3 1998"
+  expect: none
+- prompt: "spell accommodation for me"
+  expect: none
+- prompt: "what's the weather like tomorrow"
+  expect: none
+- prompt: "morning how's your day going"
+  expect: none
+- prompt: "long time no chat"
+  expect: none
+- prompt: "make this shorter please"
+  expect: none
+- prompt: "fix the typo on line 3"
+  expect: none
+- prompt: "add a comma after hello"
+  expect: none
+- prompt: "can you check my grammar here"
+  expect: none
+- prompt: "where is the config file"
+  expect: none
+- prompt: "why is this loop not stopping"
+  expect: none
+- prompt: "rename this variable to something clearer"
+  expect: none
+- prompt: "how do i run this script"
+  expect: none
+- prompt: "convert 12 miles to kilometers"
+  expect: none
+- prompt: "is friday a holiday next week"
+  expect: none
+- prompt: "remind me what we decided earlier"
+  expect: none
+- prompt: "yep keep going"
+  expect: none
+- prompt: "sure go ahead"
+  expect: none
+- prompt: "nice one thank you"
+  expect: none
+- prompt: "perfect that's exactly it"
+  expect: none
+- prompt: "no not that one"
+  expect: none
+- prompt: "actually undo the last change"
+  expect: none
+- prompt: "try again with fewer words"
+  expect: none
+- prompt: "say it in plain english"
+  expect: none
+- prompt: "who wrote that book again"
+  expect: none
+- prompt: "how old is this movie"
+  expect: none
+- prompt: "any ideas for dinner tonight"
+  expect: none
+- prompt: "busy day today huh"
+  expect: none
+- prompt: "hope your week goes well"
+  expect: none
+- prompt: "cheers for the quick help"
+  expect: none
+- prompt: "got it"
+  expect: none
+- prompt: "cool"
+  expect: none
+- prompt: "okay sounds fine"
+  expect: none
+- prompt: "this line looks broken"
+  expect: none
+- prompt: "what does err mean here"
+  expect: none
+- prompt: "which file holds the settings"
+  expect: none
+- prompt: "is this a bug or expected"
+  expect: none
+- prompt: "how do i undo a commit"
+  expect: none
+- prompt: "clean up the spacing in this block"
+  expect: none
+- prompt: "sort these names alphabetically"
+  expect: none
+- prompt: "count the words in this paragraph"
+  expect: none
+- prompt: "what rhymes with orange"
+  expect: none
+- prompt: "give me a short joke"
+  expect: none
+- prompt: "how far is the moon"
+  expect: none
+- prompt: "does this need a semicolon"
+  expect: none
+- prompt: "why won't this button work"
+  expect: none
+- prompt: "just give me the answer"
+  expect: none
+- prompt: "can you make it sound friendlier"
+  expect: none
+- prompt: "what's the plan for today"
+  expect: none
+- prompt: "later thanks"
+  expect: none
+- prompt: "one more thing"
+  expect: none

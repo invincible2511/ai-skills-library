@@ -1,0 +1,874 @@
+- prompt: "spelled definitely or definately"
+  expect: none
+- prompt: "9 times 7"
+  expect: none
+- prompt: "translate hello to french"
+  expect: none
+- prompt: "miles to kilometers 50"
+  expect: none
+- prompt: "define resilience"
+  expect: none
+- prompt: "population of brazil"
+  expect: none
+- prompt: "days in february 2024"
+  expect: none
+- prompt: "celsius to fahrenheit 30"
+  expect: none
+- prompt: "year ww2 ended"
+  expect: none
+- prompt: "250 grams in pounds"
+  expect: none
+- prompt: "area of russia km2"
+  expect: none
+- prompt: "everest height meters"
+  expect: none
+- prompt: "spelling of necessary"
+  expect: none
+- prompt: "moon distance km"
+  expect: none
+- prompt: "invented the compass"
+  expect: none
+- prompt: "boiling point of water"
+  expect: none
+- prompt: "how much is 15 percent of 200"
+  expect: none
+- prompt: "translate good morning to spanish please"
+  expect: none
+- prompt: "what's the smallest country in europe"
+  expect: none
+- prompt: "convert 100 fahrenheit to celsius"
+  expect: none
+- prompt: "when was the first moon landing"
+  expect: none
+- prompt: "define the word ubiquitous please"
+  expect: none
+- prompt: "what is the population of japan"
+  expect: none
+- prompt: "how many seconds in an hour"
+  expect: none
+- prompt: "what's the capital city of egypt"
+  expect: none
+- prompt: "how do you spell accommodation"
+  expect: none
+- prompt: "biggest desert in the world"
+  expect: none
+- prompt: "convert 5 kilometers to miles"
+  expect: none
+- prompt: "when did world war 1 start"
+  expect: none
+- prompt: "meaning of the word serendipity"
+  expect: none
+- prompt: "what's the currency of switzerland"
+  expect: none
+- prompt: "liters to gallons conversion 10"
+  expect: none
+- prompt: "longest wall ever built where"
+  expect: none
+- prompt: "is it spelled embarrassed or embarrased"
+  expect: none
+- prompt: "what is the airspeed velocity of an unladen swallow"
+  expect: none
+- prompt: "how many countries are there in africa right now"
+  expect: none
+- prompt: "translate where is the nearest train station into german"
+  expect: none
+- prompt: "convert 200 pounds to kilograms and round the answer"
+  expect: none
+- prompt: "define a word that means impossible to understand clearly"
+  expect: none
+- prompt: "how long does it take light to reach earth"
+  expect: none
+- prompt: "what is the difference between weather and climate explain"
+  expect: none
+- prompt: "spell the word that means to make something larger"
+  expect: none
+- prompt: "which continent has the most natural lakes of all"
+  expect: none
+- prompt: "how many liters are in a us gallon exactly"
+  expect: none
+- prompt: "tell me the capital city of new zealand quickly"
+  expect: none
+- prompt: "what caused the library of alexandria to be destroyed"
+  expect: none
+- prompt: "convert 300 kelvin to celsius and explain the formula"
+  expect: none
+- prompt: "why do leaves change color in autumn please explain"
+  expect: none
+- prompt: "how far is it from the earth to the sun"
+  expect: none
+- prompt: "what is the oldest known civilization in human history"
+  expect: none
+- prompt: "spell correctly the word that people often misspell as occured"
+  expect: none
+- prompt: "how many hours does the earth take to spin"
+  expect: none
+- prompt: "what's the highest mountain peak located in south america"
+  expect: none
+- prompt: "is celery healthy"
+  expect: none
+- prompt: "flights or train"
+  expect: none
+- prompt: "why do i yawn"
+  expect: none
+- prompt: "fix a wobbly table"
+  expect: none
+- prompt: "best squash drills"
+  expect: none
+- prompt: "dog keeps digging"
+  expect: none
+- prompt: "subtitles or dubbing"
+  expect: none
+- prompt: "raining tomorrow here"
+  expect: none
+- prompt: "feeling oddly restless"
+  expect: none
+- prompt: "quick pasta ideas"
+  expect: none
+- prompt: "sore knees after running"
+  expect: none
+- prompt: "my plant looks sad"
+  expect: none
+- prompt: "funny joke about socks"
+  expect: none
+- prompt: "travel in autumn"
+  expect: none
+- prompt: "stretch for back"
+  expect: none
+- prompt: "wifi slow again"
+  expect: none
+- prompt: "home office ideas"
+  expect: none
+- prompt: "film night suggestions"
+  expect: none
+- prompt: "too tired to cook"
+  expect: none
+- prompt: "small talk starters"
+  expect: none
+- prompt: "what can i cook with three eggs"
+  expect: none
+- prompt: "why does my back hurt in mornings"
+  expect: none
+- prompt: "how do i stop my dog barking"
+  expect: none
+- prompt: "best way to pack a carry on"
+  expect: none
+- prompt: "suggest a feel good movie tonight"
+  expect: none
+- prompt: "how many hours should i sleep"
+  expect: none
+- prompt: "my sink is draining super slowly"
+  expect: none
+- prompt: "give me a joke about gardening"
+  expect: none
+- prompt: "how to train for a 10k"
+  expect: none
+- prompt: "is it bad to skip breakfast"
+  expect: none
+- prompt: "tips for sleeping on long flights"
+  expect: none
+- prompt: "how do i get rid of gnats"
+  expect: none
+- prompt: "what should i watch this weekend"
+  expect: none
+- prompt: "why do my plants keep dropping leaves"
+  expect: none
+- prompt: "easy lunch for a busy day"
+  expect: none
+- prompt: "how to fix a squeaky door"
+  expect: none
+- prompt: "feeling down lately what helps"
+  expect: none
+- prompt: "is cold water shower a good idea"
+  expect: none
+- prompt: "how do i hard boil eggs"
+  expect: none
+- prompt: "quiet hobbies for small apartments"
+  expect: none
+- prompt: "i want to cook something cheap and fast tonight"
+  expect: none
+- prompt: "my knee clicks when i squat does that matter"
+  expect: none
+- prompt: "what are some fun things to do on a rainy day off"
+  expect: none
+- prompt: "my cat stares at the wall for no reason should i worry"
+  expect: none
+- prompt: "tell me a joke that will make me laugh out loud"
+  expect: none
+- prompt: "i have a long layover what can i do there"
+  expect: none
+- prompt: "how do i keep my house smelling fresh without chemicals"
+  expect: none
+- prompt: "what is the healthiest cheap meal i can make at home"
+  expect: none
+- prompt: "i hate running but want to get fitter any ideas"
+  expect: none
+- prompt: "why does my bread always turn out dense and heavy"
+  expect: none
+- prompt: "feeling stressed after work how do i switch off quickly"
+  expect: none
+- prompt: "best way to clean a whole house in one morning"
+  expect: none
+- prompt: "is it worth buying a bike for short city trips"
+  expect: none
+- prompt: "my dog shakes a lot is that just nerves"
+  expect: none
+- prompt: "what movies should i pick for a family night in"
+  expect: none
+- prompt: "how much water do i really need to drink daily"
+  expect: none
+- prompt: "give me a few small talk questions for a work break"
+  expect: none
+- prompt: "i keep procrastinating on little chores how do i start"
+  expect: none
+- prompt: "why do my legs ache after walking all day"
+  expect: none
+- prompt: "can you suggest a simple stretch routine before bed"
+  expect: none
+- prompt: "thanks a lot"
+  expect: none
+- prompt: "go on"
+  expect: none
+- prompt: "hold on"
+  expect: none
+- prompt: "thats wrong"
+  expect: none
+- prompt: "shorter please"
+  expect: none
+- prompt: "undo that"
+  expect: none
+- prompt: "again please"
+  expect: none
+- prompt: "yes approved"
+  expect: none
+- prompt: "perfect thanks"
+  expect: none
+- prompt: "keep going"
+  expect: none
+- prompt: "too long"
+  expect: none
+- prompt: "rephrase it"
+  expect: none
+- prompt: "stop here"
+  expect: none
+- prompt: "fine by me"
+  expect: none
+- prompt: "not quite"
+  expect: none
+- prompt: "ok proceed"
+  expect: none
+- prompt: "change of mind"
+  expect: none
+- prompt: "skip it"
+  expect: none
+- prompt: "much better"
+  expect: none
+- prompt: "wait a sec"
+  expect: none
+- prompt: "thanks that was exactly right"
+  expect: none
+- prompt: "go on with the next part"
+  expect: none
+- prompt: "wait dont send it yet"
+  expect: none
+- prompt: "undo the last change please"
+  expect: none
+- prompt: "make it shorter than this"
+  expect: none
+- prompt: "actually i changed my mind"
+  expect: none
+- prompt: "correct the second paragraph now"
+  expect: none
+- prompt: "approve it and move on"
+  expect: none
+- prompt: "repeat the previous answer again"
+  expect: none
+- prompt: "can you keep it brief"
+  expect: none
+- prompt: "hold on let me think"
+  expect: none
+- prompt: "yes that works for me"
+  expect: none
+- prompt: "nope start over from scratch"
+  expect: none
+- prompt: "thats not what i meant"
+  expect: none
+- prompt: "skip the intro this time"
+  expect: none
+- prompt: "shorter and straight to the point"
+  expect: none
+- prompt: "thanks but i dont need it"
+  expect: none
+- prompt: "go slower im still reading"
+  expect: none
+- prompt: "wait no the other option"
+  expect: none
+- prompt: "undo everything after my question"
+  expect: none
+- prompt: "thanks that nailed it can you do the same for the second part"
+  expect: none
+- prompt: "go on but keep each step short and avoid repeating what you just said"
+  expect: none
+- prompt: "wait dont send anything yet i want to change one word first"
+  expect: none
+- prompt: "undo the last two edits and put the original wording back exactly"
+  expect: none
+- prompt: "make the whole thing half as long without losing the main point"
+  expect: none
+- prompt: "actually i changed my mind so drop the list and write one paragraph"
+  expect: none
+- prompt: "correct the numbers in the third block they dont match what i gave you"
+  expect: none
+- prompt: "approved go ahead but stop after the summary and wait for me"
+  expect: none
+- prompt: "repeat that last answer in plain words no jargon and no bullet points"
+  expect: none
+- prompt: "thanks for the quick reply now shorten it to two lines only"
+  expect: none
+- prompt: "hold on im reading the middle section can you pause right there"
+  expect: none
+- prompt: "yes that works but make the tone more casual and less formal"
+  expect: none
+- prompt: "nope start over and this time ask me the questions first"
+  expect: none
+- prompt: "thats not what i meant at all please ignore the previous version"
+  expect: none
+- prompt: "skip the background and jump straight to what i should do next"
+  expect: none
+- prompt: "much better now trim the last paragraph and keep the rest"
+  expect: none
+- prompt: "wait i typed the wrong thing the second option was the one"
+  expect: none
+- prompt: "undo the formatting change the plain text was easier to scan"
+  expect: none
+- prompt: "go on slowly im taking notes and need time between each point"
+  expect: none
+- prompt: "thanks anyway i figured it out myself so we can stop here"
+  expect: none
+- prompt: "rename this file"
+  expect: none
+- prompt: "open the terminal"
+  expect: none
+- prompt: "run the script"
+  expect: none
+- prompt: "git status please"
+  expect: none
+- prompt: "fix this line"
+  expect: none
+- prompt: "delete old folder"
+  expect: none
+- prompt: "show me logs"
+  expect: none
+- prompt: "install that package"
+  expect: none
+- prompt: "copy this directory"
+  expect: none
+- prompt: "which python version"
+  expect: none
+- prompt: "run tests now"
+  expect: none
+- prompt: "commit my changes"
+  expect: none
+- prompt: "find config file"
+  expect: none
+- prompt: "what is cwd"
+  expect: none
+- prompt: "make it executable"
+  expect: none
+- prompt: "undo last change"
+  expect: none
+- prompt: "rename this file to index.js"
+  expect: none
+- prompt: "why am i getting module not found"
+  expect: none
+- prompt: "run the build and tell me output"
+  expect: none
+- prompt: "where did my git changes go"
+  expect: none
+- prompt: "open that file in the editor"
+  expect: none
+- prompt: "fix this indentation and save it"
+  expect: none
+- prompt: "what does this regex actually match"
+  expect: none
+- prompt: "how do i roll back one commit"
+  expect: none
+- prompt: "check if the server is still running"
+  expect: none
+- prompt: "show me the last 20 lines"
+  expect: none
+- prompt: "which port is this app using"
+  expect: none
+- prompt: "delete the build folder please"
+  expect: none
+- prompt: "make this function async and retry"
+  expect: none
+- prompt: "explain this traceback line by line"
+  expect: none
+- prompt: "install dependencies from the lock file"
+  expect: none
+- prompt: "switch to the main branch now"
+  expect: none
+- prompt: "find where this variable gets set"
+  expect: none
+- prompt: "add one newline at end of file"
+  expect: none
+- prompt: "run lint and fix what it finds"
+  expect: none
+- prompt: "why is my test failing suddenly"
+  expect: none
+- prompt: "what does this line of code do exactly"
+  expect: none
+- prompt: "i pulled and now everything is broken help"
+  expect: none
+- prompt: "rename all these files from .txt to .md please"
+  expect: none
+- prompt: "can you open the config file and show me"
+  expect: none
+- prompt: "why do i keep getting permission denied when running"
+  expect: none
+- prompt: "run the tests and tell me which ones fail"
+  expect: none
+- prompt: "so where is the entry point for this application"
+  expect: none
+- prompt: "fix this one line bug and leave the rest"
+  expect: none
+- prompt: "my terminal says command not found what do i do"
+  expect: none
+- prompt: "check git status and stage only the changed files"
+  expect: none
+- prompt: "explain why this loop never ends i don't see it"
+  expect: none
+- prompt: "add a comment above this function and save the file"
+  expect: none
+- prompt: "can you find the file where this error is thrown"
+  expect: none
+- prompt: "the build failed again paste the first error you see"
+  expect: none
+- prompt: "run this command and show me the output verbatim please"
+  expect: none
+- prompt: "switch branches without losing my uncommitted work right now"
+  expect: none
+- prompt: "what changed in the last commit give me the diff"
+  expect: none
+- prompt: "install that missing dependency and run the app again"
+  expect: none
+- prompt: "why is this file showing up as modified i didn't touch it"
+  expect: none
+- prompt: "open the readme and jump to the setup section quickly"
+  expect: none
+- prompt: "what is"
+  expect: none
+- prompt: "how many"
+  expect: none
+- prompt: "where is"
+  expect: none
+- prompt: "define"
+  expect: none
+- prompt: "translate"
+  expect: none
+- prompt: "correct"
+  expect: none
+- prompt: "who"
+  expect: none
+- prompt: "what year"
+  expect: none
+- prompt: "which country"
+  expect: none
+- prompt: "what time"
+  expect: none
+- prompt: "how far"
+  expect: none
+- prompt: "what color"
+  expect: none
+- prompt: "why"
+  expect: none
+- prompt: "is it"
+  expect: none
+- prompt: "can you"
+  expect: none
+- prompt: "do you"
+  expect: none
+- prompt: "please"
+  expect: none
+- prompt: "thank"
+  expect: none
+- prompt: "sorry"
+  expect: none
+- prompt: "excuse"
+  expect: none
+- prompt: "hello"
+  expect: none
+- prompt: "good"
+  expect: none
+- prompt: "bad"
+  expect: none
+- prompt: "now"
+  expect: none
+- prompt: "then"
+  expect: none
+- prompt: "here"
+  expect: none
+- prompt: "there"
+  expect: none
+- prompt: "yes"
+  expect: none
+- prompt: "no"
+  expect: none
+- prompt: "maybe"
+  expect: none
+- prompt: "always"
+  expect: none
+- prompt: "never"
+  expect: none
+- prompt: "sometimes"
+  expect: none
+- prompt: "often"
+  expect: none
+- prompt: "rarely"
+  expect: none
+- prompt: "usually"
+  expect: none
+- prompt: "mostly"
+  expect: none
+- prompt: "actually"
+  expect: none
+- prompt: "literally"
+  expect: none
+- prompt: "figuratively"
+  expect: none
+- prompt: "seriously"
+  expect: none
+- prompt: "kidding"
+  expect: none
+- prompt: "joking"
+  expect: none
+- prompt: "honestly"
+  expect: none
+- prompt: "frankly"
+  expect: none
+- prompt: "bluntly"
+  expect: none
+- prompt: "directly"
+  expect: none
+- prompt: "simply"
+  expect: none
+- prompt: "just"
+  expect: none
+- prompt: "really"
+  expect: none
+- prompt: "truly"
+  expect: none
+- prompt: "coffee now"
+  expect: none
+- prompt: "hot tea"
+  expect: none
+- prompt: "quick breakfast"
+  expect: none
+- prompt: "lunch ideas"
+  expect: none
+- prompt: "dinner tonight"
+  expect: none
+- prompt: "easy recipe"
+  expect: none
+- prompt: "what cook"
+  expect: none
+- prompt: "fast meal"
+  expect: none
+- prompt: "food now"
+  expect: none
+- prompt: "hungry help"
+  expect: none
+- prompt: "pack bags"
+  expect: none
+- prompt: "go somewhere"
+  expect: none
+- prompt: "trip soon"
+  expect: none
+- prompt: "weekend plan"
+  expect: none
+- prompt: "travel tips"
+  expect: none
+- prompt: "where to go"
+  expect: none
+- prompt: "vacation idea"
+  expect: none
+- prompt: "flight booking"
+  expect: none
+- prompt: "road trip"
+  expect: none
+- prompt: "map help"
+  expect: none
+- prompt: "hotel tip"
+  expect: none
+- prompt: "travel light"
+  expect: none
+- prompt: "passport renew"
+  expect: none
+- prompt: "exercise help"
+  expect: none
+- prompt: "gym routine"
+  expect: none
+- prompt: "quick workout"
+  expect: none
+- prompt: "running plan"
+  expect: none
+- prompt: "yoga moves"
+  expect: none
+- prompt: "home workout"
+  expect: none
+- prompt: "fitness tip"
+  expect: none
+- prompt: "do exercise"
+  expect: none
+- prompt: "stretch now"
+  expect: none
+- prompt: "cardio plan"
+  expect: none
+- prompt: "muscle sore"
+  expect: none
+- prompt: "gym bag"
+  expect: none
+- prompt: "pet food"
+  expect: none
+- prompt: "dog walk"
+  expect: none
+- prompt: "cat feed"
+  expect: none
+- prompt: "pet play"
+  expect: none
+- prompt: "vet visit"
+  expect: none
+- prompt: "pet hair"
+  expect: none
+- prompt: "pet name"
+  expect: none
+- prompt: "dog park"
+  expect: none
+- prompt: "cat toy"
+  expect: none
+- prompt: "pet care"
+  expect: none
+- prompt: "animal help"
+  expect: none
+- prompt: "movie fun"
+  expect: none
+- prompt: "watch film"
+  expect: none
+- prompt: "new release"
+  expect: none
+- prompt: "movie night"
+  expect: none
+- prompt: "film genre"
+  expect: none
+- prompt: "streaming help"
+  expect: none
+- prompt: "movie rating"
+  expect: none
+- prompt: "watch list"
+  expect: none
+- prompt: "film quote"
+  expect: none
+- prompt: "actor name"
+  expect: none
+- prompt: "ending spoil"
+  expect: none
+- prompt: "weather now"
+  expect: none
+- prompt: "rain today"
+  expect: none
+- prompt: "sun outside"
+  expect: none
+- prompt: "cold outside"
+  expect: none
+- prompt: "nice day"
+  expect: none
+- prompt: "outside today"
+  expect: none
+- prompt: "forecast info"
+  expect: none
+- prompt: "weather app"
+  expect: none
+- prompt: "umbrella needed"
+  expect: none
+- prompt: "windy day"
+  expect: none
+- prompt: "snow forecast"
+  expect: none
+- prompt: "storm coming"
+  expect: none
+- prompt: "clean home"
+  expect: none
+- prompt: "house work"
+  expect: none
+- prompt: "fix thing"
+  expect: none
+- prompt: "repair help"
+  expect: none
+- prompt: "organize now"
+  expect: none
+- prompt: "closet clean"
+  expect: none
+- prompt: "dusting task"
+  expect: none
+- prompt: "home fix"
+  expect: none
+- prompt: "tool needed"
+  expect: none
+- prompt: "DIY project"
+  expect: none
+- prompt: "room clean"
+  expect: none
+- prompt: "movie jokes"
+  expect: none
+- prompt: "tell joke"
+  expect: none
+- prompt: "funny story"
+  expect: none
+- prompt: "laugh now"
+  expect: none
+- prompt: "haha joke"
+  expect: none
+- prompt: "comedy show"
+  expect: none
+- prompt: "joke time"
+  expect: none
+- prompt: "pun please"
+  expect: none
+- prompt: "humor help"
+  expect: none
+- prompt: "joke idea"
+  expect: none
+- prompt: "lol joke"
+  expect: none
+- prompt: "feeling ok"
+  expect: none
+- prompt: "how are you"
+  expect: none
+- prompt: "not good"
+  expect: none
+- prompt: "feeling bad"
+  expect: none
+- prompt: "today mood"
+  expect: none
+- prompt: "emotional help"
+  expect: none
+- prompt: "stress relief"
+  expect: none
+- prompt: "anxiety tip"
+  expect: none
+- prompt: "sad today"
+  expect: none
+- prompt: "happy moment"
+  expect: none
+- prompt: "tired feeling"
+  expect: none
+- prompt: "sure thing"
+  expect: none
+- prompt: "thank you"
+  expect: none
+- prompt: "go ahead"
+  expect: none
+- prompt: "wait here"
+  expect: none
+- prompt: "yeah right"
+  expect: none
+- prompt: "correct that"
+  expect: none
+- prompt: "actually no"
+  expect: none
+- prompt: "undo that please"
+  expect: none
+- prompt: "hold on there"
+  expect: none
+- prompt: "forget it now"
+  expect: none
+- prompt: "not that again"
+  expect: none
+- prompt: "keep it coming"
+  expect: none
+- prompt: "next please go"
+  expect: none
+- prompt: "let's start now"
+  expect: none
+- prompt: "thanks for the help"
+  expect: none
+- prompt: "please continue the story"
+  expect: none
+- prompt: "actually I think so"
+  expect: none
+- prompt: "sorry I didn't mean"
+  expect: none
+- prompt: "sounds good keep it going"
+  expect: none
+- prompt: "thank you for the help"
+  expect: none
+- prompt: "can you say that again please"
+  expect: none
+- prompt: "make it a bit shorter please"
+  expect: none
+- prompt: "sorry I made a mistake"
+  expect: none
+- prompt: "I appreciate the details thanks"
+  expect: none
+- prompt: "wait a moment before proceeding"
+  expect: none
+- prompt: "could you rephrase that gently"
+  expect: none
+- prompt: "let's shift to a new topic"
+  expect: none
+- prompt: "I'd like a shorter version"
+  expect: none
+- prompt: "hold on I need to check"
+  expect: none
+- prompt: "forget the previous request entirely"
+  expect: none
+- prompt: "actually on second thought now"
+  expect: none
+- prompt: "can you repeat that last part"
+  expect: none
+- prompt: "please summarize the key points briefly"
+  expect: none
+- prompt: "I'd like more detail please"
+  expect: none
+- prompt: "thanks but make it concise"
+  expect: none
+- prompt: "I appreciate the detailed explanation but could you summarize the main points briefly for me"
+  expect: none
+- prompt: "sorry I made an error in the previous answer please correct the last section"
+  expect: none
+- prompt: "can you please repeat that last sentence word for word so I understand"
+  expect: none
+- prompt: "actually on second thought I'd like to change the direction of the conversation"
+  expect: none
+- prompt: "could you rephrase that in simpler terms for someone new to the topic"
+  expect: none
+- prompt: "please keep going I'm interested in hearing the rest of the story"
+  expect: none
+- prompt: "make the response shorter while keeping all essential information intact"
+  expect: none
+- prompt: "undo the last change and revert to the prior version please"
+  expect: none
+- prompt: "hold on for a moment while I check something quickly"
+  expect: none
+- prompt: "forget the previous request and start fresh with a new approach"
+  expect: none
+- prompt: "I'd like a concise summary of the key takeaways without extra details"
+  expect: none
+- prompt: "thanks for the help but could you be more brief in future replies"
+  expect: none
+- prompt: "actually I changed my mind please ignore my earlier question"
+  expect: none
+- prompt: "can you repeat the main point and then elaborate a bit more"
+  expect: none
+- prompt: "please avoid jargon and use plain language for clarity"
+  expect: none
+- prompt: "I appreciate the effort but could you condense the answer into two sentences"
+  expect: none
+- prompt: "wait a moment while I locate the relevant part of the discussion"
+  expect: none
+- prompt: "sorry for the confusion let's restart the explanation from the beginning"
+  expect: none
+- prompt: "please provide an example to illustrate the concept better"
+  expect: none
+- prompt: "thanks I think I understand now feel free to move on to the next topic"
+  expect: none

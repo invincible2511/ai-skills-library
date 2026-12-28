@@ -4,6 +4,10 @@ Notable changes to this library. The format follows [Keep a Changelog](https://k
 
 ## [Unreleased]
 
+### Added
+
+- Short, everyday requests in `evals/dev/short/` (233 that need a skill, 292 that need none) and `evals/heldout/short/` (230 and 493), about two per skill. The two sets were written by different models, from the skill descriptions alone; requests too close to an existing one were dropped. The validator checks them like the longer sets.
+
 ## [0.5.0] - 2026-12-26
 
 ### Added

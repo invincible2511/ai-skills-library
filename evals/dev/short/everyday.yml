@@ -1,0 +1,470 @@
+- prompt: "capital of peru"
+  expect: none
+- prompt: "17 times 23"
+  expect: none
+- prompt: "km to miles"
+  expect: none
+- prompt: "spell definitely"
+  expect: none
+- prompt: "define osmosis"
+  expect: none
+- prompt: "largest ocean"
+  expect: none
+- prompt: "when rome fell"
+  expect: none
+- prompt: "boil water temp"
+  expect: none
+- prompt: "translate hello spanish"
+  expect: none
+- prompt: "twelve squared"
+  expect: none
+- prompt: "longest river africa"
+  expect: none
+- prompt: "half of 86"
+  expect: none
+- prompt: "pounds to kilograms"
+  expect: none
+- prompt: "meaning of lucid"
+  expect: none
+- prompt: "who built pyramids"
+  expect: none
+- prompt: "age of moon"
+  expect: none
+- prompt: "accommodation spelling"
+  expect: none
+- prompt: "summer solstice date"
+  expect: none
+- prompt: "celsius to fahrenheit"
+  expect: none
+- prompt: "plural of cactus"
+  expect: none
+- prompt: "convert 5 miles into kilometers"
+  expect: none
+- prompt: "how do you say goodbye in japanese"
+  expect: none
+- prompt: "explain photosynthesis in simple everyday terms"
+  expect: none
+- prompt: "three hours equals how many minutes exactly"
+  expect: none
+- prompt: "which country has the most islands"
+  expect: none
+- prompt: "why is the sky blue during day"
+  expect: none
+- prompt: "translate good morning into italian"
+  expect: none
+- prompt: "15 percent of 240 equals what"
+  expect: none
+- prompt: "name the smallest prime number"
+  expect: none
+- prompt: "definition of the word serendipity"
+  expect: none
+- prompt: "how many bones in adult human body"
+  expect: none
+- prompt: "ocean between africa and australia"
+  expect: none
+- prompt: "32 fahrenheit to celsius please"
+  expect: none
+- prompt: "who invented the printing press"
+  expect: none
+- prompt: "what do bees make in their hives"
+  expect: none
+- prompt: "sunlight takes how long to reach earth"
+  expect: none
+- prompt: "tallest mountain in europe is called"
+  expect: none
+- prompt: "can you tell me how many days are in a leap year"
+  expect: none
+- prompt: "difference between a crocodile and an alligator is what"
+  expect: none
+- prompt: "square meters in one hectare of land equals what"
+  expect: none
+- prompt: "translate the phrase i will call you tomorrow into spanish"
+  expect: none
+- prompt: "main cause of world war one was what exactly"
+  expect: none
+- prompt: "spell the word rhythm and tell me what it means"
+  expect: none
+- prompt: "a standard marathon race covers how many miles exactly"
+  expect: none
+- prompt: "which continent is the sahara desert located on"
+  expect: none
+- prompt: "if i have 48 apples and give away 19 how many remain"
+  expect: none
+- prompt: "name the longest river running through south america please"
+  expect: none
+- prompt: "define the term renewable energy in one simple sentence"
+  expect: none
+- prompt: "how many countries belong to the european union today"
+  expect: none
+- prompt: "plants absorb what gas from the air each day"
+  expect: none
+- prompt: "convert 100 kilometers per hour into miles per hour"
+  expect: none
+- prompt: "chemical symbol used for ordinary table salt is what"
+  expect: none
+- prompt: "roughly how old is the oldest known tree still alive"
+  expect: none
+- prompt: "closest planet to the sun in our solar system is which"
+  expect: none
+- prompt: "the french word bonjour means what in english exactly"
+  expect: none
+- prompt: "count the letters in the english alphabet for me"
+  expect: none
+- prompt: "pasta again tonight"
+  expect: none
+- prompt: "quick soup idea"
+  expect: none
+- prompt: "how long boil eggs"
+  expect: none
+- prompt: "why do cats purr"
+  expect: none
+- prompt: "best stretch for back"
+  expect: none
+- prompt: "is coffee dehydrating"
+  expect: none
+- prompt: "my dog won't eat"
+  expect: none
+- prompt: "fix squeaky door"
+  expect: none
+- prompt: "funny movie tonight"
+  expect: none
+- prompt: "flight delayed again"
+  expect: none
+- prompt: "cheap dinner recipe"
+  expect: none
+- prompt: "can fish feel pain"
+  expect: none
+- prompt: "what causes hiccups"
+  expect: none
+- prompt: "sunscreen for kids"
+  expect: none
+- prompt: "ten minute workout"
+  expect: none
+- prompt: "plant leaves yellowing"
+  expect: none
+- prompt: "sandwich without bread"
+  expect: none
+- prompt: "should I nap"
+  expect: none
+- prompt: "rain all weekend"
+  expect: none
+- prompt: "tell me a joke"
+  expect: none
+- prompt: "what's a quick breakfast idea"
+  expect: none
+- prompt: "give me a simple pasta sauce recipe"
+  expect: none
+- prompt: "does bread go stale faster in fridge"
+  expect: none
+- prompt: "help me plan a weekend trip"
+  expect: none
+- prompt: "reheat rice safe or not"
+  expect: none
+- prompt: "daily water how much is enough"
+  expect: none
+- prompt: "cat keeps scratching the sofa"
+  expect: none
+- prompt: "find a funny movie for tonight"
+  expect: none
+- prompt: "dogs and grapes safe or not"
+  expect: none
+- prompt: "need a short home workout"
+  expect: none
+- prompt: "any tips for cheap travel"
+  expect: none
+- prompt: "suggest a rainy day craft idea"
+  expect: none
+- prompt: "sleeping badly what can help"
+  expect: none
+- prompt: "remind me of a happy fact"
+  expect: none
+- prompt: "procrastinating again any quick fix"
+  expect: none
+- prompt: "tomato leaves curling what now"
+  expect: none
+- prompt: "dinner from pantry what works"
+  expect: none
+- prompt: "coffee tastes bitter what changed"
+  expect: none
+- prompt: "sitting all day back hurts"
+  expect: none
+- prompt: "kittens sleeping a lot normal"
+  expect: none
+- prompt: "sourdough starter smells like nail polish remover is that normal"
+  expect: none
+- prompt: "planning a road trip with two kids what snacks should we pack"
+  expect: none
+- prompt: "knee hurts after running should I rest or stretch"
+  expect: none
+- prompt: "basil keeps wilting on the windowsill what am I doing wrong"
+  expect: none
+- prompt: "nervous before a job interview how do I calm down"
+  expect: none
+- prompt: "dog barks at every delivery truck can I train him to stop"
+  expect: none
+- prompt: "feeling sleepy after a big lunch is that normal"
+  expect: none
+- prompt: "healthy dinner for one that takes under twenty minutes"
+  expect: none
+- prompt: "weekend in a new city with a tight budget any advice"
+  expect: none
+- prompt: "cats and cooked chicken without seasoning is that safe"
+  expect: none
+- prompt: "red wine stain on a white shirt how do I remove it"
+  expect: none
+- prompt: "feel good movie that makes you laugh and cry a little"
+  expect: none
+- prompt: "headaches after staring at my phone all day should I worry"
+  expect: none
+- prompt: "leggy tomato seedlings should I bury the stems deeper"
+  expect: none
+- prompt: "leftovers in the fridge how many days are they safe"
+  expect: none
+- prompt: "friend having a rough week what can I say to help"
+  expect: none
+- prompt: "corny joke about pirates or food anyone got one"
+  expect: none
+- prompt: "indoor workout with no equipment that takes ten minutes max"
+  expect: none
+- prompt: "pet follows me to the bathroom every morning why"
+  expect: none
+- prompt: "overthinking a small mistake I made at work how to stop"
+  expect: none
+- prompt: "thanks that works"
+  expect: none
+- prompt: "no the other one"
+  expect: none
+- prompt: "keep going please"
+  expect: none
+- prompt: "actually never mind"
+  expect: none
+- prompt: "say that again"
+  expect: none
+- prompt: "make it shorter"
+  expect: none
+- prompt: "undo that change"
+  expect: none
+- prompt: "hang on a minute"
+  expect: none
+- prompt: "looks good send it"
+  expect: none
+- prompt: "perfect thank you"
+  expect: none
+- prompt: "swap the dates"
+  expect: none
+- prompt: "continue from there"
+  expect: none
+- prompt: "scratch that last line"
+  expect: none
+- prompt: "repeat the last bit"
+  expect: none
+- prompt: "cut the intro"
+  expect: none
+- prompt: "put it back"
+  expect: none
+- prompt: "hold on stop"
+  expect: none
+- prompt: "ok do that"
+  expect: none
+- prompt: "try the second option"
+  expect: none
+- prompt: "yes that draft is fine"
+  expect: none
+- prompt: "thanks for fixing the heading"
+  expect: none
+- prompt: "actually move the meeting to thursday"
+  expect: none
+- prompt: "go ahead and book the room"
+  expect: none
+- prompt: "on second thought keep the first version"
+  expect: none
+- prompt: "could you repeat the budget part"
+  expect: none
+- prompt: "just give me the short version"
+  expect: none
+- prompt: "please undo the last edit"
+  expect: none
+- prompt: "pause for now until i check"
+  expect: none
+- prompt: "that works for me thanks"
+  expect: none
+- prompt: "no i meant the blue one"
+  expect: none
+- prompt: "keep the outline but shorten the notes"
+  expect: none
+- prompt: "lets change the date to friday"
+  expect: none
+- prompt: "run that by me again"
+  expect: none
+- prompt: "trim the final paragraph a little"
+  expect: none
+- prompt: "revert the intro to yesterday"
+  expect: none
+- prompt: "wait before you send anything"
+  expect: none
+- prompt: "fine go with the cheaper plan"
+  expect: none
+- prompt: "sorry i meant next tuesday not monday"
+  expect: none
+- prompt: "carry on from the third step"
+  expect: none
+- prompt: "actually could you make the whole email sound less formal"
+  expect: none
+- prompt: "before you go on can you explain that last point again"
+  expect: none
+- prompt: "instead of the long report just send me the main numbers"
+  expect: none
+- prompt: "that covers it but please keep the last paragraph as it was"
+  expect: none
+- prompt: "hold on i want to check the dates before we book the flight"
+  expect: none
+- prompt: "go back to the version with the plain heading and no colors"
+  expect: none
+- prompt: "no i said the invoice should go to the other address not this one"
+  expect: none
+- prompt: "repeat the part about the warranty because i missed what you said"
+  expect: none
+- prompt: "keep the steps but cut the explanation down to two short sentences"
+  expect: none
+- prompt: "wait dont send that yet i need to add one more item"
+  expect: none
+- prompt: "put the old schedule back i liked it better than the new one"
+  expect: none
+- prompt: "forget the new opening and keep the original start instead"
+  expect: none
+- prompt: "could you say the budget total again but slower this time please"
+  expect: none
+- prompt: "fine order the supplies but leave out the expensive paper"
+  expect: none
+- prompt: "make the workout plan easier for this week and drop the long run"
+  expect: none
+- prompt: "thanks for the update now please shorten the summary at the top"
+  expect: none
+- prompt: "changed my mind use the cheaper hotel and move the dates"
+  expect: none
+- prompt: "just undo the last two changes and leave the title alone"
+  expect: none
+- prompt: "you can keep the draft short but add back the closing line i removed"
+  expect: none
+- prompt: "sorry i meant the afternoon slot not the morning one for the interview"
+  expect: none
+- prompt: "git status"
+  expect: none
+- prompt: "open index.html"
+  expect: none
+- prompt: "run the tests"
+  expect: none
+- prompt: "why this error"
+  expect: none
+- prompt: "where is main.py"
+  expect: none
+- prompt: "fix the typo"
+  expect: none
+- prompt: "delete that comment"
+  expect: none
+- prompt: "what is this"
+  expect: none
+- prompt: "show git diff"
+  expect: none
+- prompt: "print the path"
+  expect: none
+- prompt: "find config.json"
+  expect: none
+- prompt: "install this package"
+  expect: none
+- prompt: "stop the server"
+  expect: none
+- prompt: "check the port"
+  expect: none
+- prompt: "move it here"
+  expect: none
+- prompt: "is it running"
+  expect: none
+- prompt: "read this file"
+  expect: none
+- prompt: "list the files"
+  expect: none
+- prompt: "save and exit"
+  expect: none
+- prompt: "rename the folder"
+  expect: none
+- prompt: "what does this line actually do"
+  expect: none
+- prompt: "git status shows a weird branch"
+  expect: none
+- prompt: "rename every file in this folder"
+  expect: none
+- prompt: "open the config file next to it"
+  expect: none
+- prompt: "why does pytest fail on import"
+  expect: none
+- prompt: "find where that variable is used"
+  expect: none
+- prompt: "change the port to 3000"
+  expect: none
+- prompt: "add a missing newline here"
+  expect: none
+- prompt: "run just this one test file"
+  expect: none
+- prompt: "show me the last ten commits"
+  expect: none
+- prompt: "which file defines this class"
+  expect: none
+- prompt: "copy that path for me"
+  expect: none
+- prompt: "explain the error in plain words"
+  expect: none
+- prompt: "check whether this builds cleanly"
+  expect: none
+- prompt: "remove the unused import at top"
+  expect: none
+- prompt: "make this function return early"
+  expect: none
+- prompt: "diff the two config files"
+  expect: none
+- prompt: "where did this file come from"
+  expect: none
+- prompt: "something's off with this regex"
+  expect: none
+- prompt: "try running it without flags"
+  expect: none
+- prompt: "could you rename this file and update the imports that point to it"
+  expect: none
+- prompt: "git says my branch is behind what should i do next"
+  expect: none
+- prompt: "why does this line throw a type error when i run it"
+  expect: none
+- prompt: "open the project folder and tell me what the entry point is"
+  expect: none
+- prompt: "show me the difference between these two files before i change anything"
+  expect: none
+- prompt: "where is the settings file that this script reads at startup"
+  expect: none
+- prompt: "this test passes alone but fails in the full suite why"
+  expect: none
+- prompt: "start the dev server and tell me which port it picked"
+  expect: none
+- prompt: "what does this loop do to the list on each pass"
+  expect: none
+- prompt: "please remove the debug prints but keep the logic the same"
+  expect: none
+- prompt: "find the function that builds this url and show its callers"
+  expect: none
+- prompt: "my terminal says permission denied when i try to run the script"
+  expect: none
+- prompt: "add a short comment above this block explaining the edge case"
+  expect: none
+- prompt: "any idea why this command prints nothing when i expected rows"
+  expect: none
+- prompt: "the build fails only on the second run what changed between them"
+  expect: none
+- prompt: "list every place where this old name is still referenced"
+  expect: none
+- prompt: "make a one line change so this returns zero instead of one"
+  expect: none
+- prompt: "which file in this folder was modified most recently and when"
+  expect: none
+- prompt: "explain what happens when this request hits the handler twice"
+  expect: none
+- prompt: "editor says this file is unsaved how do i keep my edits"
+  expect: none

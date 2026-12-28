@@ -1,0 +1,114 @@
+- prompt: "appreciate the help"
+  expect: none
+- prompt: "sounds good to me"
+  expect: none
+- prompt: "please continue"
+  expect: none
+- prompt: "yes go ahead"
+  expect: none
+- prompt: "that works fine"
+  expect: none
+- prompt: "what time is it"
+  expect: none
+- prompt: "how much is this"
+  expect: none
+- prompt: "where is the station"
+  expect: none
+- prompt: "how tall is that mountain"
+  expect: none
+- prompt: "shorten this paragraph"
+  expect: none
+- prompt: "make it more polite"
+  expect: none
+- prompt: "fix the spelling"
+  expect: none
+- prompt: "remove the last line"
+  expect: none
+- prompt: "what does this mean"
+  expect: none
+- prompt: "is this safe to eat"
+  expect: none
+- prompt: "can you check this file"
+  expect: none
+- prompt: "what error is shown"
+  expect: none
+- prompt: "rename this function"
+  expect: none
+- prompt: "add a logout button"
+  expect: none
+- prompt: "why does this fail"
+  expect: none
+- prompt: "find the typo"
+  expect: none
+- prompt: "change color to blue"
+  expect: none
+- prompt: "make the text bigger"
+  expect: none
+- prompt: "what is a prime number"
+  expect: none
+- prompt: "explain it simply"
+  expect: none
+- prompt: "give me an example"
+  expect: none
+- prompt: "any plans tonight"
+  expect: none
+- prompt: "how was your weekend"
+  expect: none
+- prompt: "nice weather today"
+  expect: none
+- prompt: "that makes sense"
+  expect: none
+- prompt: "no problem at all"
+  expect: none
+- prompt: "sorry i missed that"
+  expect: none
+- prompt: "got it thank you"
+  expect: none
+- prompt: "please repeat that"
+  expect: none
+- prompt: "can you speak slower"
+  expect: none
+- prompt: "what should i eat"
+  expect: none
+- prompt: "how do i relax"
+  expect: none
+- prompt: "is coffee bad for me"
+  expect: none
+- prompt: "how long should i wait"
+  expect: none
+- prompt: "what is the weather"
+  expect: none
+- prompt: "turn this into a list"
+  expect: none
+- prompt: "write a short reply"
+  expect: none
+- prompt: "summarize this email"
+  expect: none
+- prompt: "cut the extra words"
+  expect: none
+- prompt: "join these two lines"
+  expect: none
+- prompt: "delete the old comment"
+  expect: none
+- prompt: "sort by date"
+  expect: none
+- prompt: "show only the errors"
+  expect: none
+- prompt: "what changed yesterday"
+  expect: none
+- prompt: "is this up to date"
+  expect: none
+- prompt: "check for missing values"
+  expect: none
+- prompt: "round to two decimals"
+  expect: none
+- prompt: "convert this to json"
+  expect: none
+- prompt: "save it as pdf"
+  expect: none
+- prompt: "open the settings page"
+  expect: none
+- prompt: "what does this button do"
+  expect: none
+- prompt: "can you make it shorter"
+  expect: none
