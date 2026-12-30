@@ -1,0 +1,36 @@
+- prompt: "tidy this messy export"
+  expect: cleaning-messy-data
+- prompt: "clean up duplicate rows"
+  expect: cleaning-messy-data
+- prompt: "compare these two printer quotes"
+  expect: comparing-supplier-quotes
+- prompt: "which cleaning bid is cheaper"
+  expect: comparing-supplier-quotes
+- prompt: "define active customer for our team"
+  expect: defining-business-metrics
+- prompt: "what counts as a conversion"
+  expect: defining-business-metrics
+- prompt: "why did sign ups drop"
+  expect: investigating-metric-changes
+- prompt: "check this week's sales dip"
+  expect: investigating-metric-changes
+- prompt: "tidy up our shared drive"
+  expect: organising-shared-files
+- prompt: "sort out messy folders"
+  expect: organising-shared-files
+- prompt: "plan my work trip to Oslo"
+  expect: planning-business-travel
+- prompt: "book flights for two meetings"
+  expect: planning-business-travel
+- prompt: "explain these numbers to my boss"
+  expect: presenting-data-findings
+- prompt: "which chart fits this table"
+  expect: presenting-data-findings
+- prompt: "how reliable should our API be"
+  expect: setting-service-level-objectives
+- prompt: "set uptime goals for our service"
+  expect: setting-service-level-objectives
+- prompt: "turn notes into meeting minutes"
+  expect: writing-meeting-minutes
+- prompt: "write up today's committee notes"
+  expect: writing-meeting-minutes

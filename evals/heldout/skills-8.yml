@@ -1,0 +1,90 @@
+- prompt: "Our member list has mixed date formats and blank cells, sort it out"
+  expect: cleaning-messy-data
+- prompt: "Sales export from last quarter has odd entries, get it ready before reporting"
+  expect: cleaning-messy-data
+- prompt: "I work at a small clinic in Nairobi and our patient register came out of an old system with names spelled three ways, appointment dates in different formats, blank phone numbers and a few rows dated in the future. Before I use it for anything, I want the problems listed and a written record of every fix we make."
+  expect: cleaning-messy-data
+- prompt: "The warehouse team in Rotterdam exported stock counts every Friday into one sheet. Now there are repeated item codes, negative quantities, supplier names shortened inconsistently and totals that do not match the printed summary. I need a clear plan to put it right and a change log I can show my manager."
+  expect: cleaning-messy-data
+- prompt: "A procurement officer in Cape Town handed me a supplier spreadsheet with two rows for most invoices, blank tax codes, amounts entered as text and delivery dates that sometimes come before the order date. I want to know what is wrong, how each issue will be handled and what changed from the original file."
+  expect: cleaning-messy-data
+- prompt: "Three firms bid for our office supplies, tell me which is really cheapest"
+  expect: comparing-supplier-quotes
+- prompt: "We have two packaging offers with different delivery terms, put them side by side"
+  expect: comparing-supplier-quotes
+- prompt: "I manage a small dental practice in Dublin and received three quotes for replacing the waiting room flooring. One price excludes removal of the old carpet, another includes skirting and a warranty, and the cheapest lists a shorter payment window. I need everything compared on the same basis plus the questions to ask before I recommend one to the partners."
+  expect: comparing-supplier-quotes
+- prompt: "Our school in Leeds asked four companies for annual window cleaning. The written prices arrived as emails, documents and a handwritten note, with different visit frequencies and some suspiciously low totals. Can you line up the true costs, flag what is missing and give me a short note for the bursar to approve?"
+  expect: comparing-supplier-quotes
+- prompt: "The facilities team at a call centre in Manila got prices from several cargo firms to move desks and monitors to a new floor. Each bid bundles packing, insurance and after hours access differently, and two omit the stair carry. I want a fair comparison and a recommendation I can attach to the purchase request."
+  expect: comparing-supplier-quotes
+- prompt: "Two dashboards show different churn numbers, agree on one official meaning"
+  expect: defining-business-metrics
+- prompt: "Our sales and finance teams argue over monthly revenue, settle the rules"
+  expect: defining-business-metrics
+- prompt: "At a tutoring company in Melbourne the marketing team and the operations team report wildly different figures for active students. One counts anyone who logged in during the month, the other only paid bookings. I need a single written definition covering the formula, inclusions, exclusions, time window, data source, owner and any limits."
+  expect: defining-business-metrics
+- prompt: "A food delivery firm in Bogota wants to put customer retention on its weekly dashboard, but nobody can say whether a refund cancels an order or which day the week starts on. Please write the metric definition so every manager counts the same way, including what is left out and who maintains it."
+  expect: defining-business-metrics
+- prompt: "Our community radio station in Accra reports listener reach to sponsors, yet the presenter, the office manager and the treasurer each use a different calculation. I want one clear set of counting rules with the exact formula, where the numbers come from, who owns them, and the cases where the figure is not reliable."
+  expect: defining-business-metrics
+- prompt: "Website traffic jumped on Tuesday, can you work out what caused it"
+  expect: investigating-metric-changes
+- prompt: "Conversion fell by a third last month, please dig into the data first"
+  expect: investigating-metric-changes
+- prompt: "Our online shop in Tallinn had a sudden fall in completed orders last Thursday, down almost a quarter from the week before. I have the raw export but no idea whether it was the payment page, a courier strike or something about one region. Start with the numbers, split them by segment and day, and tell me which explanation holds up."
+  expect: investigating-metric-changes
+- prompt: "At a language school in Seoul, new enrolments were steady for months and then jumped in early June. The admissions team has theories about a campaign, a visa rule change and a new referral deal. Please check the figures first, break the rise down by course and channel, and test what actually explains it."
+  expect: investigating-metric-changes
+- prompt: "The operations lead at a courier firm in Lagos noticed delivery costs per parcel climbed sharply in the last fortnight while volumes stayed flat. Fuel prices, a new depot and weekend overtime are all suspected. I need an explanation backed by evidence that rules out the weak theories and shows where the increase came from."
+  expect: investigating-metric-changes
+- prompt: "We need one naming rule for every file in the office drive"
+  expect: organising-shared-files
+- prompt: "Too many copies of the same contract, how do we clean this up"
+  expect: organising-shared-files
+- prompt: "An architecture studio in Bristol has years of project folders on a network drive, with names like final_v2_revised and three copies of most drawings. Staff keep opening the wrong draft. I want a folder layout, a simple naming rule and a plan for old versions and duplicates without losing anything."
+  expect: organising-shared-files
+- prompt: "Our small charity in Winnipeg keeps grant proposals, photos and receipts in one giant cloud space that nobody trusts anymore. Volunteers save things wherever they like and every committee member has their own copy. Please design a structure people will actually follow, plus a tidy up plan in stages."
+  expect: organising-shared-files
+- prompt: "The admin team at a regional clinic in Queensland is moving from an old server to a new shared workspace next month. There are duplicate policies, directories named after former staff and several versions of the same forms. I need a proposed tree of folders, a file naming rule and a clean up sequence before the migration."
+  expect: organising-shared-files
+- prompt: "I have client meetings in Lyon on Wednesday and Thursday, sort the trains and hotels"
+  expect: planning-business-travel
+- prompt: "Arrange a three day work trip within our company travel budget"
+  expect: planning-business-travel
+- prompt: "I am an assistant in Toronto arranging a manager's trip to Vienna from the 12th to the 16th of next month. She has a conference on the 13th, a supplier visit on the 15th and a strict rule about economy fares and hotel caps. I need an itinerary, a comparison of route options and a checklist of bookings and documents."
+  expect: planning-business-travel
+- prompt: "Our project engineer in Aberdeen has to attend a site review in Hamburg on a Tuesday morning and then visit a plant in Rotterdam the next afternoon. He would rather take trains than fly, and the ticket policy requires advance approval. Please compare the options and build a realistic schedule with hotel choices and what he must book first."
+  expect: planning-business-travel
+- prompt: "A researcher in Kigali must fly to Nairobi for two days of interviews, with the first appointment at nine in the morning and an evening flight home on day two. Our travel policy caps hotel costs and requires a signed approval form before booking. Put together the itinerary, option comparison and booking checklist."
+  expect: planning-business-travel
+- prompt: "Turn these survey results into three key takeaways for clients"
+  expect: presenting-data-findings
+- prompt: "I need a short honest summary of this quarter's figures"
+  expect: presenting-data-findings
+- prompt: "I run the analytics desk at a regional supermarket chain in Porto and have a table of basket sizes by store for the last six months. The board is not technical and tends to latch onto the biggest number in the room. I need a plain summary with the main message first, a sensible chart choice, a note on what the data cannot tell us and a clear next step."
+  expect: presenting-data-findings
+- prompt: "A researcher in Jakarta finished a survey of small shop owners and sent me the cross tabs and a messy chart deck. Our donors will read a two page brief, not the raw tables. Please pull out the main finding, recommend one visual, be honest about the sample limits and say what we should do next."
+  expect: presenting-data-findings
+- prompt: "The finance analyst at a telecom firm in Prague has query results showing repair visits rose in three districts while call centre complaints stayed flat. She must give a five minute briefing to operations managers who dislike statistics. Help her lead with the bottom line, pick the clearest visual, flag the uncertainty and propose one concrete follow up."
+  expect: presenting-data-findings
+- prompt: "Too many alerts fire, decide what actually matters"
+  expect: setting-service-level-objectives
+- prompt: "We need an error budget before the next release"
+  expect: setting-service-level-objectives
+- prompt: "A product team in Helsinki runs a booking platform that has been noisy on call for months, with page alerts for tiny blips and no agreement on what counts as a bad user experience. They want to decide how much reliability to promise customers and when to freeze feature work. Define indicators, goals, a time window and a spending policy."
+  expect: setting-service-level-objectives
+- prompt: "Our engineering group in Denver is arguing about whether to spend the next sprint on reliability or new features. The checkout service has no written target, latency is measured in three different ways and nobody knows how many failed requests are tolerable. Please propose sensible objectives, an error budget and a rule for what happens when it runs out."
+  expect: setting-service-level-objectives
+- prompt: "At a logistics startup in Singapore the operations team wants a clear promise for order tracking page availability and load time, measured over a rolling month. Support keeps escalating single user complaints while engineering wants room to ship. I need user visible indicators, realistic targets and a policy for spending the error budget."
+  expect: setting-service-level-objectives
+- prompt: "Send round what was agreed and who owns each action at work"
+  expect: writing-meeting-minutes
+- prompt: "Clean up my scribbled board notes into a formal record"
+  expect: writing-meeting-minutes
+- prompt: "I scribbled pages at a parish council meeting in Galway last night and need to circulate them by Friday. There were three votes, a decision on the hall roof, two volunteers who said they would call the supplier, and one item deferred until the next session. Please list the resolutions, owners and due dates."
+  expect: writing-meeting-minutes
+- prompt: "A secretary at a housing cooperative in Utrecht has pages of jottings from the annual general meeting, including stray remarks and people talking over each other. The committee wants a formal record of the resolutions passed, who is responsible for each follow up, when it is due and which matters were deferred."
+  expect: writing-meeting-minutes
+- prompt: "Our volunteer fire brigade in rural Minnesota held a monthly committee session with a treasurer's report, a vote on new jackets and three jobs handed out before adjournment. I was asked to produce the official record for the binder, listing those present, what was carried, the assigned tasks and due dates, plus the items still unresolved."
+  expect: writing-meeting-minutes
