@@ -1,0 +1,630 @@
+- prompt: "how many bones are in the adult human body"
+  expect: none
+- prompt: "why is the sky blue during the day but red at sunset"
+  expect: none
+- prompt: "what is the tallest mountain in africa"
+  expect: none
+- prompt: "how long does sunlight take to reach the earth"
+  expect: none
+- prompt: "which country has the most time zones"
+  expect: none
+- prompt: "why do onions make people cry when chopped"
+  expect: none
+- prompt: "how many players are on a football team on the pitch at once"
+  expect: none
+- prompt: "what is the difference between a test match and a one day cricket game"
+  expect: none
+- prompt: "why does bread rise when you bake it"
+  expect: none
+- prompt: "what does a national budget deficit actually mean"
+  expect: none
+- prompt: "what's the origin of the word plan"
+  expect: none
+- prompt: "how many words fit on a typical printed page"
+  expect: none
+- prompt: "why do plants grow towards the light"
+  expect: none
+- prompt: "which is the largest desert in the world by area"
+  expect: none
+- prompt: "what year did the first moon landing happen"
+  expect: none
+- prompt: "how many continents are there depending on the model used"
+  expect: none
+- prompt: "why does salt make water boil slightly differently"
+  expect: none
+- prompt: "what's the story behind the name of the river thames"
+  expect: none
+- prompt: "which sport uses a shuttlecock"
+  expect: none
+- prompt: "how is a sample size used in a medical trial"
+  expect: none
+- prompt: "what was the main purpose of the silk road"
+  expect: none
+- prompt: "how deep is the mariana trench roughly"
+  expect: none
+- prompt: "why do cats purr when they're happy or stressed"
+  expect: none
+- prompt: "what is the capital of new zealand"
+  expect: none
+- prompt: "how long is a marathon in kilometres"
+  expect: none
+- prompt: "what did the word data originally refer to"
+  expect: none
+- prompt: "why is the dead sea so salty"
+  expect: none
+- prompt: "how many hearts does an octopus have"
+  expect: none
+- prompt: "what was the treaty of westphalia known for"
+  expect: none
+- prompt: "how did roman roads get built so straight"
+  expect: none
+- prompt: "what is the plot of the tortoise and the hare"
+  expect: none
+- prompt: "why do some football teams wear different coloured shirts for away games"
+  expect: none
+- prompt: "how many teeth do adult humans usually have"
+  expect: none
+- prompt: "why does ice float on top of water"
+  expect: none
+- prompt: "what is the longest river in europe"
+  expect: none
+- prompt: "how many strings does a standard violin have"
+  expect: none
+- prompt: "which vitamin does the body make from sunlight"
+  expect: none
+- prompt: "why do leaves change colour in autumn"
+  expect: none
+- prompt: "what is the national dish of japan"
+  expect: none
+- prompt: "how does a lighthouse keep its light visible at sea"
+  expect: none
+- prompt: "what causes the tides to rise and fall"
+  expect: none
+- prompt: "how many keys are on a standard piano"
+  expect: none
+- prompt: "why do we have leap years"
+  expect: none
+- prompt: "what is the smallest country in the world"
+  expect: none
+- prompt: "how were the pyramids of giza built, roughly"
+  expect: none
+- prompt: "what was an agora used for in ancient athens"
+  expect: none
+- prompt: "why is olive oil used so much in mediterranean cooking"
+  expect: none
+- prompt: "how many sides does a dodecahedron have"
+  expect: none
+- prompt: "what is the difference between a crocodile and an alligator"
+  expect: none
+- prompt: "why do pine trees keep their needles in winter"
+  expect: none
+- prompt: "how hot does the surface of venus get"
+  expect: none
+- prompt: "what's the origin of the word team"
+  expect: none
+- prompt: "which metal is liquid at room temperature"
+  expect: none
+- prompt: "what foods did the aztecs grow that we still eat"
+  expect: none
+- prompt: "how many squares are on a chess board"
+  expect: none
+- prompt: "why do planets orbit the sun in the same direction"
+  expect: none
+- prompt: "why is cheese made by curdling milk"
+  expect: none
+- prompt: "which country has won the most football world cup titles"
+  expect: none
+- prompt: "how many yards are in a mile"
+  expect: none
+- prompt: "what is the boiling point of water at sea level in fahrenheit"
+  expect: none
+- prompt: "why do bananas turn brown after a few days"
+  expect: none
+- prompt: "which book was first printed with movable type in europe"
+  expect: none
+- prompt: "where does the word budget come from"
+  expect: none
+- prompt: "which bird can fly backwards"
+  expect: none
+- prompt: "how many moons does mars have"
+  expect: none
+- prompt: "what is the main language spoken in brazil"
+  expect: none
+- prompt: "why are flamingos pink"
+  expect: none
+- prompt: "how long does a cotton t-shirt take to decompose"
+  expect: none
+- prompt: "what happened in the great fire of london in 1666"
+  expect: none
+- prompt: "what is the most spoken native language in the world"
+  expect: none
+- prompt: "no, use the second one and leave the title alone"
+  expect: none
+- prompt: "why did you change that paragraph?"
+  expect: none
+- prompt: "ok that's fine, keep the same tone"
+  expect: none
+- prompt: "can you go back to the first version please"
+  expect: none
+- prompt: "thanks, that's much clearer now"
+  expect: none
+- prompt: "hmm, it still feels a bit long to me"
+  expect: none
+- prompt: "no the other colour, the darker blue"
+  expect: none
+- prompt: "that works, but move the example above the list"
+  expect: none
+- prompt: "why did you drop the last sentence"
+  expect: none
+- prompt: "yes do the same for the other two items"
+  expect: none
+- prompt: "no not like that, keep my original wording"
+  expect: none
+- prompt: "ok and what about the footer, is it still there"
+  expect: none
+- prompt: "sorry I meant the second paragraph, not the first"
+  expect: none
+- prompt: "can you undo the last change only"
+  expect: none
+- prompt: "good catch, that was a typo on my side"
+  expect: none
+- prompt: "right, so which option do you recommend then"
+  expect: none
+- prompt: "keep the heading but make it shorter"
+  expect: none
+- prompt: "that's wrong, the meeting is on thursday not friday"
+  expect: none
+- prompt: "oh I see, so the first one was better after all"
+  expect: none
+- prompt: "fine by me, go with that one"
+  expect: none
+- prompt: "wait, did you keep the numbers from before"
+  expect: none
+- prompt: "hm, maybe put the summary at the end instead"
+  expect: none
+- prompt: "yes that's the one, thanks for sticking with it"
+  expect: none
+- prompt: "no need to change the intro, it's fine as it is"
+  expect: none
+- prompt: "can you list the differences between the two again"
+  expect: none
+- prompt: "why is the second bullet missing now"
+  expect: none
+- prompt: "ok but what if the customer asks about refunds"
+  expect: none
+- prompt: "no, the budget figure should stay as it was"
+  expect: none
+- prompt: "thanks, and does the table still line up with the headings"
+  expect: none
+- prompt: "go back to what you said earlier about the timeline"
+  expect: none
+- prompt: "that's not what I asked, I meant the older draft"
+  expect: none
+- prompt: "right, so the story should end on a hopeful note then"
+  expect: none
+- prompt: "i prefer the shorter one tbh"
+  expect: none
+- prompt: "ok and same thing for the page about returns"
+  expect: none
+- prompt: "actually scrap that idea, we'll try something else"
+  expect: none
+- prompt: "yeah go on, what would you change next"
+  expect: none
+- prompt: "why did you say it was twelve earlier"
+  expect: none
+- prompt: "cool, can you explain the second point a bit more"
+  expect: none
+- prompt: "that's helpful, what came before this part"
+  expect: none
+- prompt: "sorry, I was looking at the wrong tab"
+  expect: none
+- prompt: "perfect, leave everything else exactly as it is"
+  expect: none
+- prompt: "did you keep my name spelled the way I wrote it"
+  expect: none
+- prompt: "ok so which of these is the least risky"
+  expect: none
+- prompt: "no wait, go back to the earlier figure"
+  expect: none
+- prompt: "why does the last line repeat the first one"
+  expect: none
+- prompt: "fine, but reword the second sentence slightly"
+  expect: none
+- prompt: "what did you mean by the usual rules there"
+  expect: none
+- prompt: "thanks, can you check the earlier answer for mistakes"
+  expect: none
+- prompt: "yes, and also the one about the plan for next week"
+  expect: none
+- prompt: "hang on, which version did you send me yesterday"
+  expect: none
+- prompt: "nope, too formal for this group of friends"
+  expect: none
+- prompt: "right, that clears it up, carry on from there"
+  expect: none
+- prompt: "i think the first option is still better"
+  expect: none
+- prompt: "why did the tone change halfway through"
+  expect: none
+- prompt: "ok so the team agreed on the second approach then"
+  expect: none
+- prompt: "good, now just the last paragraph needs a look"
+  expect: none
+- prompt: "no, don't add anything new, just fix the spelling"
+  expect: none
+- prompt: "what was the reason you picked that example"
+  expect: none
+- prompt: "makes sense, I'll take the shorter version"
+  expect: none
+- prompt: "rename this variable to something more readable"
+  expect: none
+- prompt: "run it again and show me the last lines"
+  expect: none
+- prompt: "which port is it running on now"
+  expect: none
+- prompt: "can you undo that last commit but keep the changes"
+  expect: none
+- prompt: "show me the diff for just that file"
+  expect: none
+- prompt: "add a blank line between those two functions"
+  expect: none
+- prompt: "is the cache cleared after restarting the server"
+  expect: none
+- prompt: "move that import to the top of the file"
+  expect: none
+- prompt: "what does this error line actually mean"
+  expect: none
+- prompt: "run the tests just for the login module"
+  expect: none
+- prompt: "can you make that function return early when the list is empty"
+  expect: none
+- prompt: "how do I stop the process that's holding port 8080"
+  expect: none
+- prompt: "list the files that changed since yesterday"
+  expect: none
+- prompt: "did the migration finish or did it stop halfway"
+  expect: none
+- prompt: "rerun it with verbose output turned on"
+  expect: none
+- prompt: "what's the current branch name"
+  expect: none
+- prompt: "delete the temporary folder we made earlier"
+  expect: none
+- prompt: "is the env file being loaded in this part"
+  expect: none
+- prompt: "can you print the value before the loop starts"
+  expect: none
+- prompt: "why does the terminal say permission denied here"
+  expect: none
+- prompt: "make the log message say warning instead of error"
+  expect: none
+- prompt: "where did we put the config file again"
+  expect: none
+- prompt: "comment out the debug print for now"
+  expect: none
+- prompt: "check whether the folder is empty before copying"
+  expect: none
+- prompt: "re-run the lint step and tell me the count"
+  expect: none
+- prompt: "what's the size of the output file now"
+  expect: none
+- prompt: "can you change the timeout from ten to thirty seconds"
+  expect: none
+- prompt: "show me the last twenty lines of the log"
+  expect: none
+- prompt: "did the upload go through or is it still pending"
+  expect: none
+- prompt: "swap the two columns in the csv output"
+  expect: none
+- prompt: "is there a difference between these two flags"
+  expect: none
+- prompt: "change the default port back to the old one"
+  expect: none
+- prompt: "add a space after each comma in the output"
+  expect: none
+- prompt: "what does the exit code of the last command mean"
+  expect: none
+- prompt: "can you restart the worker and watch the output"
+  expect: none
+- prompt: "where is the list of allowed hosts defined"
+  expect: none
+- prompt: "make this loop stop after five items"
+  expect: none
+- prompt: "was the cron job run at midnight last night"
+  expect: none
+- prompt: "revert the change to the readme and keep the rest"
+  expect: none
+- prompt: "why is the variable empty when the function runs"
+  expect: none
+- prompt: "run the formatter on just the changed files"
+  expect: none
+- prompt: "what's the quickest way to check the disk space here"
+  expect: none
+- prompt: "split this long function into two smaller ones"
+  expect: none
+- prompt: "tell me which package version is installed now"
+  expect: none
+- prompt: "is this script safe to run twice in a row"
+  expect: none
+- prompt: "can you add a short check at the start of main"
+  expect: none
+- prompt: "the output has duplicates, why is that happening"
+  expect: none
+- prompt: "what's the name of the branch we merged last"
+  expect: none
+- prompt: "move the helper into its own file"
+  expect: none
+- prompt: "does the server need a restart after that change"
+  expect: none
+- prompt: "give me the newest file in that folder"
+  expect: none
+- prompt: "set the log level to debug just for this run"
+  expect: none
+- prompt: "why does the path have backslashes in it"
+  expect: none
+- prompt: "is the database connection closed after this call"
+  expect: none
+- prompt: "shorten the variable names in this block a little"
+  expect: none
+- prompt: "show me what's staged, don't commit anything yet"
+  expect: none
+- prompt: "what does the last line of the output tell us"
+  expect: none
+- prompt: "convert 20 kilometres into miles please"
+  expect: none
+- prompt: "what day of the week is the fourteenth of february next year"
+  expect: none
+- prompt: "how many cups are in a litre roughly"
+  expect: none
+- prompt: "pick a name for our new grey cat"
+  expect: none
+- prompt: "how many minutes is one and a half hours"
+  expect: none
+- prompt: "what time is it in tokyo if it's noon in london"
+  expect: none
+- prompt: "set the wording of this reminder to say bins on tuesday"
+  expect: none
+- prompt: "how many grams in eight ounces"
+  expect: none
+- prompt: "suggest a name for a small herb garden in the back yard"
+  expect: none
+- prompt: "what's a good time to water tomatoes in summer"
+  expect: none
+- prompt: "how many days are left until the end of march"
+  expect: none
+- prompt: "turn 250 grams into ounces"
+  expect: none
+- prompt: "what's a quick way to remember how many days are in february"
+  expect: none
+- prompt: "make a shopping list out of these groceries"
+  expect: none
+- prompt: "round 17.46 to the nearest whole number"
+  expect: none
+- prompt: "how many seconds are in a day"
+  expect: none
+- prompt: "pick a colour for the kitchen that goes with white cabinets"
+  expect: none
+- prompt: "what's the square root of 144"
+  expect: none
+- prompt: "how long to boil an egg for a soft yolk"
+  expect: none
+- prompt: "what should I call the new plant on my windowsill"
+  expect: none
+- prompt: "is it going to rain tomorrow in dublin"
+  expect: none
+- prompt: "convert 5 pounds into kilograms"
+  expect: none
+- prompt: "what's a good number of minutes to stretch each morning"
+  expect: none
+- prompt: "how many tablespoons are in a quarter cup"
+  expect: none
+- prompt: "what day was the first of january in 2000"
+  expect: none
+- prompt: "pick a title for my holiday photos folder"
+  expect: none
+- prompt: "how many inches are in 2 metres"
+  expect: none
+- prompt: "say good morning in three different ways"
+  expect: none
+- prompt: "what's a nice name for a bakery run from my kitchen"
+  expect: none
+- prompt: "how wide is a standard double bed in centimetres"
+  expect: none
+- prompt: "what time should I leave to reach the station by nine"
+  expect: none
+- prompt: "how many ml in a pint in the uk"
+  expect: none
+- prompt: "set this message to say see you at six"
+  expect: none
+- prompt: "give me a quick word for happy that isn't glad"
+  expect: none
+- prompt: "how many weeks are in a year exactly"
+  expect: none
+- prompt: "pick a cool nickname for my old bicycle"
+  expect: none
+- prompt: "what's 15 percent of 240"
+  expect: none
+- prompt: "how long does a bottle of milk last once opened"
+  expect: none
+- prompt: "what should I name the spreadsheet with our holiday expenses"
+  expect: none
+- prompt: "I think mondays are the worst day of the week"
+  expect: none
+- prompt: "honestly I'd rather read a book than watch the film"
+  expect: none
+- prompt: "long day, I'm just winding down now"
+  expect: none
+- prompt: "my cat knocked a mug off the table again this morning"
+  expect: none
+- prompt: "I love the smell of rain on hot pavement"
+  expect: none
+- prompt: "do you ever get bored of answering the same questions"
+  expect: none
+- prompt: "I can never decide between tea and coffee in the afternoon"
+  expect: none
+- prompt: "the weather here has been strange all week"
+  expect: none
+- prompt: "I'm thinking of going for a long walk later"
+  expect: none
+- prompt: "I quite like cold winter mornings actually"
+  expect: none
+- prompt: "that was a really fun conversation, thanks"
+  expect: none
+- prompt: "my neighbours have started a loud band in the garage"
+  expect: none
+- prompt: "I reckon pineapple on pizza is perfectly fine"
+  expect: none
+- prompt: "I'm so tired I could sleep standing up"
+  expect: none
+- prompt: "what's your favourite season, if you have one"
+  expect: none
+- prompt: "I finally finished knitting that scarf after two years"
+  expect: none
+- prompt: "i think jazz is underrated tbh"
+  expect: none
+- prompt: "I'm slightly nervous about my dentist appointment tomorrow"
+  expect: none
+- prompt: "going to make pancakes for breakfast, wish me luck"
+  expect: none
+- prompt: "the bus was late again, typical"
+  expect: none
+- prompt: "I miss the sea since moving inland"
+  expect: none
+- prompt: "hope you're having a good day"
+  expect: none
+- prompt: "I think the best part of summer is the long evenings"
+  expect: none
+- prompt: "my plants are looking much happier since I moved them by the window"
+  expect: none
+- prompt: "do you think cats or dogs are better company"
+  expect: none
+- prompt: "I've been trying to drink more water lately"
+  expect: none
+- prompt: "honestly the cinema is my favourite place to be on a rainy day"
+  expect: none
+- prompt: "been a while since I went camping, I'm missing it"
+  expect: none
+- prompt: "I can't believe it's already december"
+  expect: none
+- prompt: "nice to chat with you again"
+  expect: none
+- prompt: "I'm a bit of a night owl, I get my best ideas after ten"
+  expect: none
+- prompt: "the kids drew a huge dinosaur for school today"
+  expect: none
+- prompt: "I'd love to visit iceland one day"
+  expect: none
+- prompt: "my favourite colour changes every few months"
+  expect: none
+- prompt: "ugh I stubbed my toe on the bed frame again"
+  expect: none
+- prompt: "I think I'm going to start gardening next spring"
+  expect: none
+- prompt: "big fan of old black and white films"
+  expect: none
+- prompt: "I'm curious whether owls can really turn their heads all the way round"
+  expect: none
+- prompt: "I found a lovely old cafe with the best scones yesterday"
+  expect: none
+- prompt: "I like it when the house is quiet on a sunday morning"
+  expect: none
+- prompt: "should our app post to several networks at once"
+  expect: none
+- prompt: "is it worth making a phone app for this"
+  expect: none
+- prompt: "do people actually read long posts on social networks"
+  expect: none
+- prompt: "what's the best time of day to share a post with followers"
+  expect: none
+- prompt: "would a dark mode setting be popular in an app like ours"
+  expect: none
+- prompt: "is a browser extension easier to get users for than a website"
+  expect: none
+- prompt: "should the login button be at the top or the bottom of the screen"
+  expect: none
+- prompt: "how many characters should a post have on a microblog"
+  expect: none
+- prompt: "do you think push notifications annoy most people"
+  expect: none
+- prompt: "is it better to have one app or a separate app for each platform"
+  expect: none
+- prompt: "would an onboarding screen help new users understand the app"
+  expect: none
+- prompt: "is free to use with ads a sensible model for a small app"
+  expect: none
+- prompt: "what's the usual drop off rate for apps after the first day"
+  expect: none
+- prompt: "should we show a counter for likes on a post"
+  expect: none
+- prompt: "is a hashtag still useful on social networks these days"
+  expect: none
+- prompt: "do most people use a browser on their phone or an app"
+  expect: none
+- prompt: "would a bigger button help older users on the settings screen"
+  expect: none
+- prompt: "is it okay to store drafts locally on a phone"
+  expect: none
+- prompt: "how often do people check a messaging app in a typical day"
+  expect: none
+- prompt: "should the share button sit next to the title or below it"
+  expect: none
+- prompt: "is a community forum a better fit than a group chat"
+  expect: none
+- prompt: "what's the point of a splash screen these days"
+  expect: none
+- prompt: "do people trust a verified tick on an account"
+  expect: none
+- prompt: "should we allow scheduled posts in the app"
+  expect: none
+- prompt: "is it worth having a desktop app as well as the browser version"
+  expect: none
+- prompt: "what would be a good name for an app that schedules posts"
+  expect: none
+- prompt: "do people like a sidebar menu on a small screen"
+  expect: none
+- prompt: "is it true that short videos get more shares"
+  expect: none
+- prompt: "would a tutorial pop up put people off the app"
+  expect: none
+- prompt: "should our app support a few languages at launch"
+  expect: none
+- prompt: "is there a limit to how many accounts one person can link"
+  expect: none
+- prompt: "what's the main reason people uninstall an app quickly"
+  expect: none
+- prompt: "do people prefer a swipe gesture or a tap on phones"
+  expect: none
+- prompt: "is a tab bar better than a hamburger menu for navigation"
+  expect: none
+- prompt: "should the notification badge show a number or just a dot"
+  expect: none
+- prompt: "would people pay for an ad free version of a browser"
+  expect: none
+- prompt: "is it better to launch on one network first and then add more"
+  expect: none
+- prompt: "do emojis in a post make it look less professional"
+  expect: none
+- prompt: "how many people use a web browser at work nowadays"
+  expect: none
+- prompt: "should the app ask for location on first launch"
+  expect: none
+- prompt: "is a loading spinner or a progress bar better for uploads"
+  expect: none
+- prompt: "do people read the terms before clicking accept on an app"
+  expect: none
+- prompt: "would a pinned post at the top of a profile help engagement"
+  expect: none
+- prompt: "what is the typical size of a phone screen these days"
+  expect: none
+- prompt: "is it wise to show a preview of the post before it goes live"
+  expect: none
+- prompt: "do you think a voice note feature would suit a chat app"
+  expect: none
+- prompt: "should the settings menu be grouped by topic or alphabetical"
+  expect: none
+- prompt: "would a shortcut for copying a link be useful in a browser"
+  expect: none
+- prompt: "is it okay for a social app to show a fixed feed by default"
+  expect: none
+- prompt: "should a warning pop up before deleting a post"
+  expect: none
