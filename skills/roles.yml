@@ -100,3 +100,13 @@
   title: HR and recruiting
   audience: HR and recruiting teams
   intro: Fair job descriptions, structured interview guides, onboarding plans and policy answers drawn only from your own policies.
+
+- id: office-administrator
+  title: Office administrator
+  audience: office administrators
+  intro: Meeting minutes, work trips, tidy shared drives and supplier quotes compared on the same basis.
+
+- id: data-analyst
+  title: Data analyst
+  audience: data analysts
+  intro: Cleaning messy data, agreeing what a metric means, finding out why a number moved and explaining the results.

@@ -1,0 +1,21 @@
+skill: writing-meeting-minutes
+should_trigger:
+  - "Turn these rough notes into minutes"
+  - "Write up what we agreed in today's meeting"
+  - "We need minutes with actions and owners"
+  - "Tidy this meeting transcript into clear notes"
+  - "Record decisions and action items from the board"
+  - "Send round the actions after the staff meeting"
+  - "I took scrappy notes during our committee meeting and need them turned into proper minutes with decisions, action items, owners and due dates."
+  - "Here is the transcript of a call with the finance team. Please pull out what was agreed, who is doing what by when, and any open points."
+  - "Our board meeting ran for two hours and the recording is messy. Can you write clear minutes covering the decisions, action items and points left unresolved?"
+  - "I have bullet notes from a staff meeting about a new rota. Help me turn them into tidy minutes with owners and deadlines that I can email to everyone afterwards."
+  - "The project steering group met this morning and I scribbled actions on paper. Please produce minutes with decisions, action items, responsible people, due dates and open questions."
+  - "We recorded our weekly team meeting and I need a short write up to send round. Focus on what was decided, who agreed to do what and by when, and what still needs discussion."
+should_not_trigger:
+  - "Summarise this long email chain into the main points"
+  - "Prepare an agenda for my one to one with a report"
+  - "Turn incident notes into a blameless postmortem"
+  - "Draft a difficult email to chase a late reply"
+  - "What is the usual order for minutes of a formal meeting?"
+  - "How do I train a puppy to sit?"

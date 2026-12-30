@@ -1,0 +1,21 @@
+skill: cleaning-messy-data
+should_trigger:
+  - "My CSV has duplicate rows and blank cells"
+  - "Fix mixed date formats in my export"
+  - "Clean up this messy spreadsheet for analysis"
+  - "Names spelled three ways in my list"
+  - "Check this file for impossible entries"
+  - "Some rows in this export look impossible"
+  - "I pulled a customer list from our CRM and the same person appears twice with slightly different spellings, plus half the phone numbers are blank. Can you plan how to clean it before I build a report?"
+  - "Here is a sales export with dates written as 03/04/2025 and 2025-04-03 mixed together. I need a documented cleaning plan with a log of every change so my manager can audit it."
+  - "Our volunteer register has rows where the age is negative and one postcode is just four letters. Could you write down what checks to run and how to handle each problem?"
+  - "We merged two membership spreadsheets and now there are duplicate members and country names in three languages. Help me set up rules to tidy it and keep track of what was altered."
+  - "This monthly expenses file has blank categories, stray spaces in supplier names and numbers stored as text. I want a step by step cleaning plan and a change log I can attach to the workbook."
+  - "Before I run any pivot tables on this survey export I need to know how missing answers, inconsistent gender coding and duplicate responses will be treated, with a clear record of every edit."
+should_not_trigger:
+  - "Why did my sales drop by 20 percent last week?"
+  - "Write a SUMIFS formula to total late invoices by region"
+  - "Summarise the main points of this long report"
+  - "Help me decide which supplier quote is cheaper overall"
+  - "What is the difference between mean and median?"
+  - "What should I cook for dinner tonight with chicken and rice?"

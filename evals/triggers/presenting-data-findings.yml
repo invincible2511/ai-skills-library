@@ -1,0 +1,21 @@
+skill: presenting-data-findings
+should_trigger:
+  - "Turn these query results into key takeaways"
+  - "Which chart best shows this trend?"
+  - "Explain my analysis results in plain words"
+  - "Explain these numbers to non technical managers"
+  - "Prepare three slides on what the sales data means"
+  - "Summarise my findings for the client clearly"
+  - "I have a spreadsheet of survey results and the senior team will only give me ten minutes. Can you help me write a short summary with the main message first and one clear next step?"
+  - "These charts from my analysis show a rise in late deliveries across regions. I need to present them to managers who do not work with data, including the uncertainty and what we should do."
+  - "Here are the tables from our quarterly report. Please turn them into the key takeaways section, recommend the right chart for each point and keep the wording honest and simple."
+  - "My client is not technical and asks what the numbers mean. I need a short honest summary of these results that states the main finding up front, explains the limits and ends with a clear recommendation."
+  - "I ran a cohort analysis and now have to present it in a team meeting. Could you draft a few bullet points and suggest simple visuals that make the message clear without overstating results?"
+  - "This report has too many tables and no clear story. Help me pull out the main message, choose charts for the audience and write a short summary that says what to do next."
+should_not_trigger:
+  - "Why did our conversion rate drop last week?"
+  - "Summarise this long policy document into key points"
+  - "Define conversion rate and its formula for our dashboard"
+  - "Prepare how to present my design options to stakeholders"
+  - "What colour palette works well for bar charts?"
+  - "Recommend a good book for the weekend."

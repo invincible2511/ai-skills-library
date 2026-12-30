@@ -1,0 +1,21 @@
+skill: planning-business-travel
+should_trigger:
+  - "Plan a business trip to Frankfurt in May"
+  - "Arrange flights, train and hotel around meetings"
+  - "Build an itinerary for my manager's trip"
+  - "Replan my trip because the meeting moved"
+  - "Make a booking checklist for my trip to Tokyo"
+  - "Compare two hotel options near the client office"
+  - "I need to be in Manchester for a two day meeting on the 14th and 15th, flying from Dublin, with a hotel near the venue and time to catch the last train home. Please build an itinerary."
+  - "Our travel policy allows economy flights under four hours and hotels up to 150 euros a night. Can you compare two options for a three day trip to Prague and prepare a checklist?"
+  - "The meeting in Amsterdam has been moved forward by a day, so my flights and hotel no longer fit. Please replan the trip and tell me which bookings to cancel or change."
+  - "My director has four client visits across three cities next month. I need an itinerary that builds in travel time, budget estimates and a list of bookings and documents needed."
+  - "Please plan a trip from Singapore to Tokyo for a conference, arriving the evening before, staying three nights within budget, and include a checklist of passports, visas and receipts."
+  - "I am organising travel for two colleagues going to Birmingham for a trade show. They need flights, a hotel close to the exhibition centre and a clear plan for who books what."
+should_not_trigger:
+  - "Compare these three quotes for airport transfers"
+  - "Draft an email to a client apologising for rescheduling"
+  - "Plan my week with these tasks and meetings"
+  - "Write a postmortem for last week's booking system outage"
+  - "Do I need a visa to visit Schengen countries as a tourist?"
+  - "How do I make sourdough bread at home?"

@@ -1,0 +1,21 @@
+skill: defining-business-metrics
+should_trigger:
+  - "Define active customer for our whole company"
+  - "Our churn number keeps changing, agree on a definition"
+  - "Write clear KPI definitions for the sales dashboard"
+  - "Everyone counts conversion rate differently here"
+  - "What exactly should our monthly retention KPI mean?"
+  - "Set the formula and owner for each metric"
+  - "The finance team says monthly revenue is 120 thousand but the sales dashboard shows 140 thousand. I need a precise definition of the metric with inclusions, exclusions and the time window so we can settle this."
+  - "We are building a new leadership dashboard and need KPIs for customer support, sales and operations. Each one should have a formula, data source, owner and clear limits."
+  - "Nobody in the team agrees what counts as an active user. Please write a definition that says how we treat dormant accounts, trial users and refunds, and record who owns it."
+  - "Our board asks for churn every quarter and every department gives a different figure. Can you define the metric properly, with the time window and exclusions written down?"
+  - "I have to set targets for a small delivery business and want each KPI defined so staff know exactly what is counted, what is left out, which system is the source and who is responsible."
+  - "Two regional reports show different conversion rates for the same month. Please define the term in a way both teams can use, including the formula, data source and known limitations."
+should_not_trigger:
+  - "Why did sign ups drop suddenly on Tuesday?"
+  - "Define service level objectives for our payments API"
+  - "Summarise this long report on customer retention"
+  - "Turn my analysis results into three slides for managers"
+  - "What does KPI stand for?"
+  - "Recommend a good podcast about history."

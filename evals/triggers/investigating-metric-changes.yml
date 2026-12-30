@@ -1,0 +1,21 @@
+skill: investigating-metric-changes
+should_trigger:
+  - "Why did our sales drop last week?"
+  - "Explain this sudden spike in website traffic"
+  - "Our conversion rate fell, what happened?"
+  - "Sign ups jumped yesterday, find the cause"
+  - "Investigate why weekly costs went up"
+  - "My dashboard shows a dip, what now?"
+  - "On Monday the dashboard showed 30 percent fewer orders than the week before. I have daily sales by channel, region and product. Can you help me find out whether it is a real drop or a data problem?"
+  - "Our manager keeps asking what happened to this week's numbers. Traffic looks fine but sign ups are down, and I am not sure if a campaign ended or tracking broke."
+  - "Total spending jumped by eight thousand pounds last month compared with the same month last year. Please split the change by category and supplier and list what could explain it."
+  - "An alert says conversion rate halved overnight. Before anyone panics I want a plan to check the data, then break the change down by device and country and test likely causes."
+  - "Membership renewals fell sharply in March. I have the renewal file and last year's figures; help me investigate whether the change is across all regions or concentrated in one, and what could have caused it."
+  - "The client asked why app downloads surged after the launch email. I need to verify the numbers first, then separate the increase by day, country and campaign sources and suggest other factors to rule out."
+should_not_trigger:
+  - "Define what churn should mean for our reports"
+  - "Turn these query results into key takeaways for managers"
+  - "Write a SQL query to group orders by month"
+  - "Debug why my Python script crashes on this error"
+  - "What is a good way to visualise a time series?"
+  - "Translate this sentence into Spanish please."

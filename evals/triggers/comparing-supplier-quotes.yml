@@ -1,0 +1,21 @@
+skill: comparing-supplier-quotes
+should_trigger:
+  - "Compare these three quotes for office cleaning"
+  - "Which supplier is actually cheaper once fees are added"
+  - "Which of these offers should our manager approve?"
+  - "Two printers, very different contract terms, help"
+  - "Compare quotes for new desks side by side"
+  - "Do these offers cover the same things?"
+  - "I have four quotes for window cleaning at our three offices, but one charges for travel and another bundles VAT differently. Can you put them on the same basis and flag what is missing?"
+  - "The office manager wants a one page comparison of two stationery suppliers before she signs off. Both include delivery, but the payment terms and minimum order levels differ a lot."
+  - "We received offers from three security firms for alarm maintenance. Please work out total cost over two years, list exclusions and draft the questions I should ask each one."
+  - "Here are quotes for a new photocopier: one is a lease, one is a purchase with a service plan, and one has a per page charge. Which is really cheaper for our monthly volume?"
+  - "Our charity has two cleaning quotes and the cheaper one seems to leave out window cleaning and waste removal. Summarise the gaps and prepare a short recommendation for the board."
+  - "I need to compare four printing quotes for our annual report, including setup fees, colour rates, delivery dates and payment terms, then list what still needs clarifying before we choose."
+should_not_trigger:
+  - "Plan my business trip to Berlin next month"
+  - "Write a quote for rewiring a kitchen from my scope and prices"
+  - "Draft an email saying no to a supplier who keeps chasing"
+  - "Find out why our conversion rate fell this week"
+  - "What is a framework agreement in procurement?"
+  - "How do I change a flat tyre on a bike?"

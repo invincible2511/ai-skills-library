@@ -1,0 +1,21 @@
+skill: setting-service-level-objectives
+should_trigger:
+  - "Write SLOs for our payments service"
+  - "Set uptime and latency targets for checkout"
+  - "Our alerts are too noisy, help with error budgets"
+  - "Define SLIs users would actually notice"
+  - "How reliable should the login service be?"
+  - "Create an error budget policy for our API"
+  - "The team wants reliability targets for our booking platform but everyone has a different idea of what good looks like. Please define indicators users would notice, a target and a time window."
+  - "We receive hundreds of pages a week and cannot tell which matter. Can you help us define service level objectives, an error budget and a clear policy for when it is spent?"
+  - "Our manager is deciding whether the next sprint goes on new features or reliability work. I need SLOs with realistic targets and a way to show how much error budget remains."
+  - "For the checkout service, define uptime and latency indicators, a 30 day target and what happens when the budget runs out, written so engineers and product managers agree."
+  - "We are designing SLOs for an internal reporting tool used by finance. Please suggest indicators that reflect what users experience, appropriate targets and an escalation policy."
+  - "Leadership keeps asking how reliable the customer portal should be. Help me set service level objectives with measurable indicators, a time window, an error budget and a spending policy."
+should_not_trigger:
+  - "Define churn and active customer for our dashboard"
+  - "Write a postmortem for yesterday's checkout outage"
+  - "Add logging and tracing to our payments service"
+  - "Optimise this slow PostgreSQL query"
+  - "What is the difference between SLA and SLO?"
+  - "Suggest a gift for a colleague who loves gardening."

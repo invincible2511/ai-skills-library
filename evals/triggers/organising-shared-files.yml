@@ -1,0 +1,21 @@
+skill: organising-shared-files
+should_trigger:
+  - "Tidy up our messy shared drive"
+  - "Suggest a file naming rule for our team"
+  - "Our Google Drive is chaos, help me organise it"
+  - "Deal with duplicate and old document versions"
+  - "Plan a clean SharePoint structure for our department"
+  - "How should we name client files consistently?"
+  - "Our office share has eleven places called New folder and hundreds of files with names like final draft v2. Can you design a clear structure and naming rule that everyone can follow?"
+  - "We are moving from a network drive to SharePoint and nobody knows which version of the policy documents is current. Please help me plan the clean up and how to handle duplicates."
+  - "The team keeps saving invoices as scan001, scan002 and putting them in random folders. I need a simple naming convention, a folder layout and a plan for archiving old files."
+  - "Our charity's shared drive has grown for ten years and staff waste time hunting for forms. Could you propose a tidy structure, rules for new files and a schedule for clearing old versions?"
+  - "Here is a list of our project areas. They mix clients, years and document types at different levels. Help me design one consistent structure with a naming rule and a plan to move everything safely."
+  - "Before the audit I have to organise a shared drive full of contracts with duplicates and outdated drafts. I need a clean-up plan that says what to keep and what to archive."
+should_not_trigger:
+  - "Write minutes from these board meeting notes"
+  - "Index these case documents into an exhibit list"
+  - "Summarise this long email chain into decisions"
+  - "Write a standard operating procedure for closing the shop"
+  - "What is the best free cloud storage provider?"
+  - "Name three famous bridges in Europe."
