@@ -4,6 +4,8 @@ Notable changes to this library. The format follows [Keep a Changelog](https://k
 
 ## [Unreleased]
 
+## [0.6.0] - 2026-12-30
+
 ### Added
 
 - Two new roles with four skills each, built from the O*NET task lists for those jobs. Office administrator: writing meeting minutes, planning business travel, organising shared files and comparing supplier quotes. Data analyst: cleaning messy data, defining business metrics, investigating metric changes and presenting data findings.
@@ -87,7 +89,8 @@ Notable changes to this library. The format follows [Keep a Changelog](https://k
 - 31 curated third-party skills, pinned to upstream commits, with licences and attribution.
 - Validator, index and website builders, and CI that checks every skill on each push.
 
-[Unreleased]: https://github.com/invincible2511/ai-skills-library/compare/v0.5.0...HEAD
+[Unreleased]: https://github.com/invincible2511/ai-skills-library/compare/v0.6.0...HEAD
+[0.6.0]: https://github.com/invincible2511/ai-skills-library/compare/v0.5.0...v0.6.0
 [0.5.0]: https://github.com/invincible2511/ai-skills-library/compare/v0.4.0...v0.5.0
 [0.4.0]: https://github.com/invincible2511/ai-skills-library/compare/v0.3.0...v0.4.0
 [0.3.0]: https://github.com/invincible2511/ai-skills-library/compare/v0.2.0...v0.3.0
