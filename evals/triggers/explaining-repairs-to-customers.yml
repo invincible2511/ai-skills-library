@@ -12,6 +12,8 @@ should_trigger:
   - "The tech wrote that the front struts are weeping, put that into words a driver can act on."
   - "A customer thinks we are upselling the brake fluid service, help me explain why it was flagged."
   - "We found a cracked radiator hose and a worn serpentine belt during the inspection and saved the tech's notes. I need a short message for the owner that says which one is urgent, what happens if they wait, and both prices in plain language."
+  - "The gearbox has failed and the owner is waiting, what do I tell them?"
+  - "How do I break it to a customer that the engine is finished?"
 should_not_trigger:
   - "I got codes P0300 and P0171. What do they mean and what tests should I run next?"
   - "Write up this repair order: complaint is grinding on left turn, we found worn pad, replaced rotors and pads."

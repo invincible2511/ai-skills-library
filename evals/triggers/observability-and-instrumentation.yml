@@ -12,6 +12,8 @@ should_trigger:
   - "When a background task fails at three in the morning, I want enough detail recorded to see which record and which step broke."
   - "Every support ticket about a failed password reset leaves us guessing; record enough detail to follow one reset attempt through the system."
   - "Our import worker silently drops some rows and we only hear about it from a customer days later. Add a way to record each run's outcome, count failures per source, and trace a single bad row end to end so we can spot it within minutes."
+  - "Nobody gets warned when the queue stops moving, only when the processor is busy"
+  - "We find out from customers that jobs are stuck. What should we be alerted on?"
 should_not_trigger:
   - "Write our incident response procedure for a production outage."
   - "Fix the flaky test in our checkout flow."

@@ -12,6 +12,7 @@ should_trigger:
   - "Can you explain the greenhouse effect so it finally sticks?"
   - "I read the chapter twice and still cannot say why the derivative measures slope."
   - "My economics tutor keeps saying inflation comes from money supply but I cannot see how that connects to prices in the shops. Start from the beginning with a simple picture, then ask me a few questions so we find where my thinking breaks down."
+  - "Explain this programming idea in plain words"
 should_not_trigger:
   - "Make me a revision timetable for my three exams next month."
   - "Ask me questions one at a time to test myself on my biology notes."

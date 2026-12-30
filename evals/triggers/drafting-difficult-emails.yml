@@ -18,6 +18,8 @@ should_trigger:
   - "A client asked for a discount after the contract was signed; write a reply that holds the price and keeps the relationship warm."
   - "One of our volunteers missed three shifts in a row; write a message saying we need to talk and setting clear expectations for the next month."
   - "Our long-time printer just told us they lost our files and cannot finish the brochures by the event date. I need an email that tells them how serious this is, asks for a clear recovery plan by tomorrow, and still leaves room to keep working together, plus a shorter version for the phone."
+  - "A supplier sent the wrong goods again. Write to them firmly but politely"
+  - "I need to complain by email without sounding angry"
 should_not_trigger:
   - "Give me talking points for a feedback conversation with an underperforming employee."
   - "Reply to this angry customer review and win them back."

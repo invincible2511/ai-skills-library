@@ -12,6 +12,8 @@ should_trigger:
   - "We just swapped our payment provider. Write down the context, the options we weighed and what we accept as a result, for the team to read later."
   - "Our setup guide tells new hires to run a command that was deleted. Find every place that still mentions it and correct the important ones."
   - "Our service has grown for two years and the written pages have not kept up. Check the guide against the current routes and config, tell me which parts lead people astray, fix the key ones, and add a small automated check so this cannot slip again."
+  - "Write down why we chose this approach so nobody reopens the discussion"
+  - "Record the reasoning behind this decision and what we rejected"
 should_not_trigger:
   - "Write a technical design doc for the new notifications feature."
   - "Explain what this legacy module does for a new developer."

@@ -18,6 +18,8 @@ should_trigger:
   - "The same customer record is written by three teams; decide which part should own it and how the others read it."
   - "Our order flow calls the email flow synchronously and a mail outage stops checkouts; redesign that interaction so a mail delay cannot block sales."
   - "We are adding a returns flow that touches refunds, stock and notifications across three existing services. Work out which service should own the new steps, how they coordinate when the payment provider fails midway, and what each service does when a message arrives twice."
+  - "Where do we start splitting up our giant application?"
+  - "Cut this huge app into smaller services step by step"
 should_not_trigger:
   - "Set up Kubernetes deployments and network policies for our service."
   - "Build a Spring Boot service with JPA repositories and security config."

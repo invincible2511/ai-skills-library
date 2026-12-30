@@ -12,6 +12,7 @@ should_trigger:
   - "Our app just added dark mode. Write a short piece with a heading people would search for."
   - "Take these notes from a resolved chat about a stuck upload and shape them into a public page with clear steps and a troubleshooting part."
   - "We keep getting tickets about connecting a new printer to our app. I have a list of the five mistakes people make. Write a public page with a title customers would search for, a short intro, a section for each mistake, what to do next, and a troubleshooting part."
+  - "Write a setup guide for users from these notes"
 should_not_trigger:
   - "Write a support reply to this customer asking how to reset a password."
   - "Write an SOP for opening the shop."

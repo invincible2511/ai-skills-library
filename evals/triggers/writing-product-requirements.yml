@@ -12,6 +12,8 @@ should_trigger:
   - "A big client wants shared folders; I need a short doc saying who this is for, what is in scope and how we will measure success."
   - "Before design starts on the new alert settings, write down the problem, the users, the must-haves and the risks."
   - "Our head of sales keeps promising a smart search feature on calls and I need to pin down what that would actually mean. Please write a one-page brief with the problem and evidence, the people it is for, goals, clear scope boundaries, requirements in order of importance, how we will know it worked, main risks and open questions for design."
+  - "My boss gave me one line about a new feature and the team needs to know what to build"
+  - "Turn this rough feature idea into something developers can start on"
 should_not_trigger:
   - "Write the technical design doc with options and rollback plan."
   - "Score these feature requests and pick what goes into next quarter."

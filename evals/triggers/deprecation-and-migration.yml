@@ -12,6 +12,8 @@ should_trigger:
   - "Our oldest mobile app version still calls parts of the service we want to shut off. Help me find who still uses them, warn them, and keep both working during the handover."
   - "We replaced our billing library with a new one, but half the teams still import the old package. Plan how to move them over in groups and drop the old code at the end."
   - "Customers on our legacy plan depend on a report format we no longer want to support. I need a realistic timetable: who still depends on it, how they move across, what to announce when, and how long we keep the old path alive before turning it off."
+  - "We renamed some columns and now old reports break. Plan the switch in stages so nothing goes offline"
+  - "Retire the old field while other teams still read it"
 should_not_trigger:
   - "Design the new v2 endpoint request and response shapes."
   - "Write a documentation page explaining the new endpoint."

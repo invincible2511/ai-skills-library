@@ -12,6 +12,7 @@ should_trigger:
   - "We are hiring a team leader. Please separate what someone truly needs on day one from what would just be nice, and draft the text."
   - "Take this draft advert and point out any language that could discourage women or disabled people from applying, then give me a cleaner version."
   - "Our charity is recruiting a part-time bookkeeper. Produce a short advert and a longer document for the intranet, keeping every fact the same."
+  - "Write a fair job posting for our small shop"
 should_not_trigger:
   - "Write a structured interview guide for a junior analyst."
   - "Draft a performance improvement plan for an underperforming team member."

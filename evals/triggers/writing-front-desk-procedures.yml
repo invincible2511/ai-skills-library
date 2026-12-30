@@ -12,6 +12,8 @@ should_trigger:
   - "Write a step-by-step procedure for reception when a patient arrives without an appointment and the schedule is full."
   - "New staff keep forgetting to confirm insurance before the visit, write a simple front desk checklist."
   - "We are updating the front desk handbook for a busy physio practice. Write the steps for handling a patient who walks in asking for a copy of their records, a call about an overdue bill, and a request to move an appointment, making clear which should go to a clinician or billing."
+  - "Tell a new receptionist what to do when a caller says it is an emergency"
+  - "What should reception staff do when someone rings with chest pain or cannot breathe?"
 should_not_trigger:
   - "Write a reusable message template for patients whose results are ready."
   - "Draft the practice policy on opening hours and patient charter."

@@ -12,6 +12,8 @@ should_trigger:
   - "I freeze when they ask about my weaknesses, can we practise?"
   - "Help me turn my hotel job stories into answers that show leadership."
   - "I have a final round next week for a warehouse team leader role with two managers. I always talk too long when asked about a time I handled a conflict. Give me the likely questions and run a practice round one at a time with feedback."
+  - "I have a phone screen coming up, what will they ask me?"
+  - "Recruiter call tomorrow, how do I get ready?"
 should_not_trigger:
   - "Help me negotiate a higher salary for the offer I just got."
   - "Tailor my CV bullets for this job posting."

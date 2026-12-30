@@ -18,6 +18,9 @@ should_trigger:
   - "We want to test whether busy parents would use a meal-planning app; prepare an opening script and questions that get them talking about how they plan dinners now."
   - "Our team keeps disagreeing about what we want to learn from talking to warehouse managers; help me write three clear things to find out, a short question list and follow-ups for the session."
   - "We are about to release a tool that helps school administrators schedule substitute teachers. I will talk to eight principals next month and need a full plan for those conversations: what we hope to understand, a few questions to pick the right people, warm-up and main questions about how they handled absences last term, follow-ups to dig deeper, and a polite opening permission note."
+  - "I am talking to a few customers next week, what should I ask to learn about their problems?"
+  - "Are any of my interview questions leading people to a certain answer?"
+  - "Help me prepare conversations with users so I hear what really bothers them"
 should_not_trigger:
   - "Summarise these interview transcripts into themes."
   - "Plan my upcoming week around the interviews."

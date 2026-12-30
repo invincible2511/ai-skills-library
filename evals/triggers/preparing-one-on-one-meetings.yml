@@ -12,6 +12,8 @@ should_trigger:
   - "One of my reports seems burnt out. What open questions should I use in our next check-in without making it feel like an interrogation?"
   - "I have a monthly check-in with a team member who wants more responsibility. Help me prepare what to cover and which questions to ask."
   - "I manage six people and our fortnightly one-to-ones have gone stale. One person is quiet and another is frustrated about workload. Help me build an agenda for each of them with a few good questions, room for their topics first, and a way to track follow-ups before the next meeting."
+  - "First chat with a new team member, what do I ask?"
+  - "Someone new joins my team this week. Which questions should I ask when we sit down together?"
 should_not_trigger:
   - "Help me give feedback to a report who keeps missing deadlines."
   - "Draft my end of year performance review for a team member."

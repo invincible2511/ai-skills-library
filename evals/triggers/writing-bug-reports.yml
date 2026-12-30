@@ -12,6 +12,9 @@ should_trigger:
   - "When I upload a PDF over 10 MB the page just reloads and loses my form; my notes are messy but I have a screenshot."
   - "A customer says their invoice emails stopped arriving; help me write something the engineers can act on without asking me more."
   - "Our beta tester sent a chat message saying the app closes when she opens a saved photo, but she did not say which phone or what she tapped. I have her message and a crash log. Please help me turn it into a proper write-up with steps, expected and actual results, severity, and a note of what we still need to ask her."
+  - "The app freezes sometimes and I need to report it so a developer can act on it"
+  - "Something is broken on the login page, help me describe it for the developers"
+  - "I have a screenshot and a video of the fault. Turn them into a clear report with steps to reproduce."
 should_not_trigger:
   - "Plan the next exploratory session for the payments area."
   - "Review this fix before I merge it."

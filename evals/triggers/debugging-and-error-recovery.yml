@@ -12,6 +12,8 @@ should_trigger:
   - "My little script used to print a summary table, but now it prints nothing. Find out what changed and give me the smallest correction I can make, plus how to confirm it worked."
   - "The same request returns a list of items on one machine and an empty page on another. Help me work out why and how to prove it is resolved."
   - "I pasted this twenty-line handler below and the response is missing its last field. I can see the code, but I keep guessing at the reason. Walk me through naming the actual cause, changing as little as possible, and a quick check that proves it is gone."
+  - "The website is down and I do not know where to start"
+  - "Our site just crashed, help me find out why"
 should_not_trigger:
   - "Review this pull request for style and possible issues."
   - "Write a postmortem for last night's outage."

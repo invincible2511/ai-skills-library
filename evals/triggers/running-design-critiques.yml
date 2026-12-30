@@ -12,6 +12,8 @@ should_trigger:
   - "I made a menu for a cafe and the text feels cramped. What should I change first?"
   - "Here is a screenshot of our signup page. Tell me what is visually confusing and how to improve the hierarchy."
   - "I designed a flyer for a community event and something feels unbalanced but I cannot say why. Look at the spacing, type sizes and colour contrast, tell me what is not working, and give me three specific changes. Also tell me if the main date is easy to find quickly."
+  - "This screen looks wrong and I cannot say why, tell me what is off"
+  - "Tell me what is not working in this layout"
 should_not_trigger:
   - "Help me explain my layout choices to the client in Friday's sign-off."
   - "Write a creative brief from this vague request for a new logo."

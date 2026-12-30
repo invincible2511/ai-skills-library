@@ -12,6 +12,8 @@ should_trigger:
   - "A user cannot upload a photo. Here are my notes, write a clear reply."
   - "A new user asks whether the app works offline and how to sync, I have only the release notes, write the reply."
   - "A customer wrote in asking whether they can move their subscription to a different plan mid-month, whether the unused days are credited, and how long the change takes. I only have our pricing page notes. Write a reply that answers each point, does not invent dates or promises, and says what I will check next."
+  - "A customer wants their money back after the deadline, what do I write back?"
+  - "What should I answer to someone who contacted us three times about the same problem?"
 should_not_trigger:
   - "Help me calm a customer who is threatening to leave and asking for a manager."
   - "Turn this resolved ticket into a help centre article."

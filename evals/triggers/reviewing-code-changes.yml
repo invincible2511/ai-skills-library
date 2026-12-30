@@ -12,6 +12,9 @@ should_trigger:
   - "I added a retry loop and a database migration; tell me what could break in production."
   - "My junior changed the login handler and I am not sure about the error paths or the missing tests."
   - "Tomorrow we merge a change to the export job that touches permissions and a stored procedure. I have attached the before and after versions. Please look for logic mistakes, edge cases, security issues and anything hard to follow, and rank the findings from most to least serious."
+  - "Give this pull request a second pair of eyes before I approve it"
+  - "Can you look over my teammate's change and say if it is safe to merge?"
+  - "I have to sign off a change I did not write. Go through it and tell me what could go wrong."
 should_not_trigger:
   - "Explain what this file does; I have never seen it before."
   - "Turn these rough notes into a reproducible defect ticket."

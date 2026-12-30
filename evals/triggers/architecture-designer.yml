@@ -18,6 +18,7 @@ should_trigger:
   - "We are merging two products next year; show me how their data and user accounts should fit together at a high level."
   - "The board wants a one-page view of how our ordering platform works today and where we plan to split it over the next year."
   - "Our startup is choosing the technical foundation for a new scheduling product used by clinics. Lay out the major building blocks, compare a simple single-server start with a cloud-managed approach, note what we would have to change at a hundred clinics, and record the recommendation so the founders can sign off."
+  - "Our whole product is one huge application that nobody dares to change. How should it be structured?"
 should_not_trigger:
   - "Design the function signatures and types for this module."
   - "Write a Terraform module for the VPC and subnets."

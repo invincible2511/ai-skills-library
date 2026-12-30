@@ -12,6 +12,8 @@ should_trigger:
   - "One of my team members is coasting and I need to raise it without demotivating them."
   - "I have to tell a colleague their presentation had errors and they may get defensive. What should I say?"
   - "One of my reports promised to finish the migration by Friday and it is now Tuesday with no update. I want a short, honest conversation about broken commitments that does not turn into a shouting match. Give me an opening line, what to say if they blame other teams, and how to agree a follow-up."
+  - "How do I tell a colleague their presentation was not good enough?"
+  - "I have to tell someone their work is below standard without crushing their confidence"
 should_not_trigger:
   - "Write a firm but polite email to a vendor who missed their deadline."
   - "Write my annual review of a report, with strengths and growth areas."
