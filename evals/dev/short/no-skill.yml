@@ -98,8 +98,6 @@
   expect: none
 - prompt: "is this up to date"
   expect: none
-- prompt: "check for missing values"
-  expect: none
 - prompt: "round to two decimals"
   expect: none
 - prompt: "convert this to json"

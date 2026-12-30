@@ -1,0 +1,72 @@
+- prompt: "Our finance committee met this morning and I scribbled notes on my phone during the call. Can you turn them into something the chair can approve, with what we agreed and who owes what by when?"
+  expect: writing-meeting-minutes
+- prompt: "I've got a transcript from Tuesday's staff meeting, about forty minutes of rambling. Some of it was gossip about the car park and one person's private health news, which shouldn't go in the record. Make it a proper write-up."
+  expect: writing-meeting-minutes
+- prompt: "Could you tidy up these bullet points from the governors' session so I can send the follow-up tasks round before Friday? Some items were only half-agreed and I don't want them shown as final."
+  expect: writing-meeting-minutes
+- prompt: "Our residents' association chair wants a record of Thursday's meeting. I've got a messy list of who said they'd do what, and a few points that were never really settled. Can you sort it out?"
+  expect: writing-meeting-minutes
+- prompt: "My boss needs to be in Leeds Tuesday morning and then Manchester by 3pm the same day, and finance has set a per-trip cap. Can you work out the train and hotel options backwards from those meetings?"
+  expect: planning-business-travel
+- prompt: "We're flying a client's engineer to our Lisbon office next month and they must land before the 10am kickoff. I'm not sure what our travel policy allows, so pull together what to book and what to check."
+  expect: planning-business-travel
+- prompt: "The conference I'm sending two people to has moved a day earlier, and their flights are already booked on the old date. Can you rework the itinerary so nothing clashes and tell me what needs rebooking?"
+  expect: planning-business-travel
+- prompt: "Put together a trip for our MD heading to Dublin and Edinburgh in March. I want three hotel choices we can compare like for like, plus a checklist of passports, visas and anything else she'll need to carry."
+  expect: planning-business-travel
+- prompt: "Our shared drive is a disaster. There are six copies of the same tender pack and nobody knows which one is current. Can you propose a folder layout, a naming rule and a safe plan to clear out the old stuff?"
+  expect: organising-shared-files
+- prompt: "Staff keep emailing me to ask where the latest handbook is, because it lives in three different SharePoint folders. How should we restructure things so people find it first time without asking anyone?"
+  expect: organising-shared-files
+- prompt: "I'm moving our Google Drive over to a new setup this month, and some intranet links point at old folders. How do I sequence the moves so nothing breaks and nobody gets locked out of what they need?"
+  expect: organising-shared-files
+- prompt: "We've got years of invoices, contracts and random files called FINAL_v3_real on the office network drive. Where do I even start cleaning that up without deleting anything someone still relies on?"
+  expect: organising-shared-files
+- prompt: "Three firms have quoted to replace our office printers, and the cheapest headline price looks like a trap. Can you work out which one is genuinely cheapest over three years and what they've left out?"
+  expect: comparing-supplier-quotes
+- prompt: "I've got two cleaning contractor quotes for our warehouse and one is £400 a month cheaper, but I can't tell whether the other includes consumables. Line them up so I can recommend one to the director."
+  expect: comparing-supplier-quotes
+- prompt: "Our catering supplier and a new competitor have both sent prices for weekly staff canteen supplies. Compare them fairly, and tell me what I should check with each before anyone signs anything."
+  expect: comparing-supplier-quotes
+- prompt: "Got quotes back for toner and paper from four suppliers, each formatted differently with different delivery terms and minimum orders. Can you put them on the same basis so the purchasing manager can sign one off?"
+  expect: comparing-supplier-quotes
+- prompt: "I exported our customer list from the CRM and it's a mess: names in all caps, dates in three formats, and about 200 blank postcodes. Can you plan how to clean it before I run the churn numbers?"
+  expect: cleaning-messy-data
+- prompt: "Got an Excel file from the field team with duplicate rows, totals that don't match the lines beneath them, and a few negative ages. What's the safest way to tidy it while keeping a record of every change?"
+  expect: cleaning-messy-data
+- prompt: "A colleague sent survey responses as a CSV, and half the country column says UK while the rest say United Kingdom or GB. Before I analyse anything, help me work out a repeatable way to fix this."
+  expect: cleaning-messy-data
+- prompt: "I need this spreadsheet ready for analysis by tomorrow morning. The sales figures look wrong, some rows appear doubled and the product codes are inconsistent. Where should I begin?"
+  expect: cleaning-messy-data
+- prompt: "Marketing says we have 4,000 active customers, finance says 2,600, and nobody agrees what active means. Could you help us write one definition everyone can calculate the same way, with the time window and an owner?"
+  expect: defining-business-metrics
+- prompt: "Our board wants a churn figure on the dashboard, but sales and customer success both calculate it differently and get different answers. Help us settle on a single agreed version we can all stand behind."
+  expect: defining-business-metrics
+- prompt: "We're setting up KPIs for the new support team and I need a clear sheet for each one: how it's worked out, what's in and out, where the data comes from, and who answers for it when it moves."
+  expect: defining-business-metrics
+- prompt: "Two reports in our leadership pack show different conversion rates for the same funnel, and people are arguing about it in the meeting. Can you write up exactly how it should be counted so this stops?"
+  expect: defining-business-metrics
+- prompt: "Website sign-ups dropped by about a third on Monday compared with the week before, and my manager wants to know why by this afternoon. Can you work through what happened and how sure we can be?"
+  expect: investigating-metric-changes
+- prompt: "Our refund costs jumped sharply in October and I have to explain it to the CFO. Where would you start, checking whether the number is even right and then seeing which products or regions drove it?"
+  expect: investigating-metric-changes
+- prompt: "Traffic spiked hugely on Thursday and I'm not sure it's real or just bots. Can you figure out what caused it and whether it's worth telling the marketing team about?"
+  expect: investigating-metric-changes
+- prompt: "Average order value has slid over the last six weeks, but I can't tell whether it's one region, a new discount or just noise. Walk me through how to find out what's really going on."
+  expect: investigating-metric-changes
+- prompt: "I've finished the analysis on why repeat purchases fell, and I have a stack of tables and three charts. My director has ten minutes on Monday, so help me turn it into a short summary she'll actually read."
+  expect: presenting-data-findings
+- prompt: "I need to explain our survey results to a client next week. They're mixed and the sample is small, so I want to be honest about the uncertainty without losing them. What should the key messages be?"
+  expect: presenting-data-findings
+- prompt: "I'll be walking non-technical team leads through query results, and I keep burying the main point under graphs. Help me structure a few slides with one clear takeaway, the right chart and a next step."
+  expect: presenting-data-findings
+- prompt: "Our analytics output is ready but it's just pages of numbers. Can you write the key takeaways for the quarterly report in plain English so the managers can see what to do next?"
+  expect: presenting-data-findings
+- prompt: "Our checkout service keeps falling over and the CTO wants a reliability target we can actually measure. Could you help us pick a couple of user-facing indicators, a target, and what happens when we use up our allowance for failures?"
+  expect: setting-service-level-objectives
+- prompt: "Product wants to ship three new features this quarter, but the platform team says we've had too many outages. Help us agree a measurable reliability number so we can decide between features and stability work."
+  expect: setting-service-level-objectives
+- prompt: "Our on-call phone goes off all night with alerts nobody understands. I want to work out which reliability targets really matter for the API our customers use, and how much downtime we can tolerate."
+  expect: setting-service-level-objectives
+- prompt: "We're a small SaaS team and customers keep asking what uptime we guarantee. Can you help define internal targets for the login and search pages, measured over a rolling month, with a plan for when we run out of headroom?"
+  expect: setting-service-level-objectives

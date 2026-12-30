@@ -1,0 +1,56 @@
+- prompt: "Write up today's meeting notes"
+  expect: writing-meeting-minutes
+- prompt: "Need minutes from committee call"
+  expect: writing-meeting-minutes
+- prompt: "Turn my notes into minutes"
+  expect: writing-meeting-minutes
+- prompt: "Book me a trip to Glasgow"
+  expect: planning-business-travel
+- prompt: "Plan my Berlin trip next week"
+  expect: planning-business-travel
+- prompt: "Itinerary for the regional visit"
+  expect: planning-business-travel
+- prompt: "Our shared drive is chaos"
+  expect: organising-shared-files
+- prompt: "How should I name these folders?"
+  expect: organising-shared-files
+- prompt: "Clean up old files on SharePoint"
+  expect: organising-shared-files
+- prompt: "Which of these quotes is cheapest?"
+  expect: comparing-supplier-quotes
+- prompt: "Compare these two supplier offers"
+  expect: comparing-supplier-quotes
+- prompt: "Three quotes for office cleaning"
+  expect: comparing-supplier-quotes
+- prompt: "Fix duplicates in this CSV"
+  expect: cleaning-messy-data
+- prompt: "My Excel export has blank cells"
+  expect: cleaning-messy-data
+- prompt: "Dates are all different formats"
+  expect: cleaning-messy-data
+- prompt: "What counts as an active user?"
+  expect: defining-business-metrics
+- prompt: "Define churn rate for our team"
+  expect: defining-business-metrics
+- prompt: "Two teams disagree on conversion"
+  expect: defining-business-metrics
+- prompt: "Why did sales drop yesterday?"
+  expect: investigating-metric-changes
+- prompt: "Signups spiked, what happened?"
+  expect: investigating-metric-changes
+- prompt: "Explain this revenue dip"
+  expect: investigating-metric-changes
+- prompt: "Summarise these results for managers"
+  expect: presenting-data-findings
+- prompt: "Which chart should I use?"
+  expect: presenting-data-findings
+- prompt: "Make slides from this analysis"
+  expect: presenting-data-findings
+- prompt: "What uptime target should we set?"
+  expect: setting-service-level-objectives
+- prompt: "Define SLOs for our API"
+  expect: setting-service-level-objectives
+- prompt: "How big should our error budget be?"
+  expect: setting-service-level-objectives
+- prompt: "check for missing values"
+  expect: cleaning-messy-data
